@@ -1,1 +1,1 @@
-ImonCloud Documentation Imonology Inc. (C) 2015
+Imonology Inc. (C) 2015
