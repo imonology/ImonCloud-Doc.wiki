@@ -1,3 +1,3 @@
-* Core Functions
-* Extensions
----
+*Core Functions
+*Extensions
+
