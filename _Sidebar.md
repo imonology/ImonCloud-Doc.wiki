@@ -2,7 +2,10 @@ API 樣板
 
  IC.xxx.Name(i_Data1,i_Data2,o_func);
 
-功能說明 一些簡單說明這個FUNCTION 在做的事情
+功能說明
+--------------------------------
+
+ 一些簡單說明這個FUNCTION 在做的事情
 
 Name(i_Data1,i_Data2,o_func){
 
