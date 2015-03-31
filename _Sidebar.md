@@ -6,10 +6,15 @@ API 樣板
 傳入資料，傳出資料說明
 
 + i_Data1 = Object
+說明：傳入 連線資料 物件
 
 + i_Data2 = Int
+說明：傳入 人物資料 物件
 
 + o_func = callback
+說明：傳出 回傳CALLBACK(data)
+說明：data 資料物件
+
 
 範例 IC.xxx.xxx( "abc",123 , function (data) ) ;
 
