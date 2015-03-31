@@ -3,7 +3,7 @@
 功能說明 
 一些簡單說明這個FUNCTION 在做的事情
 
-+ + function Name(i_Data1,i_Data2,o_func){}
++ function Name(i_Data1,i_Data2,o_func){}
 
 傳入資料，傳出資料說明
 
