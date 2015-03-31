@@ -13,6 +13,15 @@ API 樣板
 
 範例 IC.xxx.xxx( "abc",123 , function (data) ) ;
 
+
+PAGE 樹狀結構中，搜尋API 
+
+沒有API，請新增 網頁右上角 ， NEW PAGE
+
+標題打 API 名稱 =  IC.xxx.xxx ;
+
+內容參照API樣板
+
 編輯器功能
 
 項目 => [ + 項目 ]
