@@ -11,6 +11,7 @@ API 樣板
 說明：傳入 連線資料 物件
 
 + i_Data2 = Int
+
 說明：傳入 人物資料 物件
 
 + o_func = callback
