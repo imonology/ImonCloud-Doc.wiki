@@ -9,25 +9,37 @@ function Name(i_Data1,i_Data2,o_func){
 
 }
 
-
-傳入資料，傳出資料說明
-
+變數說明
+--------------------------------
 + i_Data1 = Object
-
-說明：傳入 連線資料 物件
+變數說明：傳入 連線資料 物件
 
 + i_Data2 = Int
-
-說明：傳入 人物資料 物件
+變數說明：傳入 人物資料 物件
 
 + o_func = callback
+說明：傳出 回傳CALLBACK(callback_data)
+變數說明：callback_data   資料 物件
 
-說明：傳出 回傳CALLBACK(data)
+回傳值 說明
+--------------------------------
 
-說明：data 資料物件
+說明：回傳 return  0  , return obj 
 
+回傳變數說明：data 資料物件
+
+
+
+使用範例
+--------------------------------
 
 範例 IC.xxx.xxx( "abc",123 , function (data) ) ;
+
+
+
+
+其他注意事項
+--------------------------------
 
 
 PAGE 樹狀結構中，搜尋API 
