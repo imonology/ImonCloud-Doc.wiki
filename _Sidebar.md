@@ -4,6 +4,10 @@ API 樣板
 
 + function Name(i_Data1,i_Data2,o_func){}
 
++ return 0 ;
++ reutrn obj ;
+
+
 傳入資料，傳出資料說明
 
 + i_Data1 = Object
