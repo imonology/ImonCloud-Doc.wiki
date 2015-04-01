@@ -1,5 +1,3 @@
-IC 功能列表
---------------------------
 
 [IC.Notify](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Notify-API%E5%88%97%E8%A1%A8)
 
