@@ -28,3 +28,5 @@ IC.XXX.XXX
 
 
 ###[IC 功能列表](https://github.com/imonology/ImonCloud-Doc/wiki/IC-%E5%8A%9F%E8%83%BD%E5%88%97%E8%A1%A8)
+
+###[API 撰寫參考](https://github.com/imonology/ImonCloud-Doc/wiki/0-API%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6-%E6%92%B0%E5%AF%AB%E5%8F%83%E8%80%83)
