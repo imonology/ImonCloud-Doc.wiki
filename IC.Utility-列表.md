@@ -1,8 +1,8 @@
 createUUID
 
-createToken						// generate a random number and convert it to base 36 (0-9a-z):
+createToken					
 
-createID						// generate a random number ID (internal use)
+createID						
 
 getTrimedByteStringByLength
 
@@ -38,29 +38,29 @@ dumpError
 
 notifyAdmin
 
-isPortOpen(port, onResponse)				// check whether a given port is still open
+isPortOpen(port, onResponse)				
 
-getSystemInfo()					// get a current snapshot of system's hardware
+getSystemInfo()					
 
-hash(data, type)				// generate a hash from data, given encryption type
+hash(data, type)				
 
-localISOString(date, includeSeconds)	// convert a date to local ISO string
+localISOString(date, includeSeconds)	
 
-isBinary(str)			// test if a string is binary (non-printable characters)
+isBinary(str)			
 
-getLocalPort(onDone, name)	// obtain a port from monitor for a local server
+getLocalPort(onDone, name)	
 
-getEntryServer()	// get domain + port for current entry server
+getEntryServer()	
 
-mixin()				// mix two objects into the same object
+mixin()				
 
-readJSON(path)			// read a JSON file as a js object
+readJSON(path)			
 
-readFile(path, onDone)			// read & write files
+readFile(path, onDone)			
 
 writeFile(path, file, onDone)
 
-readSystemConfig(onDone)		// read & write config.js for ImonCloud
+readSystemConfig(onDone)		
 
 writeSystemConfig(file, onDone)
 
