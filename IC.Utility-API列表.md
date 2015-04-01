@@ -1,69 +1,69 @@
 ###[IC 功能列表](https://github.com/imonology/ImonCloud-Doc/wiki/IC-%E5%8A%9F%E8%83%BD%E5%88%97%E8%A1%A8)
 
 
-createUUID
+[createUUID](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createUUID)
 
-createToken					
+[createToken](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createToken)					
 
-createID						
+[createID](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createID)					
 
-getTrimedByteStringByLength
+[getTrimedByteStringByLength](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getTrimedByteStringByLength)
 
-clone
+[clone](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.clone)
 
-asyncCall 
+[asyncCall](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.asyncCall)
 
-safeCall
+[safeCall](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.safeCall)
 
-timeoutCall
+[timeoutCall](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.timeoutCall)
 
-getLocalIP
+[getLocalIP](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getLocalIP)
 
-getLocalDomain
+[getLocalDomain](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getLocalDomain)
 
-HTTPpost
+[HTTPpost](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.HTTPpost)
 
-HTTPget
+[HTTPget](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.HTTPget)
 
-convertJSON
+[convertJSON](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.convertJSON)
 
-convertString
+[convertString](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.convertString)
 
-emailText
+[emailText](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.emailText)
 
-userSettings
+[userSettings](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.userSettings)
 
-getDateTimeString
+[getDateTimeString](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeString)
 
-validatePath
+[validatePath](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.validatePath)
 
-dumpError
+[dumpError](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.dumpError)
 
-notifyAdmin
+[notifyAdmin](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.notifyAdmin)
 
-isPortOpen(port, onResponse)				
+[isPortOpen(port, onResponse)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.isPortOpen)		
 
-getSystemInfo()					
+[getSystemInfo()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getSystemInfo)		
 
-hash(data, type)				
+[hash(data, type)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.hash)
 
-localISOString(date, includeSeconds)	
+[localISOString(date, includeSeconds)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.localISOString)
 
-isBinary(str)			
+[isBinary(str)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.isBinary)
 
-getLocalPort(onDone, name)	
+[getLocalPort(onDone, name)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getLocalPort)
 
-getEntryServer()	
+[getEntryServer()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getEntryServer)
 
-mixin()				
+[mixin()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.mixin)		
 
-readJSON(path)			
+[readJSON(path)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readJSON)	
 
-readFile(path, onDone)			
+[readFile(path, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readFile)			
 
-writeFile(path, file, onDone)
+[writeFile(path, file, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.writeFile)
 
-readSystemConfig(onDone)		
+[readSystemConfig(onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readSystemConfig)		
 
-writeSystemConfig(file, onDone)
+[writeSystemConfig(file, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.writeSystemConfig)
 
