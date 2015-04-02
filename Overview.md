@@ -1,4 +1,3 @@
-**ImonCloud Documentation**
 
 ImonCloud is a complete solution for building the servers used in online games and virtual worlds. Developers can develop online games faster, and deploy them easier with the ImonCloud platform. It is ImonCloud’s goal to make it possible such that even a small independent developer has the chance to create a popular game with millions of concurrent users.
 
