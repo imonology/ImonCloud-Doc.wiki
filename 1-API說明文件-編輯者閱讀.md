@@ -20,11 +20,11 @@
 
     1. IC 功能列表 新增連結與說明
 
-    已有資料 => 在連結旁邊 加上說明
+        已有資料 => 在連結旁邊 加上說明
 
         例如：[IC.Utility](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility-API%E5%88%97%E8%A1%A8)---通用工具
 
-    未有資料 => 在連結旁邊 無說明
+        未有資料 => 在連結旁邊 無說明
 
         例如：[IC.Utility](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility-API%E5%88%97%E8%A1%A8)
 
