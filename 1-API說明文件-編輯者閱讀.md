@@ -30,11 +30,11 @@
 
     2. IC.XXX API列表 新增連結語說明
 
-    已有資料 => 在連結旁邊 加上說明
+        已有資料 => 在連結旁邊 加上說明
 
         例如：[createUUID](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createUUID)---建立UUID
 
-    未有資料 => 在連結旁邊 無說明
+        未有資料 => 在連結旁邊 無說明
 
         例如：[createUUID](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createUUID)
 
