@@ -24,7 +24,7 @@
 
     標題打 API 名稱 =  IC.xxx.xxx ;
 
-    內容參照API樣板----[API 撰寫參考](https://github.com/imonology/ImonCloud-Doc/wiki/0-API%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6-%E6%92%B0%E5%AF%AB%E5%8F%83%E8%80%83)
+    內容參照API樣板----[API 撰寫參考](https://github.com/imonology/ImonCloud-Doc/wiki/1-API%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6-%E6%92%B0%E5%AF%AB%E5%8F%83%E8%80%83)
 
 + 新增API說明連結，方便編輯時，分辨有無資料存在
 
@@ -63,6 +63,6 @@
 
 文字底下加入=>--------------------------------
 
-[連結](https://github.com/imonology/ImonCloud-Doc/wiki/1-API%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6-%E7%B7%A8%E8%BC%AF%E8%80%85%E9%96%B1%E8%AE%80/_edit) => `[連結文字](連結位置)`
+[連結](https://github.com/imonology/ImonCloud-Doc/wiki/2-API%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6-%E7%B7%A8%E8%BC%AF%E8%80%85%E9%96%B1%E8%AE%80/_edit) => `[連結文字](連結位置)`
 
 
