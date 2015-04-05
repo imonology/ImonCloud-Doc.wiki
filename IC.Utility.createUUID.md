@@ -30,3 +30,4 @@ createUUID = function () {
 
     變數類型:unique
 
+    變數說明:UUID
