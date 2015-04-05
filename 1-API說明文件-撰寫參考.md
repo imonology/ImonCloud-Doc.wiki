@@ -9,39 +9,55 @@
 
 Name(i_Data1,i_Data2,o_func){
 
++ o_func(o_data1,o_data2);
+
 + return 0 ;
 + reutrn obj ;
 
 }
 
+
 變數說明
---------------------------------
-+ i_Data1 = Object
+---------------
++ 傳入(input)
 
-變數說明：傳入 連線資料 物件
+    +i_Data1 
 
-+ i_Data2 = Int
+    變數類別:  Object
 
-變數說明：傳入 人物資料 物件
+    變數說明: 用戶資料 
 
-+ o_func = callback
+    +i_Data2 
 
-說明：傳出 回傳CALLBACK(callback_data)
+    變數類別:  Int
 
-變數說明：callback_data   資料 物件
+    變數說明: 用戶編號 
 
-回傳值 說明
---------------------------------
++ 傳出(callback function)
 
-說明：回傳 return  0  , return obj 
+   + o_func(o_data1,o_data2);
 
-回傳變數說明：data 資料物件
+    變數類別:  callback function
 
-使用範例
---------------------------------
+       + o_data1
 
-範例 IC.xxx.xxx( "abc",123 , function (data) ) ;
+        變數類別: Object 
+
+        變數說明: 處理後用戶資料 
 
 
+       + o_data2
 
+        變數類別: int
+
+        變數說明: 處理後用戶編號 
+
+
++ 回傳(return)
+
+    return Math.uuidFast();	 
+
+    變數類型:unique
+
+    變數說明：傳入 人物資料 物件
 
