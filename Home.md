@@ -5,7 +5,7 @@ Welcome to the ImonCloud-Doc wiki!
 
 請在右側
 
-#PAGE
+#pages
 
 展開，找尋想要了解的API名稱。
 
