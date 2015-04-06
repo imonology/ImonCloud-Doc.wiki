@@ -1,9 +1,9 @@
 
-[createUUID](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createUUID) -- 建立新的 UUID
+[createUUID()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createUUID) -- 建立新的 UUID
 
-[createToken](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createToken)	-- 建立新的 Token			
+[createToken()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createToken)	-- 建立新的 Token			
 
-[createID](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createID)	-- 建立新的 ID				
+[createID()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createID)	-- 建立新的 ID				
 
 [getTrimedByteStringByLength(pString, trimedByteSz)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getTrimedByteStringByLength)  -- 獲得 Btye String 	
 
