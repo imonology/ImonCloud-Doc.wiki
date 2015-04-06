@@ -22,8 +22,6 @@ HTTPpost = function (url_request, data_obj, onDone, content_type, encoding) {
 變數說明
 ---------------
 + 傳入(input)
-###IC.Utility.HTTPpost(url_request, data_obj, onDone, content_type, encoding);
-
         + url_request
 
         變數類型:  String
