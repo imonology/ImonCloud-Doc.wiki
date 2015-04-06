@@ -15,7 +15,7 @@
 
 [timeoutCall(callback, timeout, msg)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.timeoutCall)  -- timeOut Callback 功能
 
-[getLocalIP](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getLocalIP)
+[getLocalIP(onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getLocalIP) -- 獲取 LOCAL IP 
 
 [getLocalDomain](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getLocalDomain)
 
