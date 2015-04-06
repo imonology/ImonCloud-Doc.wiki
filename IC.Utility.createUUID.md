@@ -26,8 +26,8 @@ createUUID = function () {
 
 + 回傳(return)
 
-    return Math.uuidFast();	 
+    + return UUID;	 
 
-    變數類型:unique
+        變數類型:unique
 
-    變數說明:UUID
+        變數說明:UUID
