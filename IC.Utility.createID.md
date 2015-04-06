@@ -26,8 +26,8 @@ createID = function () {
 
 + 回傳(return)
 
-    return ID; 
+    + return ID; 
 
-    變數類型:  Int
+        變數類型:  Int
 
-    變數說明: ID 
+        變數說明: ID 
