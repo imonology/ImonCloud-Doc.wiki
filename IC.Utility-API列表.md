@@ -9,11 +9,11 @@
 
 [clone(oldObject, level)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.clone) -- Clone 物件
 
-[asyncCall](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.asyncCall) -- Callback 功能
+[asyncCall(callback)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.asyncCall) -- Callback 功能
 
-[safeCall](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.safeCall) -- Callback 功能
+[safeCall(callback)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.safeCall) -- Callback 功能
 
-[timeoutCall](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.timeoutCall)  -- timeOut Callback 功能
+[timeoutCall(callback, timeout, msg)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.timeoutCall)  -- timeOut Callback 功能
 
 [getLocalIP](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getLocalIP)
 
