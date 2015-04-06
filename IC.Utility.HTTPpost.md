@@ -10,7 +10,7 @@ onDone = function(error, res, resObj)
 功能說明
 ------------
 
-獲得  ByteString  ，可設定獲得文字長度。
+HTTP POST 功能
 
 
 HTTPpost = function (url_request, data_obj, onDone, content_type, encoding) {
