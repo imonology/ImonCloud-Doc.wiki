@@ -5,7 +5,7 @@
 
 [createID](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createID)	-- 建立新的 ID				
 
-[getTrimedByteStringByLength](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getTrimedByteStringByLength)
+[getTrimedByteStringByLength(pString, trimedByteSz)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getTrimedByteStringByLength)  -- 獲得 Btye String 	
 
 [clone](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.clone)
 
