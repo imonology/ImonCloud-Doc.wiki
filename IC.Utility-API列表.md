@@ -23,9 +23,9 @@
 
 [HTTPget(url, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.HTTPget) -- HTTP GET 功能
 
-[convertJSON](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.convertJSON)
+[convertJSON](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.convertJSON) -- String To Json
 
-[convertString](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.convertString)
+[convertString](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.convertString) -- Json To String
 
 [emailText](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.emailText)
 
