@@ -7,7 +7,7 @@
 
 [getTrimedByteStringByLength(pString, trimedByteSz)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getTrimedByteStringByLength)  -- 獲得 Btye String 	
 
-[clone](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.clone)
+[clone](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.clone) -- Clone 物件
 
 [asyncCall](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.asyncCall)
 
