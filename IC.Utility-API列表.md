@@ -19,9 +19,9 @@
 
 [getLocalDomain()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getLocalDomain) -- 獲取 LOCAL Domain 
 
-[HTTPpost](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.HTTPpost)
+[HTTPpost(url_request, data_obj, onDone, content_type, encoding)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.HTTPpost) -- HTTP POST 功能
 
-[HTTPget](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.HTTPget)
+[HTTPget(url, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.HTTPget) -- HTTP GET 功能
 
 [convertJSON](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.convertJSON)
 
