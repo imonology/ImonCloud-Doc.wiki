@@ -1,13 +1,12 @@
 
 ###IC.Utility.convertJSON(data) ;
 
+data =  { "name" : "jon" } 
+
 功能說明
 ------------
 
-String To Json 
-
-data =  { "name" : "jon" } 
-
+文字轉成 JSON 物件，String To Json 
 
 convertJSON = function (data) {
 
