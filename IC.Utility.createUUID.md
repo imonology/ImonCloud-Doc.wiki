@@ -9,7 +9,7 @@
 
 createUUID = function () {
 
-    return Math.uuidFast();	
+    return UUID;	
 
 }
 
