@@ -9,7 +9,7 @@
 
 createToken = function () {
 
-	return rand() + rand();
+	return Token;
 
 }
 
@@ -26,7 +26,7 @@ createToken = function () {
 
 + 回傳(return)
 
-    return rand() + rand(); 
+    return Token; 
 
     變數類型:  longer Int
 
