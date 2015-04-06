@@ -13,7 +13,7 @@
 
 [safeCall](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.safeCall) -- Callback 功能
 
-[timeoutCall](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.timeoutCall)
+[timeoutCall](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.timeoutCall)  -- timeOut Callback 功能
 
 [getLocalIP](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getLocalIP)
 
