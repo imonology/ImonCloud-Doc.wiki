@@ -7,7 +7,7 @@
 建立一個 Token。
 
 
-createToken= function () {
+createToken = function () {
 
 	return rand() + rand();
 
