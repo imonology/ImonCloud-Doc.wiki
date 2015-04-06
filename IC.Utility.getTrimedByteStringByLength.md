@@ -18,7 +18,17 @@ getTrimedByteStringByLength = function (pString, trimedByteSz) {
 ---------------
 + 傳入(input)
 
-    無
+    + pString; 
+
+        變數類型:  ByteString
+
+        變數說明: 需要處理的 ByteString 
+
+    + trimedByteSz; 
+
+        變數類型:  int
+
+        變數說明: 設定長度
 
 + 傳出(callback)
 
@@ -28,6 +38,6 @@ getTrimedByteStringByLength = function (pString, trimedByteSz) {
 
     + return ByteStringByLength; 
 
-         變數類型:  String
+        變數類型:  String
 
         變數說明: 回傳設定長度的ByteString
