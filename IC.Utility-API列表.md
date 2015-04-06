@@ -3,7 +3,7 @@
 
 [createToken](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createToken)	-- 建立新的 Token			
 
-[createID](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createID)					
+[createID](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.createID)	-- 建立新的 ID				
 
 [getTrimedByteStringByLength](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getTrimedByteStringByLength)
 
