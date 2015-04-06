@@ -25,29 +25,29 @@ HTTPpost = function (url_request, data_obj, onDone, content_type, encoding) {
     
     + url_request
 
-        變數類型:  String
+   變數類型:  String
 
-        變數說明: 傳送位置的URL
+   變數說明: 傳送位置的URL
 
-        + data_obj
+    + data_obj
 
-        變數類型:  Object Data 
+   變數類型:  Object Data 
 
-        變數說明: {"NAME" : NAME }
+   變數說明: {"NAME" : NAME }
 
-        + content_type 
+   + content_type 
 
-        變數類型:  String
+   變數類型:  String
 
-        變數說明: 網頁Content設定，無指定，預設 application/json 。 
+   變數說明: 網頁Content設定，無指定，預設 application/json 。 
 
-            + content_type = form 
+   + content_type = form 
 
-        + encoding
+   + encoding
 
-        變數類型:  String
+   變數類型:  String
 
-        變數說明: 網頁編碼設定，無指定，預設 UTF8 。
+   變數說明: 網頁編碼設定，無指定，預設 UTF8 。
 
 
 + 傳出(callback)
