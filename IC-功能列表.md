@@ -3,7 +3,7 @@
 
 [IC.User](https://github.com/imonology/ImonCloud-Doc/wiki/IC.User-API%E5%88%97%E8%A1%A8)
 
-[IC.Utility](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility-API%E5%88%97%E8%A1%A8)
+[IC.Utility](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility-API%E5%88%97%E8%A1%A8)--- 通用工具
 
 
 [IC.kit](https://github.com/imonology/ImonCloud-Doc/wiki/IC.kit-API%E5%88%97%E8%A1%A8)
