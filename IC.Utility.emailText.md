@@ -1,7 +1,10 @@
 
 ###IC.Utility.emailText(msg, onSuccess, onFail) ;
 
-onDone = function(error, res, resObj)
+onSuccess= function( res )
+
+onFail= function( message )
+
 
 設定 EMAIL 資訊， 需要設定 IC.Settings.EMAIL_CONFIG 。
 
