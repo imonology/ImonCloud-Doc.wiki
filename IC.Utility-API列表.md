@@ -39,7 +39,7 @@
 
 [notifyAdmin](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.notifyAdmin) -- 傳送EMAIL 給 admin 。
 
-[isPortOpen(port, onResponse)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.isPortOpen)		
+[isPortOpen(port, onResponse)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.isPortOpen) -- 檢查 PORT 是否開啟中	
 
 [getSystemInfo()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getSystemInfo)		
 
