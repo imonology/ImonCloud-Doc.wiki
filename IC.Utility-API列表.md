@@ -47,9 +47,9 @@
 
 [localISOString(date, includeSeconds)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.localISOString)  -- ISO 時間資料  TO STRING  -- yyyy-mm-ddThh:mm:ss
 
-[isBinary(str)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.isBinary)
+[isBinary(str)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.isBinary) -- 檢查 str 是否為 Binary
 
-[getLocalPort(onDone, name)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getLocalPort)
+[getLocalPort(onDone, name)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getLocalPort) -- 獲得 Local Port 
 
 [getEntryServer()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getEntryServer)
 
