@@ -4,7 +4,7 @@
 功能說明
 ------------
 
-功能說明功能說明功能說明功能說明功能說明功能說明功能說明功能說明
+獲得 SERVER URL 。  HTTPS OR HTTP 。
 
 getEntryServer = function (secured) {
 
