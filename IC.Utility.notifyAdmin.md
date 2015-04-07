@@ -30,8 +30,6 @@ notifyAdmin = function (title, msg, email) {
 
       變數說明: EMAIL msg
 
-      + content_type = form 
-
    + email
 
       變數類型:  String
