@@ -45,7 +45,7 @@
 
 [hash(data, type)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.hash) -- hash 功能
 
-[localISOString(date, includeSeconds)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.localISOString)
+[localISOString(date, includeSeconds)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.localISOString)  -- ISO 時間資料  TO STRING  -- yyyy-mm-ddThh:mm:ss
 
 [isBinary(str)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.isBinary)
 
@@ -64,4 +64,3 @@
 [readSystemConfig(onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readSystemConfig)		
 
 [writeSystemConfig(file, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.writeSystemConfig)
-
