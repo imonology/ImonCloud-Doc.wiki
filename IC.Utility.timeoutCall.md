@@ -4,7 +4,7 @@
 功能說明
 ------------
 
-獲得  ByteString  ，可設定獲得文字長度。
+使用 Timeout 方式，執行callback 。
 
 
 timeoutCall = function (callback, timeout, msg) {
