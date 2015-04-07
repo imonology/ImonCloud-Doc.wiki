@@ -31,7 +31,7 @@
 
 [userSettings(section,name)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.userSettings) -- 回傳      g_settings[section];  g_settings[section][name];
 
-[getDateTimeString](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeString) -- 回傳時間STRING。例如 200112312359000(年月日十分秒毫秒)
+[getDateTimeString()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeString) -- 回傳時間STRING。例如 200112312359000(年月日十分秒毫秒)
 
 [validatePath](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.validatePath)
 
