@@ -33,7 +33,7 @@
 
 [getDateTimeString()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeString) -- 回傳時間STRING。例如 200112312359000(年月日十分秒毫秒)
 
-[validatePath](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.validatePath)
+[validatePath(path)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.validatePath) -- 檢查 Path 是否存在
 
 [dumpError](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.dumpError)
 
