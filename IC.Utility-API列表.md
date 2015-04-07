@@ -51,15 +51,15 @@
 
 [getLocalPort(onDone, name)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getLocalPort) -- 獲得 Local Port 
 
-[getEntryServer(secured)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getEntryServer) -- 獲得 URL 
+[getEntryServer(secured)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getEntryServer) -- 獲得 SERVER URL 
 
-[mixin()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.mixin)		
+[mixin()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.mixin) -- mix two objects into same object -- require('utils-merge')		
 
-[readJSON(path)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readJSON)	
+[readJSON(path, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readJSON) --開檔案，讀取JSON 格式
 
-[readFile(path, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readFile)			
+[readFile(path, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readFile) --開檔案，讀取資料		
 
-[writeFile(path, file, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.writeFile)
+[writeFile(path, file, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.writeFile) -- 寫入檔案
 
 [readSystemConfig(onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readSystemConfig)		
 
