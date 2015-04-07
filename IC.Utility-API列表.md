@@ -71,7 +71,7 @@
 
 [cleanArray(arg)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.cleanArray) -- 清空 ARRAY
 
-[findFiles(arg)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.findFiles)
+[findFiles(arg)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.findFiles) -- 開啟檔案清單 arg[path,onDone,sortOption,rexmatch , ctime{start,end} ,  mtime{start,end},reverse ,limit,outputFilenameOnly]
 
 [mkdirParent(dirPath, mode, callback) ](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.mkdirParent)
 
