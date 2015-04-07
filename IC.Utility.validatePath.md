@@ -1,11 +1,6 @@
 
 ###IC.Utility.validatePath(path);
 
-onDone = function(error, res, resObj)
-
-
-
-
 功能說明
 ------------
 
