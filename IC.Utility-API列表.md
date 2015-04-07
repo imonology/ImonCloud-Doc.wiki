@@ -27,7 +27,7 @@
 
 [convertString(obj)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.convertString) -- Json To String
 
-[emailText](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.emailText)
+[emailText(msg, onSuccess, onFail)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.emailText) -- 發送EMAIL 功能。
 
 [userSettings](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.userSettings)
 
