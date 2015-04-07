@@ -67,7 +67,7 @@
 
 [getDateTimeJson(date)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeJson) -- 獲得 DATE JSON 格式 
 
-[getDateTimeTS(arg)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeTS) -- 獲得 DATE STRING 格式
+[getDateTimeTS(arg)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeTS) -- 獲得 DATE STRING 格式  yyyymmdd-hhmmss
 
 [cleanArray](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.cleanArray)
 
