@@ -35,7 +35,7 @@
 
 [validatePath(path)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.validatePath) -- 檢查 Path 是否存在
 
-[dumpError](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.dumpError)
+[dumpError(err)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.dumpError) -- 加工 錯誤訊息。
 
 [notifyAdmin](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.notifyAdmin)
 
