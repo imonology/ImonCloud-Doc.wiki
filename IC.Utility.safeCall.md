@@ -1,10 +1,20 @@
 
 ###IC.Utility.safeCall(callback) ;
 
+一般 callback 方式
+
+var result = onDone(para1, para2, para3..)
+
+
+防呆 callback 方式
+var result = IC.Utility.safeCall(onDone, para1, para2, para3...)
+
+
+
 功能說明
 ------------
 
-獲得  ByteString  ，可設定獲得文字長度。
+執行 callback 的安全執行方式。
 
 
 safeCall = function (callback) {
