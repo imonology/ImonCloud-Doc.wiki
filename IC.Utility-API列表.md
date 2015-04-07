@@ -11,7 +11,7 @@
 
 [asyncCall(callback)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.asyncCall) -- Callback 功能
 
-[safeCall(callback)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.safeCall) -- Callback 功能
+[safeCall(callback)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.safeCall) -- Callback 功能 -- 有防呆機制，使用callback，建議使用
 
 [timeoutCall(callback, timeout, msg)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.timeoutCall)  -- timeOut Callback 功能
 
