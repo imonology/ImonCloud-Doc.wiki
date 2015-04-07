@@ -37,7 +37,7 @@
 
 [dumpError(err)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.dumpError) -- 加工 錯誤訊息。
 
-[notifyAdmin](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.notifyAdmin)
+[notifyAdmin](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.notifyAdmin) -- 傳送EMAIL 給 admin 。
 
 [isPortOpen(port, onResponse)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.isPortOpen)		
 
