@@ -29,6 +29,8 @@ getDateTimeJson = function (date) {
 
 };
 
+    return timeObj;
+
 
 }
 
@@ -49,4 +51,8 @@ getDateTimeJson = function (date) {
 
 + 回傳(return)
     	
-    無
+	 + return timeObj; 
+
+        變數類型:  JSON OBJECT
+
+        變數說明: JSON格式 的 DATE 資料。
