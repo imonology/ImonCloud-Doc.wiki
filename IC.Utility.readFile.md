@@ -7,11 +7,12 @@ onDone = function( res )
 功能說明
 ------------
 
-開檔案，讀取JSON 格式
+開檔案
 
 
 readFile = function (path, onDone) {
 
+	IC.fs.readFile(path, 'utf-8', function (err, data) { onData(data) }
 
 }
 
