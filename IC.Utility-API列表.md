@@ -29,7 +29,7 @@
 
 [emailText(msg, onSuccess, onFail)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.emailText) -- 發送EMAIL 功能。
 
-[userSettings](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.userSettings)
+[userSettings(section,name)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.userSettings) -- 回傳      g_settings[section];  g_settings[section][name];
 
 [getDateTimeString](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeString)
 
