@@ -65,3 +65,15 @@
 
 [writeSystemConfig(file, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.writeSystemConfig)--  write ImonCloud config -- 無說明
 
+[getDateTimeJson](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeJson)
+
+[getDateTimeTS](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeTS)
+
+[cleanArray](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.cleanArray)
+
+[findFiles](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.findFiles)
+
+[mkdirParent](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.mkdirParent)
+
+[whichPartition](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.whichPartition)
+
