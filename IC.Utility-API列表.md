@@ -43,7 +43,7 @@
 
 [getSystemInfo()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getSystemInfo) -- 獲得系統資訊
 
-[hash(data, type)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.hash) -- hash 功能
+[hash(data, type)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.hash) -- hash 功能 
 
 [localISOString(date, includeSeconds)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.localISOString)  -- ISO 時間資料  TO STRING  -- yyyy-mm-ddThh:mm:ss
 
@@ -53,7 +53,7 @@
 
 [getEntryServer(secured)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getEntryServer) -- 獲得 SERVER URL 
 
-[mixin()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.mixin) -- mix two objects into same object -- require('utils-merge')		
+[mixin()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.mixin) -- mix two objects into same object -- require('utils-merge') -- 無說明
 
 [readJSON(path, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readJSON) --開檔案，讀取JSON 格式
 
@@ -61,8 +61,7 @@
 
 [writeFile(path, file, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.writeFile) -- 寫入檔案
 
-[readSystemConfig(onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readSystemConfig)	-- read ImonCloud config
+[readSystemConfig(onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readSystemConfig)	-- read ImonCloud config -- 無說明
 
-[writeSystemConfig(file, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.writeSystemConfig)--  write ImonCloud config
-
+[writeSystemConfig(file, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.writeSystemConfig)--  write ImonCloud config -- 無說明
 
