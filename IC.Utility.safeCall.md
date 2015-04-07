@@ -7,6 +7,7 @@ var result = onDone(para1, para2, para3..)
 
 
 防呆 callback 方式
+
 var result = IC.Utility.safeCall(onDone, para1, para2, para3...)
 
 
