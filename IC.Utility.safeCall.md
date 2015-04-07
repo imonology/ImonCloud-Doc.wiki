@@ -10,6 +10,23 @@ var result = onDone(para1, para2, para3..)
 var result = IC.Utility.safeCall(onDone, para1, para2, para3...)
 
 
+/dev/settings.js
+
+if (settings.MODE === 'dev' || settings.MODE === 'src') {
+
+    settings.SAFE_CALL        = false;
+
+}
+else if (settings.MODE === 'prod') {
+
+    settings.SAFE_CALL        = true;
+
+}
+
+
+settings.SAFE_CALL  設定 是否安全執行 callback
+
+
 
 功能說明
 ------------
