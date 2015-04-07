@@ -51,7 +51,7 @@
 
 [getLocalPort(onDone, name)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getLocalPort) -- 獲得 Local Port 
 
-[getEntryServer()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getEntryServer)
+[getEntryServer(secured)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getEntryServer) -- 獲得 URL 
 
 [mixin()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.mixin)		
 
