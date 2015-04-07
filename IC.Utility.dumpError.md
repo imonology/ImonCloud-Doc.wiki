@@ -1,5 +1,5 @@
 
-###IC.Utility.HTTPpost(url_request, data_obj, onDone, content_type, encoding);
+###IC.Utility.dumpError(err);
 
 onDone = function(error, res, resObj)
 
