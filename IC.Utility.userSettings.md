@@ -5,7 +5,7 @@
 功能說明
 ------------
 
-獲得 
+獲得  g_settings[section]; g_settings[section][name];
 
 
 userSettings = function (section, name) {
