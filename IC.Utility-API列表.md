@@ -65,9 +65,9 @@
 
 [writeSystemConfig(file, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.writeSystemConfig)--  write ImonCloud config -- 無說明
 
-[getDateTimeJson](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeJson)
+[getDateTimeJson(date)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeJson) -- 獲得 DATE JSON 格式 
 
-[getDateTimeTS](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeTS)
+[getDateTimeTS(arg)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeTS) -- 獲得 DATE STRING 格式
 
 [cleanArray](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.cleanArray)
 
@@ -76,4 +76,3 @@
 [mkdirParent](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.mkdirParent)
 
 [whichPartition](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.whichPartition)
-
