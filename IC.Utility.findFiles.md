@@ -16,6 +16,63 @@ arg.onDone(FileList);
 
 findFiles = function (arg) {
 
+	switch ( arg.sortOption ) {
+
+					case 'filenameLocale':
+
+						return a.file.localeCompare(b.file);
+
+						break;
+
+					case 'filename':
+
+						return a.file - b.file; // length of filename
+
+						break;
+
+					case 'lengthOfFilename':
+
+						return a.file.length - b.file.length; // length of filename
+
+						break;
+
+					case 'atime':
+
+						return a.stat.atime - b.stat.atime; // access time of file
+
+						break;
+
+					case 'mtime':
+
+						if (!a.stat) return 0;
+
+						if (!b.stat) return 0;
+
+						if (!a.stat.mtime) return 0;
+
+						if (!b.stat.mtime) return 0;
+
+						return a.stat.mtime - b.stat.mtime; // modification time of file
+
+						break;
+
+					case 'ctime':
+
+						return a.stat.ctime - b.stat.ctime; // creation time of file
+
+						break;
+
+					case 'filesize':
+
+						return a.stat.size - b.stat.size; // size of file
+
+						break;
+
+					default:
+					break;
+
+				}
+	
 
 }
 
