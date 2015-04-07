@@ -41,7 +41,7 @@
 
 [isPortOpen(port, onResponse)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.isPortOpen) -- 檢查 PORT 是否開啟中	
 
-[getSystemInfo()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getSystemInfo)		
+[getSystemInfo()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getSystemInfo) -- 獲得系統資訊
 
 [hash(data, type)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.hash)
 
