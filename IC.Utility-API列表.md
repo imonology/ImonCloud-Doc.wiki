@@ -43,7 +43,7 @@
 
 [getSystemInfo()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getSystemInfo) -- 獲得系統資訊
 
-[hash(data, type)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.hash)
+[hash(data, type)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.hash) -- hash 功能
 
 [localISOString(date, includeSeconds)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.localISOString)
 
