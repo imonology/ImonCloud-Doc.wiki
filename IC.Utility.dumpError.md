@@ -1,11 +1,6 @@
 
 ###IC.Utility.dumpError(err);
 
-onDone = function(error, res, resObj)
-
-
-
-
 功能說明
 ------------
 
