@@ -61,6 +61,8 @@
 
 [writeFile(path, file, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.writeFile) -- 寫入檔案
 
-[readSystemConfig(onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readSystemConfig)		
+[readSystemConfig(onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.readSystemConfig)	-- read ImonCloud config
 
-[writeSystemConfig(file, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.writeSystemConfig)
+[writeSystemConfig(file, onDone)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.writeSystemConfig)--  write ImonCloud config
+
+
