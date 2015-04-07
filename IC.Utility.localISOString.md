@@ -1,6 +1,7 @@
 
 ###IC.Utility.localISOString(date, includeSeconds);
 
+[參考資料](http://stackoverflow.com/questions/2573521/how-do-i-output-an-iso-8601-formatted-string-in-javascript)
 
 功能說明
 ------------
