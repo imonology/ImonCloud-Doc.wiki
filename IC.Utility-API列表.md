@@ -69,10 +69,10 @@
 
 [getDateTimeTS(arg)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.getDateTimeTS) -- 獲得 DATE STRING 格式  yyyymmdd-hhmmss
 
-[cleanArray](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.cleanArray)
+[cleanArray(arg)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.cleanArray) -- 清空 ARRAY
 
-[findFiles](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.findFiles)
+[findFiles(arg)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.findFiles)
 
-[mkdirParent](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.mkdirParent)
+[mkdirParent(dirPath, mode, callback) ](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.mkdirParent)
 
-[whichPartition](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.whichPartition)
+[whichPartition(arg)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Utility.whichPartition)
