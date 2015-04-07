@@ -7,8 +7,7 @@ onDone = function( res )
 功能說明
 ------------
 
-功能說明功能說明功能說明功能說明功能說明功能說明功能說明功能說明
-
+開檔案，讀取JSON 格式
 
 
 readJSON = function (path, onDone) {
