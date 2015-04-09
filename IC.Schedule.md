@@ -1,23 +1,39 @@
-IC.Schedule.setTask({id: , callback: , monthday: , weekday: , hour:, minute:, cycle: argument:, action: , suspend: , descritpion: });
+# IC.Schedule.setTask({id: , callback: , monthday: , weekday: , hour:, minute:, cycle: argument:, action: , suspend: , descritpion: });
 
-id: 
+## input
+### id: 
+task ID
 
-callback:
+### callback:
+When condition matching, the callback will be executed.
 
-monthday: 
+### monthday: 
+1 to 31
 
-weekday:
+### weekday:
+Monday, Tuesday, Wednesday, Thursday, Friday, and Sunday
 
-hour:
+### hour:
+0 to 23
 
-minute:
+### minute:
+0 to 59
 
-cycle:
+### cycle:
+supported: hourly, daily, weekly, monthly
 
-do: (modify to argument)
+### argument: 
+The argument will be the input for callback function 
 
-action:
+### action:
+The action should be the callback name which is expected to execute. 
 
-suspend:
+### suspend:
+Without delete, this task will not be executed when condition is matched.
 
-description:
+### description:
+You can give some descriptions for this task.
+
+## Output
+onDone: callback function
+The callback function will be executed, when this setTask is finished.
