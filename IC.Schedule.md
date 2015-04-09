@@ -1,8 +1,8 @@
-# IC.Schedule.setTask({id: , callback: , monthday: , weekday: , hour:, minute:, cycle: argument:, action: , suspend: , descritpion: });
+# IC.Schedule.setTask({id: , callback: , monthday: , weekday: , hour:, minute:, cycle: argument:, action: , suspend: , descritpion: , onDone: });
 
 ## input
-### id: 
-task ID
+### id: task ID
+If
 
 ### callback:
 When condition matching, the callback will be executed.
@@ -34,6 +34,35 @@ Without delete, this task will not be executed when condition is matched.
 ### description:
 You can give some descriptions for this task.
 
+### onDone: callback function
+
+The callback function will be executed when this setTask is finished.
+
 ## Output
-onDone: callback function
-The callback function will be executed, when this setTask is finished.
+{scheduleId: , message: }
+
+### scheduleId:
+
+
+
+### message:
+
+
+
+# deleteTask({id: , onDone: });
+
+# suspendTask({id: , onDone: });
+
+# resumeTask({id: , onDone: });
+
+# patchCallback({id: , action: , callback: });
+
+
+# getStatus();
+
+# enable();
+
+
+
+# disable();
+
