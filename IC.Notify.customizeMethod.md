@@ -1,38 +1,33 @@
 # IC.Notify.customizeMethod(name, cb)
-* Description:
+* Description: Add a customized notification method.
 
 ***
 
 ## Parameters
 
-1. ***dst_num***
-  * Type: `String` or `Array of String`
-  * Description: Phone number the message send to. A phone number must start with a `+` and be followed by digits, for example `+886912345678`.
-
-2. ***text***
+1. ***name***
   * Type: `String`
-  * Description: Content of the message.
+  * Description: Name of customized method.
 
-3. ***onDone***
+2. ***cb***
   * Type: `Function`
-  * Description: CallBack function.
+  * Description: Definition of customized method.
     * Parameters
-      1. ***err***
-         * Type: `Error Object`
-         * Description:
-      2. ***MIR***
+      1. ***info***
          * Type: `Object`
-         * Description: [Message Instance Resource](https://www.twilio.com/docs/api/rest/message#instance)
-
-4. *media_urls* **(optional)**
-  * Type:
-  * Description: Not yet test.
-
-5. *sp* **(optional)**
-  * Type:
-  * Description: Service provider. Not yet implement.
+         * Description: Event information.
+      2. ***user***
+         * Type: `Object`
+         * Description: User data.
 
 ## Return Value
 * None
 
 ## Example
+```
+var cb = function(info, user) {
+	console.log("Hello " + user.account);
+	console.log(info);
+};
+IC.Notify.customizeMethod("Hello", cb);
+```
