@@ -3,3 +3,6 @@
 
 * [customizeMethod(name, cb)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Notify.customizeMethod)
   * Description: Add a customized notification method.
+
+* [register(level, methods, account, cb)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Notify.IC.Notify.register)
+  * Description: Register notification methods to an event level of an account or all accounts.
