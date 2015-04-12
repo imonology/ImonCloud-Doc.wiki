@@ -13,7 +13,7 @@
   * Type: `Array of String`
   * Description: Names of notification methods which will be registered to corresponding `account` and `level`.
 
-1. ***account*** **(optional)**
+3. ***account*** **(optional)**
   * Type: `String`
   * Description: Account name. If it is not given, register `methods` to `level` of all accounts.
 
