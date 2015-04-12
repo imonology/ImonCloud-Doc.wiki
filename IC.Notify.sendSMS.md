@@ -36,3 +36,14 @@
 * None
 
 ## Example
+```
+var onDone = function (err, MIR) {
+	if (err) {
+		console.log(err.toString());
+	}
+	else {
+		console.log(MIR);
+	}
+};
+IC.Notify.sendSMS("+886912345678", "Hello World!", onDone);
+```
