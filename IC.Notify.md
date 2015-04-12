@@ -6,3 +6,6 @@
 
 * [register(level, methods, account, cb)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Notify.register)
   * Description: Register notification methods to an event level of an account or all accounts.
+
+* [subscribe(account, connection, cb)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Notify.subscribe)
+  * Description: 
