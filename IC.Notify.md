@@ -1,0 +1,1 @@
+[sendSMS(dst_num, text, onDone, media_urls, sp)](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Notify.sendSMS)
