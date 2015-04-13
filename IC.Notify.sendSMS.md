@@ -1,5 +1,5 @@
 # IC.Notify.sendSMS(dst_num, text, onDone, media_urls, sp)
-* Description: Send a SMS message to a phone number or phone numbers.
+* Description: Send an SMS message to a phone number or phone numbers.
 
 ***
 
