@@ -61,3 +61,10 @@ Name(i_Data1,i_Data2,o_func){
 
     變數說明：傳入 人物資料 物件
 
+
+
+範例
+---------------
+
+
+ IC.xxx.Name({"data1":1,"data2" :2 , 11,  function (odata1,odata2){    });
