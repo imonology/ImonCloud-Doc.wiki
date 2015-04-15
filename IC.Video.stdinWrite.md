@@ -1,52 +1,26 @@
-# IC.Video
 
-IC.Video supports to download video stream from rtsp by ffmpeg. 
+### IC.Video.stdinWrite({id:, data: , encode: })
 
+功能說明
+------------
 
-
-## setChannel
-
-
-
-## getChannel
+將資料輸入給 IC.Video 利用 stdin 輸入給 ffmpeg.
 
 
-## deleteChannel
+變數說明
+---------------
++ 傳入(input)
 
+    + {id: , data: , encode: }
 
-## getStatus
+      變數類型:  Object
 
-## stdinWrite
+      變數說明: id: video channel id; data: 資料本身; encode: 編碼方式，例如 'utf8'.
 
-## query
++ 傳出(callback)
 
+       無
 
-## record 
++ 回傳(return)
 
-## stream 
-
-## stopAllStream
-
-## stored
-
-
-## getStreamingQueues
-## setDiskFullAction
-## setNotify
-## preserve
-## registerNotifyCallback
-
-reloadChannelCache
-
-setCaptionText = function(data)
-
-queryStored
-queryLive
-
-setCaptionText
-getCaptionText
-getOldestSearchable
-
-daemon
-debug
-
+       無

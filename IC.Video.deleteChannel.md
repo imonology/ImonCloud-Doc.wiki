@@ -1,52 +1,26 @@
-# IC.Video
 
-IC.Video supports to download video stream from rtsp by ffmpeg. 
+### IC.Video.deleteChannel({id: })
 
+變數說明
+---------------
++ 傳入(input)
 
+    + {id: }
 
-## setChannel
+      變數類型:  Object
 
+      變數說明: id: video channel id
 
++ 傳出(callback)
 
-## getChannel
+       無
 
++ 回傳(return)
 
-## deleteChannel
+	+ return true | false
+		
+      變數類型:  Boolean
 
+      變數說明: true: 刪除成功; false: 刪除失敗
 
-## getStatus
-
-## stdinWrite
-
-## query
-
-
-## record 
-
-## stream 
-
-## stopAllStream
-
-## stored
-
-
-## getStreamingQueues
-## setDiskFullAction
-## setNotify
-## preserve
-## registerNotifyCallback
-
-reloadChannelCache
-
-setCaptionText = function(data)
-
-queryStored
-queryLive
-
-setCaptionText
-getCaptionText
-getOldestSearchable
-
-daemon
-debug
-
+		

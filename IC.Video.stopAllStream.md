@@ -1,52 +1,22 @@
-# IC.Video
 
-IC.Video supports to download video stream from rtsp by ffmpeg. 
-
+### IC.Video.stopAllStream()
 
 
-## setChannel
+功能說明
+------------
 
+停止一切串流/錄影。
 
+變數說明
+---------------
++ 傳入(input)
+    
+    無
 
-## getChannel
++ 傳出(callback)
 
+    無
 
-## deleteChannel
-
-
-## getStatus
-
-## stdinWrite
-
-## query
-
-
-## record 
-
-## stream 
-
-## stopAllStream
-
-## stored
-
-
-## getStreamingQueues
-## setDiskFullAction
-## setNotify
-## preserve
-## registerNotifyCallback
-
-reloadChannelCache
-
-setCaptionText = function(data)
-
-queryStored
-queryLive
-
-setCaptionText
-getCaptionText
-getOldestSearchable
-
-daemon
-debug
-
++ 回傳(return)
+    	
+    無

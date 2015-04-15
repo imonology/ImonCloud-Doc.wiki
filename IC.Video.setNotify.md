@@ -1,52 +1,30 @@
-# IC.Video
 
-IC.Video supports to download video stream from rtsp by ffmpeg. 
-
+### IC.Video.setNotify()
 
 
-## setChannel
+功能說明
+------------
 
+設定當 IC.Video 發生事件時，要觸發的 callback function.
 
+變數說明
+---------------
++ 傳入(input)
+    
+    + {onNotify: }
 
-## getChannel
+      變數類型:  Object
 
+      變數說明: onNotify 是一個 callback function, 當 IC.Video 發現錯誤事件時(例如磁碟快滿、串流錯誤)，會觸發。
 
-## deleteChannel
++ 傳出(callback)
 
+    無
 
-## getStatus
++ 回傳(return)
+    	
+	 + return true | false ; 
 
-## stdinWrite
+        變數類型:  Boolean
 
-## query
-
-
-## record 
-
-## stream 
-
-## stopAllStream
-
-## stored
-
-
-## getStreamingQueues
-## setDiskFullAction
-## setNotify
-## preserve
-## registerNotifyCallback
-
-reloadChannelCache
-
-setCaptionText = function(data)
-
-queryStored
-queryLive
-
-setCaptionText
-getCaptionText
-getOldestSearchable
-
-daemon
-debug
-
+        變數說明: 若設定成功則傳回 true; 失敗則傳回 false 。

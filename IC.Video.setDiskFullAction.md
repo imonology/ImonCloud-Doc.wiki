@@ -1,52 +1,30 @@
-# IC.Video
 
-IC.Video supports to download video stream from rtsp by ffmpeg. 
-
+### IC.Video.setDiskFullAction()
 
 
-## setChannel
+功能說明
+------------
 
+設定磁碟存檔滿時，IC.Video 所對應的動作。
 
+變數說明
+---------------
++ 傳入(input)
+    
+    + {action: }
 
-## getChannel
+      變數類型:  Object
 
+      變數說明: action: 若為 "deleteOld" 表示磁碟滿時，讓 IC.Video 刪除舊存檔; 若為 "stopAll" 表示讓 IC.Video 停止所有錄影。
 
-## deleteChannel
++ 傳出(callback)
 
+    無
 
-## getStatus
++ 回傳(return)
+    	
+	 + return true | false
 
-## stdinWrite
+        變數類型:  Boolean
 
-## query
-
-
-## record 
-
-## stream 
-
-## stopAllStream
-
-## stored
-
-
-## getStreamingQueues
-## setDiskFullAction
-## setNotify
-## preserve
-## registerNotifyCallback
-
-reloadChannelCache
-
-setCaptionText = function(data)
-
-queryStored
-queryLive
-
-setCaptionText
-getCaptionText
-getOldestSearchable
-
-daemon
-debug
-
+        變數說明: 設定動作成功則回傳 true, 不成功則回傳 false 。

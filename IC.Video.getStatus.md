@@ -1,52 +1,25 @@
-# IC.Video
 
-IC.Video supports to download video stream from rtsp by ffmpeg. 
+### IC.Video.getStatus()
 
+功能說明
+------------
 
+傳回 IC.Video 的狀態。
 
-## setChannel
+變數說明
+---------------
++ 傳入(input)
 
+       無
 
++ 傳出(callback)
 
-## getChannel
+       無
 
++ 回傳(return)
 
-## deleteChannel
+	+ {}
+	
+      變數類型:  Object
 
-
-## getStatus
-
-## stdinWrite
-
-## query
-
-
-## record 
-
-## stream 
-
-## stopAllStream
-
-## stored
-
-
-## getStreamingQueues
-## setDiskFullAction
-## setNotify
-## preserve
-## registerNotifyCallback
-
-reloadChannelCache
-
-setCaptionText = function(data)
-
-queryStored
-queryLive
-
-setCaptionText
-getCaptionText
-getOldestSearchable
-
-daemon
-debug
-
+      變數說明:  執行狀態 

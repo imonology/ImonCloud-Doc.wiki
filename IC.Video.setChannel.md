@@ -1,52 +1,36 @@
-# IC.Video
 
-IC.Video supports to download video stream from rtsp by ffmpeg. 
-
+### IC.Video.setChannel({});
 
 
-## setChannel
+功能說明
+------------
+
+新增/或設定一個新的 video channel
 
 
+變數說明
+---------------
++ 傳入(input)
+    
+    + {id: , in: , }
 
-## getChannel
+      變數類型:  Object
 
+      變數說明: id: channel id, in: [] 輸入來源, onDone: 
 
-## deleteChannel
++ 傳出(callback)
 
+    + onDone: function ({id, message})
+		
+        變數類型:  id: String, message: String
 
-## getStatus
-
-## stdinWrite
-
-## query
-
-
-## record 
-
-## stream 
-
-## stopAllStream
-
-## stored
+        變數說明: 如果設定成功，則回傳 channel id ，其成功訊息；若不成功，則回傳錯誤，及錯誤訊息。
 
 
-## getStreamingQueues
-## setDiskFullAction
-## setNotify
-## preserve
-## registerNotifyCallback
++ 回傳(return)
+    	
+	 + return id; 
 
-reloadChannelCache
+        變數類型:  String
 
-setCaptionText = function(data)
-
-queryStored
-queryLive
-
-setCaptionText
-getCaptionText
-getOldestSearchable
-
-daemon
-debug
-
+        變數說明: channel id 。
