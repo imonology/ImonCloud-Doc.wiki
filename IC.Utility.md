@@ -1,4 +1,5 @@
 IC.Utility API列表
+---------------------------------------------------------------
 
 [createUUID()](#IC.Utility.createUUID) -- 建立新的 UUID
 
