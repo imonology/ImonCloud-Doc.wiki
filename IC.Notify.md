@@ -7,7 +7,7 @@
 * [register(level,methods,account,cb)](#icnotifyregisterlevelmethodsaccountcb)
   * Description: Register notification methods to an event level of an account or all accounts
 
-* [subscribe(account,connection,cb)](#ICNotifysubscribeaccountconnectioncb)
+* [subscribe(account,connection,cb)](#icnotifysubscribeaccountconnectioncb)
   * Description: 
 
 
