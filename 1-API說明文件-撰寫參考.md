@@ -1,9 +1,9 @@
 
 ###API LIST
 
-[API-樣板1](#API 樣板1)
+[API-樣板1](#API-樣板1)
 
-[API-樣板2](#API 樣板2)
+[API-樣板2](#API-樣板2)
 
 
 ###API-樣板1
