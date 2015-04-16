@@ -1,5 +1,5 @@
 
-[[goto | #return]] 
+[goto](#return)
 ### IC.Video.setDiskFullAction()
 
 
