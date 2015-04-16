@@ -1,5 +1,5 @@
 
-[goto return] (https://github.com/imonology/ImonCloud-Doc/wiki/IC.Video.setDiskFullAction "return") 
+[goto return] (/return/) 
 ### IC.Video.setDiskFullAction()
 
 
