@@ -1,9 +1,9 @@
 
 ###API LIST
 
-[API1](#API1)
+[API1](#api1)
 
-[API2](#API2)
+[API2](#api2)
 
 
 API1
