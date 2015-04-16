@@ -81,9 +81,10 @@ IC.Utility API列表
 [whichPartition(arg)](#icutilitywhichpartition) arg = path array
 
 
+
 ***---------------------------------------------------------------***
 
-###IC.Utility.asyncCall(callback) ;
+###IC.Utility.asyncCall(callback);
 
 功能說明
 ------------
@@ -153,7 +154,7 @@ callback 功能
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.clone(oldObject,level) ;
+###IC.Utility.clone(oldObject,level);
 
 功能說明
 ------------
@@ -199,7 +200,7 @@ Clone 物件。
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.convertJSON(data) ;
+###IC.Utility.convertJSON(data);
 
 data =  { "name" : "jon" } 
 
@@ -236,7 +237,7 @@ data =  { "name" : "jon" }
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.convertString(obj) ;
+###IC.Utility.convertString(obj);
 
 
 功能說明
@@ -422,7 +423,7 @@ data =  { "name" : "jon" }
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.emailText(msg,onSuccess,onFail) ;
+###IC.Utility.emailText(msg,onSuccess,onFail);
 
 onSuccess= function( res )
 
@@ -674,7 +675,7 @@ Date 轉 JSON 格式
 + 回傳(return)
     
     
-	 + return TimeString ; 
+	 + return TimeString; 
 
         變數類型:  String 
 
@@ -756,7 +757,7 @@ Date 轉 JSON 格式
 
 + 回傳(return)
     
-	 + return  (secured ? 'https' : 'http') URL ; 
+	 + return  (secured ? 'https' : 'http') URL; 
 
         變數類型:  string 
 
@@ -773,7 +774,7 @@ Date 轉 JSON 格式
 	
 ***---------------------------------------------------------------***
 
-###IC.Utility.getLocalDomain() ;
+###IC.Utility.getLocalDomain();
 
 功能說明
 ------------
@@ -794,7 +795,7 @@ Date 轉 JSON 格式
 
 + 回傳(return)
 
-    + return domain ;
+    + return domain;
 
         變數類型:  String
 
@@ -808,7 +809,7 @@ Date 轉 JSON 格式
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.getLocalIP(onDone) ;
+###IC.Utility.getLocalIP(onDone);
 
 功能說明
 ------------
@@ -916,7 +917,7 @@ onDone = function(res)
 
 + 回傳(return)
     
-	 + return {  } ; 
+	 + return {  }; 
 
         變數類型: Data Object 
 
@@ -982,7 +983,7 @@ return {
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.getTrimedByteStringByLength(pString,trimedByteSz) ;
+###IC.Utility.getTrimedByteStringByLength(pString,trimedByteSz);
 
 功能說明
 ------------
@@ -1077,7 +1078,7 @@ return {
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.HTTPget(url,onDone) ;
+###IC.Utility.HTTPget(url,onDone);
 
 功能說明
 ------------
@@ -1437,7 +1438,7 @@ callback = function(error)
 
         變數說明: 成功寄出 。
 
-	 + return false ; 
+	 + return false; 
 
         變數類型:  Boolean
 
@@ -1548,7 +1549,7 @@ onDone = function( res )
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.safeCall(callback) ;
+###IC.Utility.safeCall(callback);
 
 一般 callback 方式
 
@@ -1600,7 +1601,7 @@ settings.SAFE_CALL  設定 是否安全執行 callback
 
         變數類型:  boolean
 
-        變數說明: 假如 callback 不是function,回傳 false ;
+        變數說明: 假如 callback 不是function,回傳 false;
 
 	
 	
@@ -1611,7 +1612,7 @@ settings.SAFE_CALL  設定 是否安全執行 callback
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.timeoutCall(callback,timeout,msg) ;
+###IC.Utility.timeoutCall(callback,timeout,msg);
 
 功能說明
 ------------
@@ -1699,13 +1700,13 @@ settings.SAFE_CALL  設定 是否安全執行 callback
 
 + 回傳(return)
     
-    + return g_settings[section] ; 
+    + return g_settings[section]; 
 
         變數類型:  string 
 
         變數說明: 回傳 g_settings[section]。
 
-    + return g_settings[section][name] ; 
+    + return g_settings[section][name]; 
 
         變數類型:  string 
 
