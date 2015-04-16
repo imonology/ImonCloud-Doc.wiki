@@ -1,7 +1,7 @@
 
 ###API LIST
 
-API 樣板[API 樣板](#API 樣板)
+[API 樣板](#API 樣板)
 
 
 ###API 樣板
