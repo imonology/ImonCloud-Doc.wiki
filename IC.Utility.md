@@ -80,9 +80,10 @@ IC.Utility API列表
 
 [whichPartition(arg)](#ic.utility.whichpartition) arg = path array
 
+
 ***---------------------------------------------------------------***
 
-###IC.Utility.asyncCall (callback) ;
+###IC.Utility.asyncCall(callback) ;
 
 功能說明
 ------------
@@ -730,7 +731,7 @@ Date 轉 JSON 格式
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.getEntryServer (secured);
+###IC.Utility.getEntryServer(secured);
 
 功能說明
 ------------
@@ -842,7 +843,7 @@ Date 轉 JSON 格式
 	
 ***---------------------------------------------------------------***
 
-###IC.Utility.getLocalPort (onDone, name);
+###IC.Utility.getLocalPort(onDone, name);
 
 onDone = function(res)
 
@@ -1498,7 +1499,7 @@ onDone = function( res )
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.readJSON (path, onDone);
+###IC.Utility.readJSON(path, onDone);
 
 onDone = function( res )
 
@@ -1805,7 +1806,7 @@ arg = path array
 
         變數說明: partitions 。
 	
-	範例
+範例
 ---------------
 
 
@@ -1862,7 +1863,7 @@ onDone = function(Boolean)
 	
 	
 		
-	範例
+範例
 ---------------
 
 
