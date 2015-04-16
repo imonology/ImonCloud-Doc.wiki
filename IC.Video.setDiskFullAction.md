@@ -1,5 +1,5 @@
 
-<a href=#return>[goto return]</a> 
+[[goto return]] 
 ### IC.Video.setDiskFullAction()
 
 
