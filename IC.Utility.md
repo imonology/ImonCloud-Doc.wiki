@@ -8,29 +8,29 @@ IC.Utility API列表
 
 [createID()](#icutilitycreateid)	-- 建立新的 ID				
 
-[getTrimedByteStringByLength(pString, trimedByteSz)](#icutilitygettrimedbytestringbylength)  -- 獲得 Btye String 	
+[getTrimedByteStringByLength(pString,trimedByteSz)](#icutilitygettrimedbytestringbylength)  -- 獲得 Btye String 	
 
-[clone(oldObject, level)](#icutilityclone) -- Clone 物件
+[clone(oldObject,level)](#icutilityclone) -- Clone 物件
 
 [asyncCall(callback)](#icutilityasynccall) -- Callback 功能
 
 [safeCall(callback)](#icutilitysafecall) -- Callback 功能 -- 有防呆機制，使用callback，建議使用
 
-[timeoutCall(callback, timeout, msg)](#icutilitytimeoutcall)  -- timeOut Callback 功能
+[timeoutCall(callback,timeout,msg)](#icutilitytimeoutcall)  -- timeOut Callback 功能
 
 [getLocalIP(onDone)](#icutilitygetlocalip) -- 獲取 LOCAL IP 
 
 [getLocalDomain()](#icutilitygetlocaldomain) -- 獲取 LOCAL Domain 
 
-[HTTPpost(url_request, data_obj, onDone, content_type, encoding)](#icutilityhttppost) -- HTTP POST 功能
+[HTTPpost(url_request,data_obj,onDone,content_type,encoding)](#icutilityhttppost) -- HTTP POST 功能
 
-[HTTPget(url, onDone)](#icutilityhttpget) -- HTTP GET 功能
+[HTTPget(url,onDone)](#icutilityhttpget) -- HTTP GET 功能
 
 [convertJSON(data)](#icutilityconvertjson) -- String To Json
 
 [convertString(obj)](#icutilityconvertstring) -- Json To String
 
-[emailText(msg, onSuccess, onFail)](#icutilityemailtext) -- 發送EMAIL 功能。
+[emailText(msg,onSuccess,onFail)](#icutilityemailtext) -- 發送EMAIL 功能。
 
 [userSettings(section,name)](#icutilityusersettings) -- 回傳      g_settings[section];  g_settings[section][name];
 
@@ -42,31 +42,31 @@ IC.Utility API列表
 
 [notifyAdmin](#icutilitynotifyadmin) -- 傳送EMAIL 給 admin 。
 
-[isPortOpen(port, onResponse)](#icutilityisportopen) -- 檢查 PORT 是否開啟中	
+[isPortOpen(port,onResponse)](#icutilityisportopen) -- 檢查 PORT 是否開啟中	
 
 [getSystemInfo()](#icutilitygetsysteminfo) -- 獲得系統資訊
 
-[hash(data, type)](#icutilityhash) -- hash 功能 
+[hash(data,type)](#icutilityhash) -- hash 功能 
 
-[localISOString(date, includeSeconds)](#icutilitylocalisostring)  -- ISO 時間資料  TO STRING  -- yyyy-mm-ddThh:mm:ss
+[localISOString(date,includeSeconds)](#icutilitylocalisostring)  -- ISO 時間資料  TO STRING  -- yyyy-mm-ddThh:mm:ss
 
 [isBinary(str)](#icutilityisbinary) -- 檢查 str 是否為 Binary
 
-[getLocalPort(onDone, name)](#icutilitygetlocalport) -- 獲得 Local Port 
+[getLocalPort(onDone,name)](#icutilitygetlocalport) -- 獲得 Local Port 
 
 [getEntryServer(secured)](#icutilitygetentryserver) -- 獲得 SERVER URL 
 
 [mixin()](#icutilitymixin) -- mix two objects into same object -- require('utils-merge') -- 無說明
 
-[readJSON(path, onDone)](#icutilityreadjson) --開檔案，讀取JSON 格式
+[readJSON(path,onDone)](#icutilityreadjson) --開檔案，讀取JSON 格式
 
-[readFile(path, onDone)](#icutilityreadfile) --開檔案，讀取資料		
+[readFile(path,onDone)](#icutilityreadfile) --開檔案，讀取資料		
 
-[writeFile(path, file, onDone)](#icutilitywritefile) -- 寫入檔案
+[writeFile(path,file,onDone)](#icutilitywritefile) -- 寫入檔案
 
 [readSystemConfig(onDone)](#icutilityreadsystemconfig)	-- read ImonCloud config -- 無說明
 
-[writeSystemConfig(file, onDone)](#icutilitywritesystemconfig)--  write ImonCloud config -- 無說明
+[writeSystemConfig(file,onDone)](#icutilitywritesystemconfig)--  write ImonCloud config -- 無說明
 
 [getDateTimeJson(date)](#icutilitygetdatetimejson) -- 獲得 DATE JSON 格式 
 
@@ -74,13 +74,11 @@ IC.Utility API列表
 
 [cleanArray(arg)](#icutilitycleanarray) -- 清空 ARRAY
 
-[findFiles(arg)](#icutilityfindfiles) -- 開啟檔案清單 arg[path,onDone,sortOption,rexmatch , ctime{start,end} ,  mtime{start,end},reverse ,limit,outputFilenameOnly]
+[findFiles(arg)](#icutilityfindfiles) -- 開啟檔案清單 arg[path,onDone,sortOption,rexmatch ,ctime{start,end} , mtime{start,end},reverse ,limit,outputFilenameOnly]
 
-[mkdirParent(dirPath, mode, callback) ](#icutilitymkdirparent) -- 建立 mkdir , 		fsmkdir(dirPath, mode,  callback )
+[mkdirParent(dirPath,mode,callback) ](#icutilitymkdirparent) -- 建立 mkdir ,		fsmkdir(dirPath,mode, callback )
 
 [whichPartition(arg)](#icutilitywhichpartition) arg = path array
-
-
 
 
 ***---------------------------------------------------------------***
@@ -155,7 +153,7 @@ callback 功能
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.clone(oldObject, level) ;
+###IC.Utility.clone(oldObject,level) ;
 
 功能說明
 ------------
@@ -400,7 +398,7 @@ data =  { "name" : "jon" }
 
       變數類型:  Object Data 
 
-      變數說明: {"message" : message , "stack" : stack }
+      變數說明: {"message" : message ,"stack" : stack }
 
 
 + 傳出(callback)
@@ -424,7 +422,7 @@ data =  { "name" : "jon" }
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.emailText(msg, onSuccess, onFail) ;
+###IC.Utility.emailText(msg,onSuccess,onFail) ;
 
 onSuccess= function( res )
 
@@ -494,7 +492,7 @@ onFail= function( message )
 
 ###IC.Utility.findFiles(arg);
 
-arg[path,onDone,sortOption,rexmatch , ctime{start,end} , mtime{start,end},reverse ,limit,outputFilenameOnly]
+arg[path,onDone,sortOption,rexmatch ,ctime{start,end} ,mtime{start,end},reverse ,limit,outputFilenameOnly]
 
 arg.onDone(errMsg);
 
@@ -527,9 +525,9 @@ path
 
 ,rexmatch 
 
-, ctime{start,end} 
+,ctime{start,end} 
 
-, mtime{start,end}
+,mtime{start,end}
 
 ,reverse
 
@@ -563,9 +561,9 @@ sortOption:String
 	
 rexmatch:String
 
-, ctime{start,end} :object  , start:int , end:int 
+,ctime{start,end} :object  ,start:int ,end:int 
 
-, mtime{start,end} :object  , start:int , end:int 
+,mtime{start,end} :object  ,start:int ,end:int 
 
 
  ,limit:int 
@@ -831,7 +829,7 @@ Date 轉 JSON 格式
 
 + 回傳(return)
 
-    + return IC.Utility.safeCall(onDone, localIP); 
+    + return IC.Utility.safeCall(onDone,localIP); 
 
         變數類型:  callback function
 
@@ -845,7 +843,7 @@ Date 轉 JSON 格式
 	
 ***---------------------------------------------------------------***
 
-###IC.Utility.getLocalPort(onDone, name);
+###IC.Utility.getLocalPort(onDone,name);
 
 onDone = function(res)
 
@@ -984,7 +982,7 @@ return {
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.getTrimedByteStringByLength(pString, trimedByteSz) ;
+###IC.Utility.getTrimedByteStringByLength(pString,trimedByteSz) ;
 
 功能說明
 ------------
@@ -1030,7 +1028,7 @@ return {
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.hash(data, type);
+###IC.Utility.hash(data,type);
 
 
 功能說明
@@ -1079,7 +1077,7 @@ return {
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.HTTPget(url, onDone) ;
+###IC.Utility.HTTPget(url,onDone) ;
 
 功能說明
 ------------
@@ -1124,9 +1122,9 @@ HTTP GET 功能
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.HTTPpost(url_request, data_obj, onDone, content_type, encoding);
+###IC.Utility.HTTPpost(url_request,data_obj,onDone,content_type,encoding);
 
-onDone = function(error, res, resObj)
+onDone = function(error,res,resObj)
 
 
 [參考資料](http://stackoverflow.com/questions/6158933/http-post-request-in-node-js)
@@ -1172,11 +1170,11 @@ HTTP POST 功能
 
 + 傳出(callback)
 
-   + onDone(error, res, resObj)
+   + onDone(error,res,resObj)
 
       變數類型:  callback function 
 
-      變數說明: onDone = function(error, res, resObj)
+      變數說明: onDone = function(error,res,resObj)
 
          + error 
 
@@ -1250,7 +1248,7 @@ data 是否為  Binary
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.isPortOpen(port, onResponse);
+###IC.Utility.isPortOpen(port,onResponse);
 
 	onResponse( res:boolean  );	
 
@@ -1296,7 +1294,7 @@ data 是否為  Binary
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.localISOString(date, includeSeconds);
+###IC.Utility.localISOString(date,includeSeconds);
 
 [參考資料](http://stackoverflow.com/questions/2573521/how-do-i-output-an-iso-8601-formatted-string-in-javascript)
 
@@ -1313,7 +1311,7 @@ ISO 時間資料 TO STRING -- yyyy-mm-ddThh:mm:ss
 
       變數類型:  DAtE
 
-      變數說明: new Date(), 時間物件
+      變數說明: new Date(),時間物件
 
     + includeSeconds
 
@@ -1337,7 +1335,7 @@ ISO 時間資料 TO STRING -- yyyy-mm-ddThh:mm:ss
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.mkdirParent(dirPath, mode, callback);
+###IC.Utility.mkdirParent(dirPath,mode,callback);
 
 callback = function(error)
 
@@ -1346,14 +1344,14 @@ callback = function(error)
 功能說明
 ------------
 
-建立 mkdir , fs.mkdir(dirPath, mode, callback )
+建立 mkdir ,fs.mkdir(dirPath,mode,callback )
 
 
 變數說明
 ---------------
 + 傳入(input)
     
-    + dirPath, , 
+    + dirPath,,
 
       變數類型:  String
 
@@ -1395,7 +1393,7 @@ callback = function(error)
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.notifyAdmin(title, msg, email);
+###IC.Utility.notifyAdmin(title,msg,email);
 
 
 功能說明
@@ -1453,7 +1451,7 @@ callback = function(error)
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.readFile(path, onDone);
+###IC.Utility.readFile(path,onDone);
 
 onDone = function( res )
 
@@ -1501,7 +1499,7 @@ onDone = function( res )
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.readJSON(path, onDone);
+###IC.Utility.readJSON(path,onDone);
 
 onDone = function( res )
 
@@ -1554,12 +1552,12 @@ onDone = function( res )
 
 一般 callback 方式
 
-var result = onDone(para1, para2, para3..)
+var result = onDone(para1,para2,para3..)
 
 
 防呆 callback 方式
 
-var result = IC.Utility.safeCall(onDone, para1, para2, para3...)
+var result = IC.Utility.safeCall(onDone,para1,para2,para3...)
 
 
 /dev/settings.js
@@ -1602,7 +1600,7 @@ settings.SAFE_CALL  設定 是否安全執行 callback
 
         變數類型:  boolean
 
-        變數說明: 假如 callback 不是function, 回傳 false ;
+        變數說明: 假如 callback 不是function,回傳 false ;
 
 	
 	
@@ -1613,7 +1611,7 @@ settings.SAFE_CALL  設定 是否安全執行 callback
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.timeoutCall(callback, timeout, msg) ;
+###IC.Utility.timeoutCall(callback,timeout,msg) ;
 
 功能說明
 ------------
@@ -1816,7 +1814,7 @@ arg = path array
 
 ***---------------------------------------------------------------***
 
-###IC.Utility.writeFile(path, file, onDone);
+###IC.Utility.writeFile(path,file,onDone);
 
 onDone = function(Boolean)
 
@@ -1867,5 +1865,6 @@ onDone = function(Boolean)
 		
 範例
 ---------------
+
 
 
