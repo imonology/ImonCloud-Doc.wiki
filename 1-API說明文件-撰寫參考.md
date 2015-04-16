@@ -6,7 +6,7 @@
 [API樣板2](#API樣板2)
 
 
-###API樣板1
+### API樣板1
 
  IC.xxx.Name(i_Data1,i_Data2,o_func);
 
