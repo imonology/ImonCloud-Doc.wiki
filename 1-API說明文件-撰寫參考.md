@@ -5,9 +5,8 @@
 
 [API2](#api2)
 
-
-API1
---------------------------------
+***----------------------------***
+###API1
 
  IC.xxx.Name(i_Data1,i_Data2,o_func);
 
@@ -77,8 +76,10 @@ Name(i_Data1,i_Data2,o_func){
 
  IC.xxx.Name({"data1":1,"data2" :2 , 11,  function (odata1,odata2){    });
 
-API2
---------------------------------
+
+***----------------------------***
+
+###API2
 
  IC.xxx.Name(i_Data1,i_Data2,o_func);
 
