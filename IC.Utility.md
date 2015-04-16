@@ -1,84 +1,84 @@
 IC.Utility API列表
 ---------------------------------------------------------------
 
-[createUUID()](#IC.Utility.createUUID) -- 建立新的 UUID
 
-[createToken()](#IC.Utility.createToken)	-- 建立新的 Token			
+[createUUID()](#ic.utility.createuuid) -- 建立新的 UUID
 
-[createID()](#IC.Utility.createID)	-- 建立新的 ID				
+[createToken()](#ic.utility.createtoken)	-- 建立新的 Token			
 
-[getTrimedByteStringByLength(pString, trimedByteSz)](#IC.Utility.getTrimedByteStringByLength)  -- 獲得 Btye String 	
+[createID()](#ic.utility.createid)	-- 建立新的 ID				
 
-[clone(oldObject, level)](#IC.Utility.clone) -- Clone 物件
+[getTrimedByteStringByLength(pString, trimedByteSz)](#ic.utility.gettrimedbytestringbylength)  -- 獲得 Btye String 	
 
-[asyncCall(callback)](#IC.Utility.asyncCall) -- Callback 功能
+[clone(oldObject, level)](#ic.utility.clone) -- Clone 物件
 
-[safeCall(callback)](#IC.Utility.safeCall) -- Callback 功能 -- 有防呆機制，使用callback，建議使用
+[asyncCall(callback)](#ic.utility.asynccall) -- Callback 功能
 
-[timeoutCall(callback, timeout, msg)](#IC.Utility.timeoutCall)  -- timeOut Callback 功能
+[safeCall(callback)](#ic.utility.safecall) -- Callback 功能 -- 有防呆機制，使用callback，建議使用
 
-[getLocalIP(onDone)](#IC.Utility.getLocalIP) -- 獲取 LOCAL IP 
+[timeoutCall(callback, timeout, msg)](#ic.utility.timeoutcall)  -- timeOut Callback 功能
 
-[getLocalDomain()](#IC.Utility.getLocalDomain) -- 獲取 LOCAL Domain 
+[getLocalIP(onDone)](#ic.utility.getlocalip) -- 獲取 LOCAL IP 
 
-[HTTPpost(url_request, data_obj, onDone, content_type, encoding)](#IC.Utility.HTTPpost) -- HTTP POST 功能
+[getLocalDomain()](#ic.utility.getlocaldomain) -- 獲取 LOCAL Domain 
 
-[HTTPget(url, onDone)](#IC.Utility.HTTPget) -- HTTP GET 功能
+[HTTPpost(url_request, data_obj, onDone, content_type, encoding)](#ic.utility.httppost) -- HTTP POST 功能
 
-[convertJSON(data)](#IC.Utility.convertJSON) -- String To Json
+[HTTPget(url, onDone)](#ic.utility.httpget) -- HTTP GET 功能
 
-[convertString(obj)](#IC.Utility.convertString) -- Json To String
+[convertJSON(data)](#ic.utility.convertjson) -- String To Json
 
-[emailText(msg, onSuccess, onFail)](#IC.Utility.emailText) -- 發送EMAIL 功能。
+[convertString(obj)](#ic.utility.convertstring) -- Json To String
 
-[userSettings(section,name)](#IC.Utility.userSettings) -- 回傳      g_settings[section];  g_settings[section][name];
+[emailText(msg, onSuccess, onFail)](#ic.utility.emailtext) -- 發送EMAIL 功能。
 
-[getDateTimeString()](#IC.Utility.getDateTimeString) -- 回傳時間STRING。例如 200112312359000(年月日十分秒毫秒)
+[userSettings(section,name)](#ic.utility.usersettings) -- 回傳      g_settings[section];  g_settings[section][name];
 
-[validatePath(path)](#IC.Utility.validatePath) -- 檢查 Path 是否存在
+[getDateTimeString()](#ic.utility.getdatetimestring) -- 回傳時間STRING。例如 200112312359000(年月日十分秒毫秒)
 
-[dumpError(err)](#IC.Utility.dumpError) -- 加工 錯誤訊息。
+[validatePath(path)](#ic.utility.validatepath) -- 檢查 Path 是否存在
 
-[notifyAdmin](#IC.Utility.notifyAdmin) -- 傳送EMAIL 給 admin 。
+[dumpError(err)](#ic.utility.dumperror) -- 加工 錯誤訊息。
 
-[isPortOpen(port, onResponse)](#IC.Utility.isPortOpen) -- 檢查 PORT 是否開啟中	
+[notifyAdmin](#ic.utility.notifyadmin) -- 傳送EMAIL 給 admin 。
 
-[getSystemInfo()](#IC.Utility.getSystemInfo) -- 獲得系統資訊
+[isPortOpen(port, onResponse)](#ic.utility.isportopen) -- 檢查 PORT 是否開啟中	
 
-[hash(data, type)](#IC.Utility.hash) -- hash 功能 
+[getSystemInfo()](#ic.utility.getsysteminfo) -- 獲得系統資訊
 
-[localISOString(date, includeSeconds)](#IC.Utility.localISOString)  -- ISO 時間資料  TO STRING  -- yyyy-mm-ddThh:mm:ss
+[hash(data, type)](#ic.utility.hash) -- hash 功能 
 
-[isBinary(str)](#IC.Utility.isBinary) -- 檢查 str 是否為 Binary
+[localISOString(date, includeSeconds)](#ic.utility.localisostring)  -- ISO 時間資料  TO STRING  -- yyyy-mm-ddThh:mm:ss
 
-[getLocalPort(onDone, name)](#IC.Utility.getLocalPort) -- 獲得 Local Port 
+[isBinary(str)](#ic.utility.isbinary) -- 檢查 str 是否為 Binary
 
-[getEntryServer(secured)](#IC.Utility.getEntryServer) -- 獲得 SERVER URL 
+[getLocalPort(onDone, name)](#ic.utility.getlocalport) -- 獲得 Local Port 
 
-[mixin()](#IC.Utility.mixin) -- mix two objects into same object -- require('utils-merge') -- 無說明
+[getEntryServer(secured)](#ic.utility.getentryserver) -- 獲得 SERVER URL 
 
-[readJSON(path, onDone)](#IC.Utility.readJSON) --開檔案，讀取JSON 格式
+[mixin()](#ic.utility.mixin) -- mix two objects into same object -- require('utils-merge') -- 無說明
 
-[readFile(path, onDone)](#IC.Utility.readFile) --開檔案，讀取資料		
+[readJSON(path, onDone)](#ic.utility.readjson) --開檔案，讀取JSON 格式
 
-[writeFile(path, file, onDone)](#IC.Utility.writeFile) -- 寫入檔案
+[readFile(path, onDone)](#ic.utility.readfile) --開檔案，讀取資料		
 
-[readSystemConfig(onDone)](#IC.Utility.readSystemConfig)	-- read ImonCloud config -- 無說明
+[writeFile(path, file, onDone)](#ic.utility.writefile) -- 寫入檔案
 
-[writeSystemConfig(file, onDone)](#IC.Utility.writeSystemConfig)--  write ImonCloud config -- 無說明
+[readSystemConfig(onDone)](#ic.utility.readsystemconfig)	-- read ImonCloud config -- 無說明
 
-[getDateTimeJson(date)](#IC.Utility.getDateTimeJson) -- 獲得 DATE JSON 格式 
+[writeSystemConfig(file, onDone)](#ic.utility.writesystemconfig)--  write ImonCloud config -- 無說明
 
-[getDateTimeTS(arg)](#IC.Utility.getDateTimeTS) -- 獲得 DATE STRING 格式  yyyymmdd-hhmmss
+[getDateTimeJson(date)](#ic.utility.getdatetimejson) -- 獲得 DATE JSON 格式 
 
-[cleanArray(arg)](#IC.Utility.cleanArray) -- 清空 ARRAY
+[getDateTimeTS(arg)](#ic.utility.getdatetimets) -- 獲得 DATE STRING 格式  yyyymmdd-hhmmss
 
-[findFiles(arg)](#IC.Utility.findFiles) -- 開啟檔案清單 arg[path,onDone,sortOption,rexmatch , ctime{start,end} ,  mtime{start,end},reverse ,limit,outputFilenameOnly]
+[cleanArray(arg)](#ic.utility.cleanarray) -- 清空 ARRAY
 
-[mkdirParent(dirPath, mode, callback) ](#IC.Utility.mkdirParent) -- 建立 mkdir , 		fs.mkdir(dirPath, mode,  callback )
+[findFiles(arg)](#ic.utility.findfiles) -- 開啟檔案清單 arg[path,onDone,sortOption,rexmatch , ctime{start,end} ,  mtime{start,end},reverse ,limit,outputFilenameOnly]
 
-[whichPartition(arg)](#IC.Utility.whichPartition) arg = path array
+[mkdirParent(dirPath, mode, callback) ](#ic.utility.mkdirparent) -- 建立 mkdir , 		fs.mkdir(dirPath, mode,  callback )
 
+[whichPartition(arg)](#ic.utility.whichpartition) arg = path array
 
 ***---------------------------------------------------------------***
 
