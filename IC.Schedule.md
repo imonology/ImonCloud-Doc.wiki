@@ -1,68 +1,18 @@
-# IC.Schedule.setTask({id: , callback: , monthday: , weekday: , hour:, minute:, cycle: argument:, action: , suspend: , descritpion: , onDone: });
-
-## input
-### id: task ID
-If
-
-### callback:
-When condition matching, the callback will be executed.
-
-### monthday: 
-1 to 31
-
-### weekday:
-Monday, Tuesday, Wednesday, Thursday, Friday, and Sunday
-
-### hour:
-0 to 23
-
-### minute:
-0 to 59
-
-### cycle:
-supported: hourly, daily, weekly, monthly
-
-### argument: 
-The argument will be the input for callback function 
-
-### action:
-The action should be the callback name which is expected to execute. 
-
-### suspend:
-Without delete, this task will not be executed when condition is matched.
-
-### description:
-You can give some descriptions for this task.
-
-### onDone: callback function
-
-The callback function will be executed when this setTask is finished.
-
-## Output
-{scheduleId: , message: }
-
-### scheduleId:
 
 
+[setTask()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Schedule.setTask) -- 新增/設定一個排程工作
 
-### message:
+[deleteTask()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Schedule.deleteTask) -- 刪除一個排程工作
 
+[suspendTask()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Schedule.suspendTask) -- 暫停一個排程工作(但不刪除)
 
+[resumeTask()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Schedule.resumeTask) -- 重新啟動一個已被暫停的排程工作
 
-# deleteTask({id: , onDone: });
+[patchCallback()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Schedule.patchCallback) -- 重新補上 callback function 給一個排程工作
 
-# suspendTask({id: , onDone: });
+[getStatus()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Schedule.getStatus) -- 取得 IC.Schedule 狀態
 
-# resumeTask({id: , onDone: });
+[enable()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Schedule.enable) -- 啟動 IC.Schedule 
 
-# patchCallback({id: , action: , callback: });
-
-
-# getStatus();
-
-# enable();
-
-
-
-# disable();
+[disable()](https://github.com/imonology/ImonCloud-Doc/wiki/IC.Schedule.disable) -- 停用 IC.Schedule 
 
