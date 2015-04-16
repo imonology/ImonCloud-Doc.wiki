@@ -11,5 +11,4 @@ IC.XXX API列表
 
 
 
-###[IC 功能列表](https://github.com/imonology/ImonCloud-Doc/wiki/IC-%E5%8A%9F%E8%83%BD%E5%88%97%E8%A1%A8)
-
+###[[IC 功能列表|IC 功能列表]]
