@@ -10,7 +10,7 @@
 * [subscribe(account,connection,cb)](#icnotifysubscribeaccountconnectioncb)
   * Description: Subscribe account's notification levels which have `client` method for sending online web notifications to it.
 
-* [alert(name,info,level,cb)](#icnotifyalertnameinfolevelcb)
+* [alert(name,info,level,cb)](#icnotifyalertnameinfolevel)
   * Description: Issue information to accounts who would like to receive notifications when an event occurred with specific level.
 
 ***---------------------------------------------------***
@@ -183,7 +183,7 @@ IC.Notify.subscribe("kent", event.conn, cb);
 
 ***---------------------------------------------------***
 
-# IC.Notify.alert(name,info,level,cb)
+# IC.Notify.alert(name,info,level)
 * Description: Issue information to accounts who would like to receive notifications when an event occurred with specific level.
 
 ***
@@ -202,26 +202,13 @@ IC.Notify.subscribe("kent", event.conn, cb);
   * Type: `String`
   * Description: Event level.
 
-4. ***cb***
-  * Type: `Function`
-  * Description: CallBack function.
-    * Parameters
-      1. ***errs***
-        * Type: `Array of Error Object`
-        * Description:
-
 ## Return Value
 * None
 
 ## Example
 ```
 var info = {msg: "This is a test."};
-var cb = function (err) {
-	if (err) {
-		console.log(err.toString());
-	}
-};
-IC.Notify.subscribe("Hello World!", info, "black", cb);
+IC.Notify.subscribe("Hello World!", info, "black");
 ```
 
 ***---------------------------------------------------***
