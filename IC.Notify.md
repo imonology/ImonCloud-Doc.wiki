@@ -13,87 +13,7 @@
 
 ***---------------------------------------------------***
 
-#IC.Notify.customizeMethod(name,cb)
-* Description: Add a customized notification method.
-
-***
-
-## Parameters
-
-1. ***name***
-  * Type: `String`
-  * Description: Name of customized method.
-
-2. ***cb***
-  * Type: `Function`
-  * Description: Definition of customized method.
-    * Parameters
-      1. ***info***
-         * Type: `Object`
-         * Description: Event information.
-      2. ***user***
-         * Type: `Object`
-         * Description: User data.
-
-## Return Value
-* None
-
-## Example
-```
-var cb = function(info,user) {
-	console.log("Hello " + user.account);
-	console.log(info);
-};
-IC.Notify.customizeMethod("Hello",cb);
-```
-
-
-***---------------------------------------------------***
-
-#IC.Notify.register(level,methods,account,cb)
-* Description: Register notification methods to an event level of an account or all accounts.
-
-***
-
-## Parameters
-
-1. ***level***
-  * Type: `String`
-  * Description: Name of an event level.
-
-2. ***methods***
-  * Type: `Array of String`
-  * Description: Names of notification methods which will be registered to corresponding `account` and `level`.
-
-3. ***account*** **(optional)**
-  * Type: `String`
-  * Description: Account name. If it is not given,register `methods` to `level` of all accounts.
-
-4. ***cb***
-  * Type: `Function`
-  * Description: CallBack function.
-    * Parameters
-      1. ***err***
-         * Type: `Error Object`
-         * Description:
-
-## Return Value
-* None
-
-## Example
-```
-var cb = function (err) {
-	if (err) {
-		console.log(err.toString());
-	}
-};
-IC.Notify.register("red",["SMS","email","client","Hello"],"kent",cb);
-```
-
-
-***---------------------------------------------------***
-
-#IC.Notify.sendSMS(dst_num,text,onDone,media_urls,sp)
+# IC.Notify.sendSMS(dst_num,text,onDone,media_urls,sp)
 * Description: Send an SMS message to a phone number or phone numbers.
 
 ***
@@ -146,7 +66,85 @@ IC.Notify.sendSMS("+886912345678","Hello World!",onDone);
 
 ***---------------------------------------------------***
 
-#IC.Notify.subscribe(account,connection,cb)
+# IC.Notify.customizeMethod(name,cb)
+* Description: Add a customized notification method.
+
+***
+
+## Parameters
+
+1. ***name***
+  * Type: `String`
+  * Description: Name of customized method.
+
+2. ***cb***
+  * Type: `Function`
+  * Description: Definition of customized method.
+    * Parameters
+      1. ***info***
+         * Type: `Object`
+         * Description: Event information.
+      2. ***user***
+         * Type: `Object`
+         * Description: User data.
+
+## Return Value
+* None
+
+## Example
+```
+var cb = function(info,user) {
+	console.log("Hello " + user.account);
+	console.log(info);
+};
+IC.Notify.customizeMethod("Hello",cb);
+```
+
+***---------------------------------------------------***
+
+# IC.Notify.register(level,methods,account,cb)
+* Description: Register notification methods to an event level of an account or all accounts.
+
+***
+
+## Parameters
+
+1. ***level***
+  * Type: `String`
+  * Description: Name of an event level.
+
+2. ***methods***
+  * Type: `Array of String`
+  * Description: Names of notification methods which will be registered to corresponding `account` and `level`.
+
+3. ***account*** **(optional)**
+  * Type: `String`
+  * Description: Account name. If it is not given,register `methods` to `level` of all accounts.
+
+4. ***cb***
+  * Type: `Function`
+  * Description: CallBack function.
+    * Parameters
+      1. ***err***
+         * Type: `Error Object`
+         * Description:
+
+## Return Value
+* None
+
+## Example
+```
+var cb = function (err) {
+	if (err) {
+		console.log(err.toString());
+	}
+};
+IC.Notify.register("red",["SMS","email","client","Hello"],"kent",cb);
+```
+
+***---------------------------------------------------***
+
+# IC.Notify.subscribe(account,connection,cb)
 * Description: 
 
 ***
