@@ -11,7 +11,7 @@
   * Description: Subscribe account's notification levels which have `client` method for sending online web notifications to it.
 
 * [alert(name,info,level,cb)](#icnotifyalertnameinfolevel)
-  * Description: Issue information to accounts who would like to receive notifications when an event occurred with specific level.
+  * Description: Issue a notification to accounts who would like to receive it when an event occurred with specific level.
 
 ***---------------------------------------------------***
 
@@ -184,7 +184,7 @@ IC.Notify.subscribe("kent", event.conn, cb);
 ***---------------------------------------------------***
 
 # IC.Notify.alert(name,info,level)
-* Description: Issue information to accounts who would like to receive notifications when an event occurred with specific level.
+* Description: Issue a notification to accounts who would like to receive it when an event occurred with specific level.
 
 ***
 
@@ -208,7 +208,7 @@ IC.Notify.subscribe("kent", event.conn, cb);
 ## Example
 ```
 var info = {msg: "This is a test."};
-IC.Notify.subscribe("Hello World!", info, "black");
+IC.Notify.alert("Hello World!", info, "black");
 ```
 
 ***---------------------------------------------------***
