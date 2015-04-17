@@ -87,7 +87,7 @@ IC.Notify.sendSMS("+886912345678", "Hello World!", onDone);
          * Description: User data.
 
 ## Return Value
-* None
+* `true` if type of `cb` is a `Function`, otherwise `false`.
 
 ## Example
 ```
@@ -117,7 +117,7 @@ IC.Notify.customizeMethod("Hello", cb);
 
 3. ***account*** **(optional)**
   * Type: `String`
-  * Description: Account name. If it is not given,register `methods` to `level` of all accounts.
+  * Description: Account name. If it is not given, register `methods` to `level` of all accounts.
 
 4. ***cb***
   * Type: `Function`
