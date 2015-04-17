@@ -8,8 +8,7 @@
   * Description: Register notification methods to an event level of an account or all accounts
 
 * [subscribe(account,connection,cb)](#icnotifysubscribeaccountconnectioncb)
-  * Description: 
-
+  * Description: Subscribe `account`'s notification level which has `client` method for sending online web notifications to `account`
 
 ***---------------------------------------------------***
 
@@ -52,7 +51,7 @@
 
 ## Example
 ```
-var onDone = function (err,MIR) {
+var onDone = function (err, MIR) {
 	if (err) {
 		console.log(err.toString());
 	}
@@ -60,9 +59,8 @@ var onDone = function (err,MIR) {
 		console.log(MIR);
 	}
 };
-IC.Notify.sendSMS("+886912345678","Hello World!",onDone);
+IC.Notify.sendSMS("+886912345678", "Hello World!", onDone);
 ```
-
 
 ***---------------------------------------------------***
 
@@ -93,11 +91,11 @@ IC.Notify.sendSMS("+886912345678","Hello World!",onDone);
 
 ## Example
 ```
-var cb = function(info,user) {
+var cb = function(info, user) {
 	console.log("Hello " + user.account);
 	console.log(info);
 };
-IC.Notify.customizeMethod("Hello",cb);
+IC.Notify.customizeMethod("Hello", cb);
 ```
 
 ***---------------------------------------------------***
@@ -139,13 +137,13 @@ var cb = function (err) {
 		console.log(err.toString());
 	}
 };
-IC.Notify.register("red",["SMS","email","client","Hello"],"kent",cb);
+IC.Notify.register("red", ["SMS", "email", "client", "Hello"], "kent", cb);
 ```
 
 ***---------------------------------------------------***
 
 # IC.Notify.subscribe(account,connection,cb)
-* Description: 
+* Description: Subscribe `account`'s notification level which has `client` method for sending online web notifications to `account`
 
 ***
 
@@ -177,5 +175,5 @@ var cb = function (err) {
 		console.log(err.toString());
 	}
 };
-IC.Notify.subscribe("kent",event.conn,cb);
+IC.Notify.subscribe("kent", event.conn, cb);
 ```
