@@ -1,14 +1,17 @@
 * [sendSMS(dst_num,text,onDone,media_urls,sp)](#icnotifysendsmsdst_numtextondonemedia_urlssp)
-  * Description: Send an SMS message to a phone number or phone numbers
+  * Description: Send an SMS message to a phone number or phone numbers.
 
 * [customizeMethod(name,cb)](#icnotifycustomizemethodnamecb)
-  * Description: Add a customized notification method
+  * Description: Add a customized notification method.
 
 * [register(level,methods,account,cb)](#icnotifyregisterlevelmethodsaccountcb)
-  * Description: Register notification methods to an event level of an account or all accounts
+  * Description: Add an event level with notification methods to an account or all accounts. There are three built-in notification methods: `SMS`, `email`, `client`.
 
 * [subscribe(account,connection,cb)](#icnotifysubscribeaccountconnectioncb)
-  * Description: Subscribe `account`'s notification level which has `client` method for sending online web notifications to `account`
+  * Description: Subscribe account's notification levels which have `client` method for sending online web notifications to it.
+
+* [alert(name,info,level,cb)](#icnotifyalertnameinfolevelcb)
+  * Description: Issue information to accounts who would like to receive notifications when an event occurred with specific level.
 
 ***---------------------------------------------------***
 
@@ -101,7 +104,7 @@ IC.Notify.customizeMethod("Hello", cb);
 ***---------------------------------------------------***
 
 # IC.Notify.register(level,methods,account,cb)
-* Description: Register notification methods to an event level of an account or all accounts.
+* Description: Add an event level with notification methods to an account or all accounts. There are three built-in notification methods: `SMS`, `email`, `client`.
 
 ***
 
@@ -143,7 +146,7 @@ IC.Notify.register("red", ["SMS", "email", "client", "Hello"], "kent", cb);
 ***---------------------------------------------------***
 
 # IC.Notify.subscribe(account,connection,cb)
-* Description: Subscribe `account`'s notification level which has `client` method for sending online web notifications to `account`
+* Description: Subscribe account's notification levels which have `client` method for sending online web notifications to it.
 
 ***
 
@@ -177,3 +180,48 @@ var cb = function (err) {
 };
 IC.Notify.subscribe("kent", event.conn, cb);
 ```
+
+***---------------------------------------------------***
+
+# IC.Notify.alert(name,info,level,cb)
+* Description: Issue information to accounts who would like to receive notifications when an event occurred with specific level.
+
+***
+
+## Parameters
+
+1. ***name***
+  * Type: `String`
+  * Description: Event name.
+
+2. ***info***
+  * Type: `Object`
+  * Description: Object providing event information. In current version, `info` must have a `String` type property `msg` as an event description.
+
+3. ***level***
+  * Type: `String`
+  * Description: Event level.
+
+4. ***cb***
+  * Type: `Function`
+  * Description: CallBack function.
+    * Parameters
+      1. ***errs***
+        * Type: `Array of Error Object`
+        * Description:
+
+## Return Value
+* None
+
+## Example
+```
+var info = {msg: "This is a test."};
+var cb = function (err) {
+	if (err) {
+		console.log(err.toString());
+	}
+};
+IC.Notify.subscribe("Hello World!", info, "black", cb);
+```
+
+***---------------------------------------------------***
