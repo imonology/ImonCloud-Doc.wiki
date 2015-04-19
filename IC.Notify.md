@@ -28,7 +28,7 @@
 
 2. ***text***
   * Type: `String`
-  * Description: Content of a message.
+  * Description: Content of the message.
 
 3. ***onDone***
   * Type: `Function`
