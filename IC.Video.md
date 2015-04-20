@@ -9,13 +9,13 @@ IC.Video supports to download video stream from rtsp or stdin.
 
 
 
-[deleteChannel()](#deleteChannel) -- 刪除一個 video channel
+[deleteChannel()](#icvideodeletechannel) -- 刪除一個 video channel
 
-[getChannel()](#getChannel)	-- 取得 video channel			
+[getChannel()](#icvideogetchannel)	-- 取得 video channel			
 
-[getStatus()](#getStatus)	-- 取得 IC.Video 狀態 
+[getStatus()](#icvideogetstatus)	-- 取得 IC.Video 狀態 
 
-[setChannel()](#setChannel) -- 新增/設定一個 video channel
+[setChannel()](#icvideosetchannel) -- 新增/設定一個 video channel
 
 [setDiskFullAction()](#setDiskFullAction)	-- 設定磁碟屆滿動作			
 
