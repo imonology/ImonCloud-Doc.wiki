@@ -11,27 +11,27 @@ IC.Video supports to download video stream from rtsp or stdin.
 
 [deleteChannel()](#icvideodeletechannel) -- 刪除一個 video channel
 
-[getChannel()](#icvideogetchannel)	-- 取得 video channel			
+[getChannel({id: , onDone: })](#icvideogetchannel)	-- 取得 video channel			
 
 [getStatus()](#icvideogetstatus)	-- 取得 IC.Video 狀態 
 
-[setChannel()](#icvideosetchannel) -- 新增/設定一個 video channel
+[setChannel({})](#icvideosetchannel) -- 新增/設定一個 video channel
 
-[setDiskFullAction()](#setDiskFullAction)	-- 設定磁碟屆滿動作			
+[setDiskFullAction()](#icvideosetdiskfullaction)	-- 設定磁碟屆滿動作			
 
-[setNotify()](#setNotify)	-- 設定發生事件時的通知 callback function 
+[setNotify()](#icvideosetnotify)	-- 設定發生事件時的通知 callback function 
 
-[stdinWrite()](#stdinWrite) -- 對一個 video channel 寫入 stdin
+[stdinWrite()](#icvideostdinwrite) -- 對一個 video channel 寫入 stdin
 
-[stopAllStream()](#stopAllStream)	-- 停止所有的串流
+[stopAllStream()](#icvideostopallstream)	-- 停止所有的串流
 
-[stream.start()](#stream.start)	-- 啟動一個串流 
+[stream.start()](#icvideostreamstart)	-- 啟動一個串流 
 
-[stream.stop()](#stream.stop)	-- 停止一個串流 
+[stream.stop()](#icvideostreamstop)	-- 停止一個串流 
 
-[record.start()](#record.start)	-- 啟動一個錄影 
+[record.start()](#icvideorecordstart)	-- 啟動一個錄影 
 
-[record.stop()](#record.stop)	-- 停止一個錄影 
+[record.stop()](#icvideorecordstop)	-- 停止一個錄影 
 
 
 
