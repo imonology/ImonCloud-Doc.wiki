@@ -9,7 +9,7 @@ IC.Video supports to download video stream from rtsp or stdin.
 
 
 
-[deleteChannel()](#icvideodeletechannel) -- 刪除一個 video channel
+[deleteChannel({id: })](#icvideodeletechannel) -- 刪除一個 video channel
 
 [getChannel({id: , onDone: })](#icvideogetchannel)	-- 取得 video channel			
 
