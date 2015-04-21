@@ -183,7 +183,7 @@ IC.Video supports to download video stream from rtsp or stdin.
 
       變數類型:  Object
 
-      變數說明: id: video channel id; data: 資料本身; encode: 編碼方式，例如 'utf8'.
+      變數說明: id: video channel id; data: 資料本身; encode: 編碼方式，例如 'utf8' 或 'binary'.
 
 + 傳出(callback)
 
@@ -249,7 +249,7 @@ IC.Video supports to download video stream from rtsp or stdin.
 
         變數說明: 若設定成功則傳回 true; 失敗則傳回 false 。
 
-[goto](#return)
+
 
 
 ***---------------------------------------------------------------***
@@ -324,7 +324,7 @@ return
 功能說明
 ------------
 
-對一個 video channel 停止串流
+對一個 video channel 停止串流。
 
 
 變數說明
@@ -347,7 +347,7 @@ return
 
 ***---------------------------------------------------------------***
 
-### IC.Video.record.start({id: })
+### IC.Video.record.start({id: , pre_record: })
 
 
 功能說明
@@ -360,11 +360,11 @@ return
 ---------------
 + 傳入(input)
 
-    + {id:}
+    + {id: , pre_record: }
 
       變數類型:  Object
 
-      變數說明: id: video channel ID
+      變數說明: id: video channel ID; pre_record: 觸發停止錄影之前，還會另外預錄的秒數 (video channel 要已經處於串流狀態, 預錄影功能方能有效)
 
 + 傳出(callback)
 
@@ -376,7 +376,7 @@ return
 
 ***---------------------------------------------------------------***
 
-### IC.Video.record.stop({id: })
+### IC.Video.record.stop({id: , post_record: })
 
 
 功能說明
@@ -389,11 +389,11 @@ return
 ---------------
 + 傳入(input)
 
-    + {id:}
+    + {id: , post_record: }
 
       變數類型:  Object
 
-      變數說明: id: video channel ID
+      變數說明: id: video channel ID; post_record: 觸發停止錄影之後，還會繼續錄的秒數
 
 + 傳出(callback)
 
@@ -402,3 +402,10 @@ return
 + 回傳(return)
 
        無
+
+***---------------------------------------------------------------***
+實作未完成: 
+
+* post_record
+* pre_record
+* 
