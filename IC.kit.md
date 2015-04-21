@@ -1,91 +1,91 @@
 IC.kit
 ---------------------------------------------------------------
 
-+ [clone(src)](#clonesrc)
++ [clone(src)](#ickitclonesrc)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [clone(src)](#clonesrc)
++ [clone(src)](#ickitclonesrc)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [clone(src)](#clonesrc)
++ [clone(src)](#ickitclonesrc)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [AQueue()](#aqueue)
++ [AQueue()](#ickitaqueue)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [Say()](#say)
++ [Say()](#ickitsay)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [See()](#see)
++ [See()](#ickitsee)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [Sej()](#sej)
++ [Sej()](#ickitsej)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [rand()](#rand)
++ [rand()](#ickitrand)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [event(code,data)](#eventcodedata)
++ [event(code,data)](#ickiteventcodedata)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [update(code,data)](#updatecodedata)
++ [update(code,data)](#ickitupdatecodedata)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [rt(code,data)](#rtcodedata)
++ [rt(code,data)](#ickitrtcodedata)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [ex(code,data)](#excodedata)
++ [ex(code,data)](#ickitexcodedata)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [mj(code,data)](#mjcodedata)
++ [mj(code,data)](#ickitmjcodedata)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [um(code,data)](#umcodedata)
++ [um(code,data)](#ickitumcodedata)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [im(code,data)](#imcodedata)
++ [im(code,data)](#ickitimcodedata)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [ocm(code,data)](#ocmcodedata)
++ [ocm(code,data)](#ickitocmcodedata)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [icm(code,data)](#icmcodedata)
++ [icm(code,data)](#ickiticmcodedata)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [State()](#state)
++ [State()](#ickitstate)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [EventedObject()](#eventedobject)
++ [EventedObject()](#ickiteventedobject)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [ev(type,data,cb)](#evtypedatacb)
++ [ev(type,data,cb)](#ickitevtypedatacb)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [eventuality(that)](#eventualitythat)
++ [eventuality(that)](#ickiteventualitythat)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [send()](#send)
++ [send()](#ickitsend)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [recv(msg)](#recvmsg)
++ [recv(msg)](#ickitrecvmsg)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [recv2(data)](#recv2data)
++ [recv2(data)](#ickitrecv2data)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [getRecv(cb)](#getrecvcb)
++ [getRecv(cb)](#ickitgetrecvcb)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [quicklog(s,logpath)](#quicklogslogpath)
++ [quicklog(s,logpath)](#ickitquicklogslogpath)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [connector(port,ip,hndEX,hndOCM,hndICM,hndMJ)](#connectorportiphndexhndocmhndicmhndmj)
++ [connector(port,ip,hndEX,hndOCM,hndICM,hndMJ)](#ickitconnectorportiphndexhndocmhndicmhndmj)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [getEpoch()](#getepoch)
++ [getEpoch()](#ickitgetepoch)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [getDateByEpoch(epoch)](#getdatebyepochepoch)
++ [getDateByEpoch(epoch)](#ickitgetdatebyepochepoch)
     + 未編輯未編輯未編輯未編輯未編輯
 
 ***---------------------------------------------------------------***
@@ -1166,5 +1166,6 @@ IC.kit
 ---------------------------------------------------------------
 
 未編輯未編輯未編輯未編輯未編輯
+
 
 
