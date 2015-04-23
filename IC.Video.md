@@ -350,7 +350,7 @@ return
 
 ***---------------------------------------------------------------***
 
-### IC.Video.record.start({id: , pre_record: })
+### IC.Video.record.start({id: , before: })
 
 
 功能說明
@@ -363,11 +363,11 @@ return
 ---------------
 + 傳入(input)
 
-    + {id: , pre_record: }
+    + {id: , before: }
 
       變數類型:  Object
 
-      變數說明: id: video channel ID; pre_record: 觸發停止錄影之前，還會另外預錄的秒數 (video channel 要已經處於串流狀態, 預錄影功能方能有效)
+      變數說明: id: video channel ID; before: 觸發停止錄影之前，還會另外預錄的秒數 (video channel 要已經處於串流狀態, 預錄影功能方能有效)
 
 + 傳出(callback)
 
@@ -379,7 +379,7 @@ return
 
 ***---------------------------------------------------------------***
 
-### IC.Video.record.stop({id: , post_record: })
+### IC.Video.record.stop({id: , after: })
 
 
 功能說明
@@ -392,11 +392,11 @@ return
 ---------------
 + 傳入(input)
 
-    + {id: , post_record: }
+    + {id: , after: }
 
       變數類型:  Object
 
-      變數說明: id: video channel ID; post_record: 觸發停止錄影之後，還會繼續錄的秒數
+      變數說明: id: video channel ID; after: 觸發停止錄影之後，還會繼續錄的秒數
 
 + 傳出(callback)
 
