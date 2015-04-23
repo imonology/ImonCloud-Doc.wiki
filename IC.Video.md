@@ -221,7 +221,6 @@ IC.Video supports to download video stream from rtsp or stdin.
 
 ### IC.Video.setNotify()
 
-
 功能說明
 ------------
 
@@ -236,6 +235,9 @@ IC.Video supports to download video stream from rtsp or stdin.
       變數類型:  Object
 
       變數說明: onNotify 是一個 callback function, 當 IC.Video 發現錯誤事件時(例如磁碟快滿、串流錯誤)，會觸發。
+
+* 磁碟快滿時會觸發 onNotify({notify: 'diskInsufficient'})
+* 影像串流失效時會觸發 onNotify({notify: 'videoLoss'})
 
 + 傳出(callback)
 
