@@ -37,16 +37,16 @@ IC.DB
 + [getArray(clt_name,onSuccess,onFail,query,condition,start,end)](#icdbgetarrayclt_nameonsuccessonfailqueryconditionstartend)
     + 未編輯未編輯未編輯未編輯未編輯
 
-+ [getPageBySkippingDocs(clt_name,query,opts,page_num,cb)](#)
++ [getPageBySkippingDocs(clt_name,query,opts,page_num,cb)](#icdbgetpagebyskippingdocsclt_namequeryoptspage_numcb)
     + 說明：使用`skip`方式取得一個page。根據[MongoDB官方文件](http://docs.mongodb.org/manual/reference/method/cursor.skip/#cursor.skip)`skip`的數量過大會造成效能瓶頸，此API只是做驗證，若需要分頁功能建議使用`paginate`與`getPage`，或`getPageByReferDoc`。
 
-+ [getPageByReferDoc(clt_name,query,opts,refer_doc,cb)](#)
++ [getPageByReferDoc(clt_name,query,opts,refer_doc,cb)](#icdbgetpagebyreferdocclt_namequeryoptsrefer_doccb)
     + 說明：使用range-based pagination方式取得一個page。此為`paginate`及`getPage`底層使用之API。**目前因實作上的考量，排序寫死為新增至資料庫的時間由新到舊排序，若有特殊排序需求請提出討論**。
 
-+ [paginate(name,clt_name,query,opts,cb)](#)
++ [paginate(name,clt_name,query,opts,cb)](#icdbpaginatenameclt_namequeryoptscb)
     + 說明：依照給予的query條件，事先找出各頁參考點，並命名為`name`，與`getPage`搭配使用。**注意，與`name`相關的資料庫有任何更新時，必須再重新執行一次確保同步**。頁數過多會耗費較多資源及時間，在此狀況下，若不需要事先分頁的功能，建議直接使用`getPageByReferDoc`。
 
-+ [getPage(name,page_num,cb)](#)
++ [getPage(name,page_num,cb)](#icdbgetpagenamepage_numcb)
     + 說明：根據`name`取得一個page。**必須先呼叫`paginate`建立`name`**。
 
 + [updateArray(clt_name,query,data,onSuccess,onFail)](#icdbupdatearrayclt_namequerydataonsuccessonfail)
