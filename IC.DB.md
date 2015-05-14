@@ -912,12 +912,6 @@ exports.paginate = function (name, clt_name, query, opts, cb) {
 
       變數說明：主要設定`limit`屬性以限制一頁有多少筆資料（即page size），其餘參考[MongoDB文件](http://mongodb.github.io/node-mongodb-native/1.4/api-generated/collection.html#find)。
 
-    + refer_doc
-
-      變數類型：`Object`
-
-      變數說明：做為query參考點的document，使用`null`傳回第0頁，可使用`cb`回傳的`last_doc`再執行`IC.DB.getPageByReferDoc(clt_name, query, opts, last_doc, cb)`獲得下一頁，直到`last_doc`為`null`。
-
 + 傳出(callback)
 
     + cb(err)
