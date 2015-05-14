@@ -888,51 +888,45 @@ exports.paginate = function (name, clt_name, query, opts, cb) {
 
 + 傳入(input)
 
+    + name
+
+      變數類型：`String`
+
+      變數說明：隨意自訂的名稱，之後用於`getPage`。
+
     + clt_name
 
-    變數類型:
+      變數類型：`String`
 
-    變數說明:
-
-    + onSuccess
-
-    變數類型:
-
-    變數說明:
-
-    + onFail
-
-    變數類型:
-
-    變數說明:
+      變數說明：collection名稱。
 
     + query
 
-    變數類型:
+      變數類型：`Object`
 
-    變數說明:
+      變數說明：參考[MongoDB文件](http://docs.mongodb.org/manual/reference/method/db.collection.find/)。
 
-    + condition
+    + opts
 
-    變數類型:
+      變數類型：`Object`
 
-    變數說明:
+      變數說明：主要設定`limit`屬性以限制一頁有多少筆資料（即page size），其餘參考[MongoDB文件](http://mongodb.github.io/node-mongodb-native/1.4/api-generated/collection.html#find)。
 
-    + start
+    + refer_doc
 
-    變數類型:
+      變數類型：`Object`
 
-    變數說明:
+      變數說明：做為query參考點的document，使用`null`傳回第0頁，可使用`cb`回傳的`last_doc`再執行`IC.DB.getPageByReferDoc(clt_name, query, opts, last_doc, cb)`獲得下一頁，直到`last_doc`為`null`。
 
-    + end
++ 傳出(callback)
 
-    變數類型:
+    + cb(err)
 
-    變數說明:
+        + err
 
-+ 傳出(output)
+          變數類型：`Error Object`
 
-    無
+          變數說明：若無發生錯誤則為`null`。
 
 + 回傳(return)
 
@@ -941,7 +935,23 @@ exports.paginate = function (name, clt_name, query, opts, cb) {
 範例
 ---------------------------------------------------------------
 
-未編輯未編輯未編輯未編輯未編輯
+```
+var page_size = 1000;
+
+var cb_paginate = function (err_paginate) {
+	if (err_paginate) {
+		console.log(err_paginate.toString());
+	}
+	else {
+	}
+};
+
+var q = {};
+var opts = {
+	limit: page_size
+};
+IC.DB.paginate("SYS_LOG", IC.Settings.DB_NAME_SYS_EVENT, q, opts, cb_paginate);
+```
 
 
 
@@ -959,51 +969,39 @@ exports.paginate = function (name, clt_name, query, opts, cb) {
 
 + 傳入(input)
 
-    + clt_name
+    + name
 
-    變數類型:
+      變數類型：`String`
 
-    變數說明:
+      變數說明：經由`paginate`建立的名稱。
 
-    + onSuccess
+    + page_num
 
-    變數類型:
+      變數類型：`Number`
 
-    變數說明:
+      變數說明：由0開始編號的頁碼。
 
-    + onFail
++ 傳出(callback)
 
-    變數類型:
+    + cb(err, docs, last_doc)
 
-    變數說明:
+        + err
 
-    + query
+          變數類型：`Error Object`
 
-    變數類型:
+          變數說明：若無發生錯誤則為`null`。
 
-    變數說明:
+        + docs
 
-    + condition
+          變數類型：`Array`
 
-    變數類型:
+          變數說明：Query資料庫所回傳的documents。
 
-    變數說明:
+        + last_doc
 
-    + start
+          變數類型：`Object`
 
-    變數類型:
-
-    變數說明:
-
-    + end
-
-    變數類型:
-
-    變數說明:
-
-+ 傳出(output)
-
-    無
+          變數說明：當回傳的documents數量跟page size一樣為此頁最後一筆資料，否則為`null`。
 
 + 回傳(return)
 
@@ -1012,7 +1010,18 @@ exports.paginate = function (name, clt_name, query, opts, cb) {
 範例
 ---------------------------------------------------------------
 
-未編輯未編輯未編輯未編輯未編輯
+```
+var page_num = Number(event.data.pn);
+
+var cb_getPage = function (err_getPage, docs, last_doc) {
+	if (err_getPage) {
+		console.log(err_getPage.toString());
+	}
+	else {
+	}
+};
+IC.DB.getPage("SYS_LOG", page_num, cb_getPage);
+```
 
 
 
