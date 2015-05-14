@@ -698,49 +698,49 @@ IC.DB
 
     + clt_name
 
-    變數類型:
+      變數類型：`String`
 
-    變數說明:
-
-    + onSuccess
-
-    變數類型:
-
-    變數說明:
-
-    + onFail
-
-    變數類型:
-
-    變數說明:
+      變數說明：collection名稱。
 
     + query
 
-    變數類型:
+      變數類型：`Object`
 
-    變數說明:
+      變數說明：參考[MongoDB文件](http://docs.mongodb.org/manual/reference/method/db.collection.find/)。
 
-    + condition
+    + opts
 
-    變數類型:
+      變數類型：`Object`
 
-    變數說明:
+      變數說明：主要設定`limit`屬性以限制一頁有多少筆資料（即page size），其餘參考[MongoDB文件](http://mongodb.github.io/node-mongodb-native/1.4/api-generated/collection.html#find)。
 
-    + start
+    + page_num
 
-    變數類型:
+      變數類型：`Number`
 
-    變數說明:
+      變數說明：由0開始編號的頁碼。
 
-    + end
++ 傳出(callback)
 
-    變數類型:
+    + cb(err, docs, last_doc)
 
-    變數說明:
+        + err
 
-+ 傳出(output)
+          變數類型：`Error Object`
 
-    無
+          變數說明：若無發生錯誤則為`null`。
+
+        + docs
+
+          變數類型：`Array`
+
+          變數說明：Query資料庫所回傳的documents。
+
+        + last_doc
+
+          變數類型：`Object`
+
+          變數說明：當回傳的documents數量跟page size一樣為此頁最後一筆資料，否則為`null`。
 
 + 回傳(return)
 
@@ -749,7 +749,24 @@ IC.DB
 範例
 ---------------------------------------------------------------
 
-未編輯未編輯未編輯未編輯未編輯
+```
+var page_size = 1000;
+var page_num = 0;
+
+var cb = function (err, docs, last_doc) {
+	if (err) {
+		console.log(err.toString());
+	}
+	else {
+	}
+};
+
+var q = {};
+var opts = {
+	limit: page_size
+};
+IC.DB.getPageBySkippingDocs(IC.Settings.DB_NAME_SYS_EVENT, q, opts, page_num, cb);
+```
 
 
 
@@ -769,49 +786,49 @@ IC.DB
 
     + clt_name
 
-    變數類型:
+      變數類型：`String`
 
-    變數說明:
-
-    + onSuccess
-
-    變數類型:
-
-    變數說明:
-
-    + onFail
-
-    變數類型:
-
-    變數說明:
+      變數說明：collection名稱。
 
     + query
 
-    變數類型:
+      變數類型：`Object`
 
-    變數說明:
+      變數說明：參考[MongoDB文件](http://docs.mongodb.org/manual/reference/method/db.collection.find/)。
 
-    + condition
+    + opts
 
-    變數類型:
+      變數類型：`Object`
 
-    變數說明:
+      變數說明：主要設定`limit`屬性以限制一頁有多少筆資料（即page size），其餘參考[MongoDB文件](http://mongodb.github.io/node-mongodb-native/1.4/api-generated/collection.html#find)。
 
-    + start
+    + refer_doc
 
-    變數類型:
+      變數類型：`Object`
 
-    變數說明:
+      變數說明：做為query參考點的document，使用`null`傳回第0頁，可使用`cb`回傳的`last_doc`再執行`IC.DB.getPageByReferDoc(clt_name, query, opts, last_doc, cb)`獲得下一頁，直到`last_doc`為`null`。
 
-    + end
++ 傳出(callback)
 
-    變數類型:
+    + cb(err, docs, last_doc)
 
-    變數說明:
+        + err
 
-+ 傳出(output)
+          變數類型：`Error Object`
 
-    無
+          變數說明：若無發生錯誤則為`null`。
+
+        + docs
+
+          變數類型：`Array`
+
+          變數說明：Query資料庫所回傳的documents。
+
+        + last_doc
+
+          變數類型：`Object`
+
+          變數說明：當回傳的documents數量跟page size一樣為此頁最後一筆資料，否則為`null`。
 
 + 回傳(return)
 
@@ -820,7 +837,40 @@ IC.DB
 範例
 ---------------------------------------------------------------
 
-未編輯未編輯未編輯未編輯未編輯
+This is the implementation of `paginate`.
+```
+var l_Pages = {};
+
+exports.paginate = function (name, clt_name, query, opts, cb) {
+	l_Pages[name] = {
+		clt_name: clt_name,
+		query: query,
+		opts: opts,
+		refer_docs: [null]
+	};
+
+	var initReferDocs = function (err_getPageByReferDoc, docs, last_doc) {
+		if (err_getPageByReferDoc) {
+			var err = new Error(err_getPageByReferDoc.toString());
+			err.name = "paginate Error";
+			IC.Utility.safeCall(cb, err);
+		}
+		else {
+			if (last_doc) {
+				l_Pages[name].refer_docs.push(last_doc);
+				exports.getPageByReferDoc(clt_name, query, opts, last_doc, initReferDocs);
+			}
+			else {
+				if (docs.length === 0 ) {
+					l_Pages[name].refer_docs.pop();
+				}
+				IC.Utility.safeCall(cb, null);
+			}
+		}
+	};
+	exports.getPageByReferDoc(clt_name, query, opts, null, initReferDocs);
+};
+```
 
 
 
