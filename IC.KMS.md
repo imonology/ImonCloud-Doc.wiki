@@ -13,7 +13,7 @@ IC.KMS
 + [startWebRtc(i_vid,i_sdpOffer,callback,i_uid)](#ickmsstartwebrtci_vidi_sdpoffercallbacki_uid)
     + 開啟一個 WEBRTC 
 
-+ [clearWebRtcPool(i_uid)](#clearwebrtcpooli_uid)
++ [clearWebRtcPool(i_uid)](#ickmsclearwebrtcpooli_uid)
     + 釋放 WEBRTC 資源 
 
 + [getStreamDataArr()](#ickmsgetstreamdataarr)
