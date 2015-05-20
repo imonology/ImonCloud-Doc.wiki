@@ -10,7 +10,7 @@ IC.KMS
 + [delStream(i_id,callback)](#ickmsdelstreami_idcallback)
     + 刪除一個串流
 
-+ [startWebRtc(i_id,i_sdpOffer,callback)](#ickmsstartwebrtci_idi_sdpoffercallback)
++ [startWebRtc(i_vid,i_sdpOffer,callback,i_uid)](#ickmsstartwebrtci_vidi_sdpoffercallbacki_uid)
     + 開啟一個 WEBRTC 
 
 + [getStreamDataArr()](#ickmsgetstreamdataarr)
@@ -155,7 +155,7 @@ IC.KMS.init();
 
 ***---------------------------------------------------------------***
 
-###IC.KMS.startWebRtc(i_id,i_sdpOffer,callback)
+###IC.KMS.startWebRtc(i_vid,i_sdpOffer,callback,i_uid)
 
 功能說明
 ---------------------------------------------------------------
@@ -167,7 +167,7 @@ IC.KMS.init();
 
 + 傳入(input)
 
-    + i_id
+    + i_vid
 
     變數類型:字串
 
@@ -179,7 +179,11 @@ IC.KMS.init();
 
     變數說明:輸入SDPOFFER 資訊
 
-  
+      + i_uid
+
+    變數類型:字串
+
+    變數說明:使用者 ID，作用方便回收WEBRTC , 預設 undefined。
 
 + 傳出(output)
 
