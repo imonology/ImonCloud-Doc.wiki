@@ -13,6 +13,9 @@ IC.KMS
 + [startWebRtc(i_vid,i_sdpOffer,callback,i_uid)](#ickmsstartwebrtci_vidi_sdpoffercallbacki_uid)
     + 開啟一個 WEBRTC 
 
++ [clearWebRtcPool(i_uid)](#clearwebrtcpooli_uid)
+    + 釋放 WEBRTC 資源 
+
 + [getStreamDataArr()](#ickmsgetstreamdataarr)
     + 獲得串流資訊陣列
 
@@ -213,6 +216,50 @@ IC.KMS.startWebRtc(id , sdpOffer ,  function(error, sdpAnswer){
 
 
 ***---------------------------------------------------------------***
+
+###IC.KMS.clearWebRtcPool(i_uid)
+
+功能說明
+---------------------------------------------------------------
+
+釋放 WEBRTC 資源 
+
+變數說明
+---------------------------------------------------------------
+
++ 傳入(input)
+
+    + i_uid
+
+    變數類型:字串
+
+    變數說明:使用者 ID，作用方便回收WEBRTC , 預設 undefined。
+
++ 傳出(output)
+
+    無
+
++ 回傳(return)
+
+    無
+
+範例
+---------------------------------------------------------------
+
+IC.KMS.clearWebRtcPool()
+
+
+***---------------------------------------------------------------***
+
+
+
+
+
+
+
+
+
+
 
 ###IC.KMS.getStreamDataArr()
 
