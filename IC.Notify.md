@@ -13,7 +13,7 @@
 * [alert(name,info,level,cb)](#icnotifyalertnameinfolevel)
   * Description: Issue a notification to accounts who would like to receive it when an event occurred with specific level.
 
-* [ftpUpload(host,filepaths,cb)](#)
+* [ftpUpload(host,filepaths,cb)](#icnotifyftpuploadhostfilepathscb)
   * Description: Upload files to home directory of a preset user at `host`.
 
 ***---------------------------------------------------***
