@@ -229,7 +229,7 @@ IC.Notify.alert("Hello World!", info, "black");
 
 2. ***filepaths***
   * Type: `Object` or `Array of Objects`
-  * Description: Object must have two `String` type property `local` and `remote`. `local` is the filepath which will be uploaded, and `remote` is the filepath which will upload to. 
+  * Description: Object must have two `String` type property `local` and `remote`. `local` is the filepath which will be uploaded to `remote`, and `remote` is the filepath where `local` will be uploaded to. 
 
 3. ***cb***
   * Type: `Function`
