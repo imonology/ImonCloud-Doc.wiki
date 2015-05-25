@@ -14,7 +14,7 @@
   * Description: Issue a notification to accounts who would like to receive it when an event occurred with specific level.
 
 * [ftpUpload(host,filepaths,cb)](#icnotifyftpuploadhostfilepathscb)
-  * Description: Upload files to home directory of a preset user at `host`.
+  * Description: Upload files to home directory of a preset user(see `IC.Settings.ftp` in settings.js) at `host`.
 
 ***---------------------------------------------------***
 
@@ -217,7 +217,7 @@ IC.Notify.alert("Hello World!", info, "black");
 ***---------------------------------------------------***
 
 # IC.Notify.ftpUpload(host,filepaths,cb)
-* Description: Upload files to home directory of a preset user at `host`.
+* Description: Upload files to home directory of a preset user(see `IC.Settings.ftp` in settings.js) at `host`.
 
 ***
 
@@ -277,7 +277,7 @@ var filepath = [
 	}
 ];
 
-IC.Notify.ftpUpload(event.data.host, filepath, cb);
+IC.Notify.ftpUpload("src.imoncloud.com", filepath, cb);
 ```
 
 ***---------------------------------------------------***
