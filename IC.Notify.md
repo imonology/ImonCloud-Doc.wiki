@@ -13,6 +13,9 @@
 * [alert(name,info,level,cb)](#icnotifyalertnameinfolevel)
   * Description: Issue a notification to accounts who would like to receive it when an event occurred with specific level.
 
+* [ftpUpload(host,filepaths,cb)](#)
+  * Description: Upload files to home directory of a preset user at `host`.
+
 ***---------------------------------------------------***
 
 # IC.Notify.sendSMS(dst_num,text,onDone,media_urls,sp)
@@ -23,12 +26,12 @@
 ## Parameters
 
 1. ***dst_num***
-  * Type: `String` or `Array of String`
-  * Description: Phone number the message send to. A phone number must start with a `+` and be followed by digits,for example `+886912345678`.
+  * Type: `String` or `Array of Strings`
+  * Description: Phone number which a message will be sent to. A phone number must start with a `+` and be followed by digits,for example `+886912345678`.
 
 2. ***text***
   * Type: `String`
-  * Description: Content of the message.
+  * Description: Content of a message.
 
 3. ***onDone***
   * Type: `Function`
@@ -90,7 +93,7 @@ IC.Notify.sendSMS("+886912345678", "Hello World!", onDone);
          * Description: User data.
 
 ## Return Value
-* `true` if type of `cb` is a `Function`, otherwise `false`.
+* `true` if type of `cb` is `Function`, otherwise `false`.
 
 ## Example
 ```
@@ -115,7 +118,7 @@ IC.Notify.customizeMethod("Hello", cb);
   * Description: Name of an event level.
 
 2. ***methods***
-  * Type: `Array of String`
+  * Type: `Array of Strings`
   * Description: Names of notification methods which will be registered to corresponding `account` and `level`.
 
 3. ***account*** **(optional)**
@@ -209,6 +212,72 @@ IC.Notify.subscribe("kent", event.conn, cb);
 ```
 var info = {msg: "This is a test."};
 IC.Notify.alert("Hello World!", info, "black");
+```
+
+***---------------------------------------------------***
+
+# IC.Notify.ftpUpload(host,filepaths,cb)
+* Description: Upload files to home directory of a preset user at `host`.
+
+***
+
+## Parameters
+
+1. ***host***
+  * Type: `String`
+  * Description: IP address or hostname of an ftp server.
+
+2. ***filepaths***
+  * Type: `Object` or `Array of Objects`
+  * Description: Object must have two `String` type property `local` and `remote`. `local` is the filepath which will be uploaded, and `remote` is the filepath which will upload to. 
+
+3. ***cb***
+  * Type: `Function`
+  * Description: CallBack function.
+    * Parameters
+      1. ***err***
+         * Type: `Error Object`
+         * Description: When uploading files, there may be errors and `cb` may be called multiple times. In this situation use `Boolean` type property `fin` to determine the last `cb` call. An event emitter should be implemented instead of using callbacks in the future.
+
+## Return Value
+* None
+
+## Example
+```
+var cb = function (err) {
+	if (err) {
+		if (err.fin) {
+			console.log("END: " + err.toString());
+		}
+		else {
+			console.log(err.toString());
+		}
+	}
+	else {
+		event.done("OK");
+	}
+};
+
+var filepath = [
+	{
+		local: "test_ftp.tmp",
+		remote: "TEST_FTP1.tmp"
+	},
+	{
+		local: "test_ftp.tmp",
+		remote: "TEST_FTP2.tmp"
+	},
+	{
+		local: "lobby/nonexist",
+		remote: "TEST_FTP3.tmp"
+	},
+	{
+		local: "lobby/handler.js",
+		remote: "tmp/TEST_FTP4.tmp"
+	}
+];
+
+IC.Notify.ftpUpload(event.data.host, filepath, cb);
 ```
 
 ***---------------------------------------------------***
