@@ -22,8 +22,18 @@ IC.KMS
 + [getStreamDataById(i_id)](#ickmsgetstreamdatabyidi_id)
     + 獲得特定 串流資訊
 
-+ [newRecorder(file_name,callback)](#ickmsnewrecorderfile_namecallback)
-    + 新增一個 存檔功能
++ [startRecorder(i_vid,callback)](#ickmsstartrecorderi_vidcallback)
+    + 開啟 錄製影像
+
++ [stoptRecorder(i_vid,callback)](#ickmsstoptrecorderi_vidcallback)
+    + 關閉 錄製影像
+
++ [getRecorderInfo()](#ickmsgetrecorderinfo)
+    + 獲得 全部的錄製資訊
+
++ [getRecorderInfo(i_vid)](#ickmsgetrecorderinfoi_vid)
+    + 獲得 特定的ID 的錄製資訊
+
 
 ***---------------------------------------------------------------***
 
@@ -321,35 +331,42 @@ IC.KMS.clearWebRtcPool()
 ---------------------------------------------------------------
 
 
+
 ***---------------------------------------------------------------***
 
-###IC.KMS.newRecorder(file_name,callback)
+###IC.KMS.startRecorder(i_vid,callback)
 
 功能說明
 ---------------------------------------------------------------
 
-新增一個 存檔功能
+開啟 錄製影像
 
 變數說明
 ---------------------------------------------------------------
 
 + 傳入(input)
 
-    + file_name
+    + i_vid
 
-    變數類型:
+    變數類型: 字串
 
-    變數說明:
-
-    + callback
-
-    變數類型:
-
-    變數說明:
+    變數說明: 影片ID
 
 + 傳出(output)
 
-    無
+    +  callback(error,o_infoArr);
+
+        + error
+
+        變數類型:字串
+
+        變數說明:錯誤訊息 or NULL
+
+        + o_infoArr
+
+        變數類型: ARRAY( state , infoArr(url,fileName,startTime,stopTime) )  
+
+        變數說明: 錄影資訊
 
 + 回傳(return)
 
@@ -358,4 +375,119 @@ IC.KMS.clearWebRtcPool()
 範例
 ---------------------------------------------------------------
 
-未編輯未編輯未編輯未編輯未編輯
+
+
+
+***---------------------------------------------------------------***
+
+###IC.KMS.stoptRecorder(i_vid,callback)
+
+功能說明
+---------------------------------------------------------------
+
+關閉 錄製影像
+
+變數說明
+---------------------------------------------------------------
+
++ 傳入(input)
+
+    + i_vid
+
+    變數類型: 字串
+
+    變數說明: 影片ID
+
++ 傳出(output)
+
+    +  callback(error,o_infoArr);
+
+        + error
+
+        變數類型:字串
+
+        變數說明:錯誤訊息 or NULL
+
+        + o_infoArr
+
+        變數類型: ARRAY( state , infoArr(url,fileName,startTime,stopTime) )  
+
+        變數說明: 錄影資訊
+
++ 回傳(return)
+
+    無
+
+範例
+---------------------------------------------------------------
+
+
+
+***---------------------------------------------------------------***
+
+###IC.KMS.getRecorderInfo()
+
+功能說明
+---------------------------------------------------------------
+
+獲得 全部的錄製資訊
+
+變數說明
+---------------------------------------------------------------
+
++ 傳入(input)
+
+    無
+
++ 傳出(output)
+
+    無
+
++ 回傳(return)
+
+    + INFO_ARR
+
+    變數類型: 陣列 ALLARR( 0:  infoArr(url,fileName,startTime,stopTime) , 
+1 : infoArr(url,fileName,startTime,stopTime)  )
+
+    變數說明: 全部的錄影資訊
+
+範例
+---------------------------------------------------------------
+
+***---------------------------------------------------------------***
+
+###IC.KMS.getRecorderInfo(i_vid)
+
+功能說明
+---------------------------------------------------------------
+
+獲得 特定的ID 的錄製資訊
+
+變數說明
+---------------------------------------------------------------
+
++ 傳入(input)
+
+    + i_vid
+
+    變數類型: 字串
+
+    變數說明: 影片ID
+
++ 傳出(output)
+
+    無
+
++ 回傳(return)
+
+    + INFO_ARR
+
+    變數類型: 陣列 infoArr(url,fileName,startTime,stopTime) 
+				
+    變數說明: 特定的錄影資訊
+
+範例
+---------------------------------------------------------------
+
+
