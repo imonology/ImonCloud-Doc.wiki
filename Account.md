@@ -91,8 +91,11 @@ IC.Utility
 變數說明：
 
  + 傳入(input)
+
 變數名稱: i_data
+
 變數類型: object
+
 變數說明:
 --- 
 i_data = {
