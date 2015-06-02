@@ -142,7 +142,7 @@ i_data = {
 
 ***---------------------------------------------------------------***
 
-###Account.admin.listUser (i_data, o_onDone, o_onFail);
+###Account.admin.listUser (o_onDone, o_onFail);
 
 功能說明：取得使用者列表
 
@@ -279,7 +279,7 @@ i_data = {
 
 ***---------------------------------------------------------------***
 
-###Account.admin.resetAdminPassword (i_data, o_onDone, o_onFail);
+###Account.admin.resetAdminPassword (o_onDone, o_onFail);
 
 功能說明：管理者 - 忘記密碼
 
@@ -357,7 +357,7 @@ i_data = {
 
 ***---------------------------------------------------------------***
 
-###Account.group.list(i_data, o_onDone, o_onFail);
+###Account.group.list(o_onDone, o_onFail);
 
 功能說明：取得群組列表
 
@@ -547,5 +547,518 @@ i_data = {
         {
             log.Error("handlerPermissions::Account_group_listDevice() 失敗! ");
             i_event.done("Account_group_listDevice", { 'strGroupsDeviceAr': null });
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Account.group.addDevice(i_data, o_onDone, o_onFail);
+
+功能說明：群組內加入設備
+
+變數說明：
+
+ + 傳入(input)
+變數名稱: l_data 
+   變數類型: Object
+   變數說明:         l_data = 
+        {
+            strGroupsName:群組名稱,
+            strDevice:設備
+        }
+
+
+ + 傳出(output)
+變數名稱: 沒有定義
+   變數類型: bool
+   變數說明: 是否成功
+
+ + 回傳(return)
+無
+
+ + 範例:
+---
+    Account.group.addDevice(l_data,
+        function (ii_data)
+        {
+            log.Json("handlerPermissions::Account_group_addDevice ii_data", ii_data);
+            //回傳
+            i_event.done("Account_group_addDevice", { 'bRetun': ii_data });
+        },
+        function ()
+        {
+            log.Error("handlerPermissions::Account_group_addDevice() 失敗! ");
+            i_event.done("Account_group_addDevice", { 'bReturn': false });
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Account.group.deleteDevice(i_data, o_onDone, o_onFail);
+
+功能說明：群組內移除設備
+
+變數說明：
+
+ + 傳入(input)
+變數名稱: l_data 
+   變數類型: Object
+   變數說明:             l_data = 
+        {
+            strGroupsName:群組名稱,
+            strDevice:設備
+        }
+
+
+
+ + 傳出(output)
+變數名稱: 沒有定義
+   變數類型: bool
+   變數說明: 是否成功
+
+ + 回傳(return)
+無
+
+ + 範例:
+---
+    Account.group.deleteDevice(l_data,
+        function (ii_data)
+        {
+            log.Json("handlerPermissions::Account_group_deleteDevice ii_data", ii_data);
+            //回傳
+            i_event.done("Account_group_deleteDevice", { 'bRetun': ii_data });
+        },
+        function ()
+        {
+            log.Error("handlerPermissions::Account_group_deleteDevice() 失敗! ");
+            i_event.done("Account_group_deleteDevice", { 'bReturn': false });
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Account.group.addUser(i_data, o_onDone, o_onFail);
+
+功能說明：群組內加入帳號
+
+變數說明：
+
+ + 傳入(input)
+變數名稱: l_data 
+   變數類型: Object
+   變數說明:     l_data = 
+        {
+            strGroupsName:群組名稱,
+            strAccount:帳號
+        }
+
+ + 傳出(output)
+變數名稱: 沒有定義
+   變數類型: bool
+   變數說明: 是否成功
+
+ + 回傳(return)
+無
+
+ + 範例:
+---
+    Account.group.addUser(l_data,
+        function (ii_data)
+        {
+            log.Json("handlerPermissions::Account_group_addUser ii_data", ii_data);
+            //回傳
+            i_event.done("Account_group_addUser", { 'bRetun': ii_data });
+        },
+        function ()
+        {
+            log.Error("handlerPermissions::Account_group_addUser() 失敗! ");
+            i_event.done("Account_group_addUser", { 'bReturn': false });
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Account.group.deleteUser(i_data, o_onDone, o_onFail);
+
+功能說明：群組內移除帳號
+
+變數說明：
+
+ + 傳入(input)
+變數名稱: l_data 
+   變數類型: Object
+   變數說明:     l_data = 
+        {
+            strGroupsName:群組名稱,
+            strAccount:帳號
+        }
+
+ + 傳出(output)
+變數名稱: 沒有定義
+   變數類型: bool
+   變數說明: 是否成功
+
+ + 回傳(return)
+無
+
+ + 範例:
+---
+    Account.group.deleteUser(l_data,
+        function (ii_data)
+        {
+            log.Json("handlerPermissions::Account_group_deleteUser ii_data", ii_data);
+            //回傳
+            i_event.done("Account_group_deleteUser", { 'bRetun': ii_data });
+        },
+        function ()
+        {
+            log.Error("handlerPermissions::Account_group_deleteUser() 失敗! ");
+            i_event.done("Account_group_deleteUser", { 'bReturn': false });
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Account.group.setBulkDevice(i_data, o_onDone, o_onFail);
+
+功能說明：群組內重設設備列表
+
+變數說明：
+
+ + 傳入(input)
+變數名稱: l_data 
+   變數類型: Object
+   變數說明:     l_data = 
+        {
+            strGroupsName:群組名稱,
+            strDeviceAr:設備表
+        }
+
+ + 傳出(output)
+變數名稱: 沒有定義
+   變數類型: bool
+   變數說明: 是否成功
+
+ + 回傳(return)
+無
+
+ + 範例:
+---
+    Account.group.setBulkDevice(l_data,
+        function (ii_data)
+        {
+            log.Json("handlerPermissions::Account_group_setBulkDevice ii_data", ii_data);
+            //回傳
+            i_event.done("Account_group_setBulkDevice", { 'bReturn': ii_data });
+        },
+        function ()
+        {
+            log.Error("handlerPermissions::Account_group_setBulkDevice() 失敗! ");
+            i_event.done("Account_group_setBulkDevice", { 'bReturn': false });
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Account.group.setDevice(i_data, o_onDone, o_onFail);
+
+功能說明：修改設備名稱
+
+變數說明：
+
+ + 傳入(input)
+變數名稱: l_data 
+   變數類型: Object
+   變數說明:     l_data = 
+        {
+            strDevice:設備名稱,
+            strNewDevice:新設備名稱
+        }
+
+ + 傳出(output)
+變數名稱: 沒有定義
+   變數類型: bool
+   變數說明: 是否成功
+
+ + 回傳(return)
+無
+
+ + 範例:
+---
+    Account.group.setDevice(l_data,
+        function (ii_data)
+        {
+            log.Json("handlerPermissions::Account_group_setDevice ii_data", ii_data);
+            //回傳
+            i_event.done("Account_group_setDevice", { 'bReturn': ii_data });
+        },
+        function ()
+        {
+            log.Error("handlerPermissions::Account_group_setDevice() 失敗! ");
+            i_event.done("Account_group_setDevice", { 'bReturn': false });
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Account.user.login(i_data, i_connObj, o_onDone, o_onFail);
+
+功能說明：帳號登入
+
+變數說明：
+
+ + 傳入(input)
+變數名稱: l_data 
+   變數類型: Object
+   變數說明:     l_data = 
+        {
+            strAccount:帳號,
+            strPassword:密碼
+        }
+
+ + 傳出(output)
+變數名稱: l_obj
+   變數類型: Object
+   變數說明: l_obj =
+            {
+                'iReturn': 事件編號,(-99忘記密碼 1正常登入)
+                'strAccount': 使用者帳號,
+                'iLoginCount': 登入次數,
+                'strLoginTime': 登入時間,
+                'objPermissions': 權限(物件)
+            };
+
+ + 回傳(return)
+無
+
+ + 範例:
+---
+    Account.user.login(l_data, i_event.conn,
+        function (ii_data)
+        {
+            if (ii_data.bForget != undefined)
+            {
+                log.Json("handlerPermissions::Account_user_login 忘記密碼 ii_data", ii_data);
+                //回傳
+                i_event.done("ForgetPass", { 'bForget': true });
+            }
+            else
+            {
+                log.Json("handlerPermissions::Account_user_login ii_data", ii_data);
+                //回傳
+                i_event.done("Account_user_login", { 'objLogin': ii_data });
+            }
+        },
+        function ()
+        {
+            log.Error("handlerPermissions::LoginAccount() 失敗! ");
+            i_event.done("Account_user_login", { 'objLogin': null });
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Account.user.logout(i_connObj, o_onDone, o_onFail);
+
+功能說明：帳號登出
+
+變數說明：
+
+ + 傳入(input)
+無
+
+ + 傳出(output)
+變數名稱: 沒有定義
+   變數類型: bool
+   變數說明: 是否成功
+
+ + 回傳(return)
+無
+
+ + 範例:
+---
+    Account.user.logout(i_event.conn,
+        function (ii_data)
+        {
+            log.Json("handlerPermissions::Account_user_logout ii_data", ii_data);
+            //回傳
+            i_event.done("Account_user_logout", { 'bRetun': ii_data });
+        },
+        function ()
+        {
+            log.Error("handlerPermissions::Account_user_logout() 失敗! ");
+            i_event.done("Account_user_logout", { 'bReturn': false });
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Account.user.setInfo(i_data, i_strAccount, o_onDone, o_onFail);
+
+功能說明：設定帳號資訊
+
+變數說明：
+
+ + 傳入(input)
+變數名稱: l_data 
+   變數類型: Object
+   變數說明:     l_data = 
+        {
+            'strEmail':       //電子信箱
+            'bEmailNotify':   //信箱通知勾選
+            'strPhone':       //電話資料
+            'bSMSNotify':     //簡訊通知勾選
+            'strUserName':    //使用者名稱
+            'strLanguages':   //語系控制
+            'bSystemAegis':   //系統保護
+        }
+
+ + 傳出(output)
+變數名稱: 沒有定義
+   變數類型: bool
+   變數說明: 是否成功
+
+ + 回傳(return)
+無
+
+ + 範例:
+---
+    Account.user.setInfo(l_data, l_user.strAccount,
+        function (ii_data)
+        {
+            log.Json("handlerPermissions::Account_user_setInfo ii_data", ii_data);
+            //回傳
+            i_event.done("Account_user_setInfo", { 'bRetun': ii_data });
+        },
+        function ()
+        {
+            log.Error("handlerPermissions::Account_user_setInfo() 失敗! ");
+            i_event.done("Account_user_setInfo", { 'bReturn': false });
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Account.user.setPassword(i_data, i_strAccount, o_onDone, o_onFail);
+
+功能說明：修改密碼
+
+變數說明：
+
+ + 傳入(input)
+變數名稱: l_data 
+   變數類型: Object
+   變數說明:     l_data = 
+        {
+            'strOldPassword':   //原本的密碼
+            'strNewPassword':   //新的密碼
+        }
+
+ + 傳出(output)
+變數名稱: 沒有定義
+   變數類型: bool
+   變數說明: 是否成功
+
+ + 回傳(return)
+無
+
+ + 範例:
+---
+    Account.user.setPassword(l_data, l_user.strAccount,
+        function (ii_data)
+        {
+            log.Json("handlerPermissions::Account_user_setPassword ii_data", ii_data);
+            //回傳
+            i_event.done("Account_user_setPassword", { 'bRetun': ii_data });
+        },
+        function ()
+        {
+            log.Error("handlerPermissions::Account_user_setPassword() 失敗! ");
+            i_event.done("Account_user_setPassword", { 'bReturn': false });
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Account.user.getPermission(i_strAccount, o_onDone, o_onFail);
+
+功能說明：查看帳號權限
+
+變數說明：
+
+ + 傳入(input)
+無
+
+ + 傳出(output)
+變數名稱: l_obj定義
+   變數類型: Object
+   變數說明: l_obj = {
+            'bVideo': 控制錄影權限
+            'bPlayback': 操作回放權限
+            'bMoveScale': 設備位移縮放
+            'bAdjustment': 影像調整權限
+            'bSoundOutput': 聲音輸出
+            'bSetDate': 設定日期時間
+            'bSetDeviceName': 設定設備名稱
+            'bSetFPS': 設定FPS
+            'bSetSubtitle': 設定字幕打印
+            'bAlertEvent': 警報事件處理
+            'bBackup': 下載備份權限
+            'bPhotograph': 拍照畫面權限
+            'bUpdate': 軟體更新權限
+            'bLogin': 登入權限
+        };
+
+ + 回傳(return)
+無
+
+ + 範例:
+---
+    Account.user.getPermission(l_user.strAccount,
+        function (ii_data)
+        {
+            log.Json("handlerPermissions::Account_user_getPermission ii_data", ii_data);
+            //回傳
+            i_event.done("Account_user_getPermission", { 'objPermissions': ii_data });
+        },
+        function ()
+        {
+            log.Error("handlerPermissions::Account_user_getPermission() 失敗! ");
+            i_event.done("Account_user_getPermission", { 'objPermissions': null });
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Account.user.listGroup(i_data, i_strAccount, o_onDone, o_onFail);
+
+功能說明：查看群組
+
+變數說明：
+
+ + 傳入(input)
+無
+
+ + 傳出(output)
+變數名稱: l_strGroupsAr
+   變數類型: Array
+   變數說明: 群組名稱陣列
+
+ + 回傳(return)
+無
+
+ + 範例:
+---
+    Account.user.listGroup(l_data, l_user.strAccount,
+        function (ii_data)
+        {
+            log.Json("handlerPermissions::Account_user_listGroup ii_data", ii_data);
+            //回傳
+            i_event.done("Account_user_listGroup", { 'strGroupsAr': ii_data });
+        },
+        function ()
+        {
+            log.Error("handlerPermissions::Account_user_listGroup() 失敗! ");
+            i_event.done("Account_user_listGroup", { 'strGroupsAr': null });
         });
 ---
