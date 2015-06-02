@@ -109,6 +109,7 @@ strPassword:密碼
 無
 
  + 範例:
+---
     Account.admin.addUser(l_data,
         function (ii_data)
         {
@@ -121,6 +122,6 @@ strPassword:密碼
             log.Error("handlerPermissions::RegisterAccount() 失敗! ");
             i_event.done("Account_admin_addUser", { 'iRetun': -100 });
         });
-
+---
 
 ---------------------------------------------------------------
