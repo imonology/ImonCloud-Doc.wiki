@@ -1,8 +1,7 @@
 Account
 ---------------------------------------------------------------
 
-
-[admin.addUser(i_data, o_onDone, o_onFail)](#) -- 創造使用者帳號
+[admin.addUser(i_data, o_onDone, o_onFail)](#accountadminadduseri_data-o_ondone-o_onfail) -- 創造使用者帳號
 
 [admin.deleteUser(i_data, o_onDone, o_onFail)](#) -- 管理者刪除用戶		
 
