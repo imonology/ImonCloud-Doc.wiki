@@ -2,7 +2,7 @@ Account
 ---------------------------------------------------------------
 
 
-[admin.addUser()](#AccountadminaddUser) -- 創造使用者帳號
+[admin.addUser()](#accountadminaddUser) -- 創造使用者帳號
 
 [createToken()](#icutilitycreatetoken)	-- 建立新的 Token			
 
