@@ -1,8 +1,8 @@
-IC.Utility
+Account
 ---------------------------------------------------------------
 
 
-[createUUID()](#icutilitycreateuuid) -- 建立新的 UUID
+[admin.addUser()](#AccountadminaddUser) -- 創造使用者帳號
 
 [createToken()](#icutilitycreatetoken)	-- 建立新的 Token			
 
