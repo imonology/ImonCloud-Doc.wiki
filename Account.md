@@ -2,83 +2,54 @@ Account
 ---------------------------------------------------------------
 
 
-[admin.addUser()](#accountadminaddUser) -- 創造使用者帳號
+[admin.addUser(i_data, o_onDone, o_onFail)](#) -- 創造使用者帳號
 
-[createToken()](#icutilitycreatetoken)	-- 建立新的 Token			
+[admin.deleteUser(i_data, o_onDone, o_onFail)](#) -- 管理者刪除用戶		
 
-[createID()](#icutilitycreateid)	-- 建立新的 ID				
+[admin.listUser(o_onDone, o_onFail)](#) -- 管理者取得所有使用者列表				
 
-[getTrimedByteStringByLength(pString,trimedByteSz)](#icutilitygettrimedbytestringbylengthpstringtrimedbytesz)  -- 獲得 Btye String 	
+[admin.setUserPassword(i_data, o_onDone, o_onFail)](#)  -- 管理者修改用戶密碼	
 
-[clone(oldObject,level)](#icutilitycloneoldobjectlevel) -- Clone 物件
+[admin.setUserPermission(i_data, o_onDone, o_onFail)](#) -- 管理者修改用戶權限
 
-[asyncCall(callback)](#icutilityasynccallcallback) -- Callback 功能
+[admin.resetAdminPassword(o_onDone, o_onFail)](#) -- 管理者忘記密碼
 
-[safeCall(callback)](#icutilitysafecallcallback) -- Callback 功能 -- 有防呆機制，使用callback，建議使用
+[admin.setAdminPassword(i_data, o_onDone, o_onFail)](#) -- 管理者 - 重設密碼
 
-[timeoutCall(callback,timeout,msg)](#icutilitytimeoutcallcallbacktimeoutmsg)  -- timeOut Callback 功能
+[group.list(o_onDone, o_onFail)](#)  -- 管理者取得所有群組列表
 
-[getLocalIP(onDone)](#icutilitygetlocalipondone) -- 獲取 LOCAL IP 
+[group.add(i_data, o_onDone, o_onFail)](#) -- 管理者新增群組
 
-[getLocalDomain()](#icutilitygetlocaldomain) -- 獲取 LOCAL Domain 
+[group.delete(i_data, o_onDone, o_onFail)](#) -- 管理者刪除群組
 
-[HTTPpost(url_request,data_obj,onDone,content_type,encoding)](#icutilityhttpposturl_requestdata_objondonecontent_typeencoding) -- HTTP POST 功能
+[group.listUsers(i_data, o_onDone, o_onFail)](#) -- 管理者取得群組內使用者
 
-[HTTPget(url,onDone)](#icutilityhttpgeturlondone) -- HTTP GET 功能
+[group.listDevice(i_data, o_onDone, o_onFail)](#) -- 管理者取得群組內設備
 
-[convertJSON(data)](#icutilityconvertjsondata) -- String To Json
+[group.addDevice(i_data, o_onDone, o_onFail)](#) -- 管理者新增群組設備
 
-[convertString(obj)](#icutilityconvertstringobj) -- Json To String
+[group.deleteDevice(i_data, o_onDone, o_onFail)](#) -- 管理者刪除群組設備
 
-[emailText(msg,onSuccess,onFail)](#icutilityemailtextmsgonsuccessonfail) -- 發送EMAIL 功能。
+[group.addUser(i_data, o_onDone, o_onFail)](#) -- 管理者新增群組使用者
 
-[userSettings(section,name)](#icutilityusersettingssectionname) -- 回傳      g_settings[section];  g_settings[section][name];
+[group.deleteUser(i_data, o_onDone, o_onFail)](#) -- 管理者刪除群組使用者
 
-[getDateTimeString()](#icutilitygetdatetimestring) -- 回傳時間STRING。例如 200112312359000(年月日十分秒毫秒)
+[group.setBulkDevice(i_data, o_onDone, o_onFail)](#) -- 管理者重設群組設備
 
-[validatePath(path)](#icutilityvalidatepathpath) -- 檢查 Path 是否存在
+[group.setDevice(i_data, o_onDone, o_onFail)](#) -- 管理者修改設備名稱
 
-[dumpError(err)](#icutilitydumperrorerr) -- 加工 錯誤訊息。
+[user.login(i_data, i_connObj, o_onDone, o_onFail)](#) -- 登入帳號
 
-[notifyAdmin](#icutilitynotifyadmin) -- 傳送EMAIL 給 admin 。
+[user.logout(i_connObj, o_onDone, o_onFail)](#) -- 登出帳號
 
-[isPortOpen(port,onResponse)](#icutilityisportopenportonresponse) -- 檢查 PORT 是否開啟中	
+[user.setInfo(i_data, i_strAccount, o_onDone, o_onFail)](#) -- 使用者設定帳號資訊
 
-[getSystemInfo()](#icutilitygetsysteminfo) -- 獲得系統資訊
+[user.setPassword(i_data, i_strAccount, o_onDone, o_onFail)](#) -- 修改密碼
 
-[hash(data,type)](#icutilityhashdatatype) -- hash 功能 
+[user.getPermission(i_strAccount, o_onDone, o_onFail)](#) -- 使用者查看帳號權限
 
-[localISOString(date,includeSeconds)](#icutilitylocalisostringdateincludeseconds)  -- ISO 時間資料  TO STRING  -- yyyy-mm-ddThh:mm:ss
+[user.listGroup(i_data, i_strAccount, o_onDone, o_onFail)](#)  -- 使用者查看所在哪些群組
 
-[isBinary(str)](#icutilityisbinarystr) -- 檢查 str 是否為 Binary
-
-[getLocalPort(onDone,name)](#icutilitygetlocalportondonename) -- 獲得 Local Port 
-
-[getEntryServer(secured)](#icutilitygetentryserversecured) -- 獲得 SERVER URL 
-
-[mixin()](#icutilitymixin) -- mix two objects into same object -- require('utils-merge') -- 無說明
-
-[readJSON(path,onDone)](#icutilityreadjsonpathondone) --開檔案，讀取JSON 格式
-
-[readFile(path,onDone)](#icutilityreadfilepathondone) --開檔案，讀取資料		
-
-[writeFile(path,file,onDone)](#icutilitywritefilepathfileondone) -- 寫入檔案
-
-[readSystemConfig(onDone)](#icutilityreadsystemconfigondone)	-- read ImonCloud config -- 無說明
-
-[writeSystemConfig(file,onDone)](#icutilitywritesystemconfigfileondone)--  write ImonCloud config -- 無說明
-
-[getDateTimeJson(date)](#icutilitygetdatetimejsondate) -- 獲得 DATE JSON 格式 
-
-[getDateTimeTS(arg)](#icutilitygetdatetimetsarg) -- 獲得 DATE STRING 格式  yyyymmdd-hhmmss
-
-[cleanArray(arg)](#icutilitycleanarrayarg) -- 清空 ARRAY
-
-[findFiles(arg)](#icutilityfindfilesarg) -- 開啟檔案清單 arg[path,onDone,sortOption,rexmatch ,ctime{start,end} , mtime{start,end},reverse ,limit,outputFilenameOnly]
-
-[mkdirParent(dirPath,mode,callback) ](#icutilitymkdirparentdirpathmodecallback) -- 建立 mkdir ,		fsmkdir(dirPath,mode, callback )
-
-[whichPartition(arg)](#icutilitywhichpartitionarg) arg = path array
 
 
 
