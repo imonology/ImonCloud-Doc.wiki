@@ -82,7 +82,6 @@ IC.Utility
 
 
 
-
 ***---------------------------------------------------------------***
 
 ###Account.admin.addUser(i_data, o_onDone, o_onFail);
@@ -94,16 +93,17 @@ IC.Utility
  + 傳入(input)
 變數名稱: i_data
 變數類型: object
-變數說明: 
+變數說明:
+--- 
 i_data = {
 strAccount:帳號,
 strPassword:密碼
 };
-
+---
  + 傳出(output)
-變數名稱: iRetun	是否成功
-變數類型:
-變數說明:
+變數名稱: iRetun	
+變數類型: int
+變數說明: 是否成功
 
  + 回傳(return)
 無
@@ -113,13 +113,13 @@ strPassword:密碼
     Account.admin.addUser(l_data,
         function (ii_data)
         {
-            //log.Json("handlerPermissions::RegisterAccount ii_data", ii_data);
+            log.Json("handlerPermissions::Account_admin_addUserii_data", ii_data);
             //回傳
             i_event.done("Account_admin_addUser", { 'iRetun': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::RegisterAccount() 失敗! ");
+            log.Error("handlerPermissions::Account_admin_addUser() 失敗! ");
             i_event.done("Account_admin_addUser", { 'iRetun': -100 });
         });
 ---
