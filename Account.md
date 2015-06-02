@@ -91,7 +91,7 @@ IC.Utility
 
 變數說明：
 
-+傳入(input)
+ + 傳入(input)
 變數名稱: i_data
 變數類型: object
 變數說明: 
@@ -100,15 +100,15 @@ strAccount:帳號,
 strPassword:密碼
 };
 
-+傳出(output)
+ + 傳出(output)
 變數名稱: iRetun	是否成功
 變數類型:
 變數說明:
 
-+回傳(return)
+ + 回傳(return)
 無
 
-範例:
+ + 範例:
     Account.admin.addUser(l_data,
         function (ii_data)
         {
