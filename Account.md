@@ -97,17 +97,13 @@ Account
 變數類型: object
 
 變數說明:
-
 i_data = {
-
 strAccount:帳號,
-
 strPassword:密碼
-
 };
 
  + 傳出(output)
-變數名稱: iRetun	
+變數名稱: iRetun
 變數類型: int
 變數說明: 是否成功
 
