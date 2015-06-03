@@ -31,9 +31,9 @@ IC.KMS
 + [getRecorderInfo()](#ickmsgetrecorderinfo)
     + 獲得 全部的錄製資訊
 
-+ [getRecorderInfo(i_vid)](#ickmsgetrecorderinfoi_vid)
++ [getRecorderInfoById(i_vid)](#ickmsgetrecorderinfobyidi_vid)
     + 獲得 特定的ID 的錄製資訊
-
+getRecorderInfoById
 
 ***---------------------------------------------------------------***
 
@@ -457,7 +457,7 @@ IC.KMS.clearWebRtcPool()
 
 ***---------------------------------------------------------------***
 
-###IC.KMS.getRecorderInfo(i_vid)
+###IC.KMS.getRecorderInfoById(i_vid)
 
 功能說明
 ---------------------------------------------------------------
