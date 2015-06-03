@@ -3,17 +3,17 @@ Account
 
 [admin.addUser(i_data, o_onDone, o_onFail)](#accountadminadduseri_data-o_ondone-o_onfail) -- 創造使用者帳號
 
-[admin.deleteUser(i_data, o_onDone, o_onFail)](#) -- 管理者刪除用戶		
+[admin.deleteUser(i_data, o_onDone, o_onFail)](#accountadmindeleteuser-i_data-o_ondone-o_onfail) -- 管理者刪除用戶		
 
-[admin.listUser(o_onDone, o_onFail)](#) -- 管理者取得所有使用者列表				
+[admin.listUser(o_onDone, o_onFail)](#accountadminlistuser-o_ondone-o_onfail) -- 管理者取得所有使用者列表				
 
-[admin.setUserPassword(i_data, o_onDone, o_onFail)](#)  -- 管理者修改用戶密碼	
+[admin.setUserPassword(i_data, o_onDone, o_onFail)](#accountadminsetuserpassword-i_data-o_ondone-o_onfail)  -- 管理者修改用戶密碼	
 
-[admin.setUserPermission(i_data, o_onDone, o_onFail)](#) -- 管理者修改用戶權限
+[admin.setUserPermission(i_data, o_onDone, o_onFail)](#adminprototypesetuserpermission-i_data-o_ondone-o_onfail) -- 管理者修改用戶權限
 
-[admin.resetAdminPassword(o_onDone, o_onFail)](#) -- 管理者忘記密碼
+[admin.resetAdminPassword(o_onDone, o_onFail)](#accountadminresetadminpassword-o_ondone-o_onfail) -- 管理者忘記密碼
 
-[admin.setAdminPassword(i_data, o_onDone, o_onFail)](#) -- 管理者 - 重設密碼
+[admin.setAdminPassword(i_data, o_onDone, o_onFail)](#accountadminsetadminpasswordi_data-o_ondone-o_onfail) -- 管理者 - 重設密碼
 
 [group.list(o_onDone, o_onFail)](#accountgrouplisto_ondone-o_onfail)  -- 管理者取得所有群組列表
 
