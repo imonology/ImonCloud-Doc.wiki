@@ -62,20 +62,19 @@ Account
 
  + 傳入(input)
 
-變數名稱: i_data
+  變數名稱: i_data
 
-變數類型: object
+  變數類型: object
 
-變數說明:
+  變數說明:
 i_data = {
         strAccount:帳號,
    strPassword:密碼
 };
 
  + 傳出(output)
-變數名稱: iRetun
-   變數類型: int
-   變數說明: 1(成功)，-1(失敗)
+  變數名稱: iReturn變數類型: int
+  變數說明: 1(成功)，-1(失敗)
 
  + 回傳(return)
 無
@@ -87,12 +86,12 @@ i_data = {
         {
             log.Json("handlerPermissions::Account_admin_addUserii_data", ii_data);
             //回傳
-            i_event.done("Account_admin_addUser", { 'iRetun': ii_data });
+            i_event.done("Account_admin_addUser", { 'iReturn': ii_data });
         },
         function ()
         {
             log.Error("handlerPermissions::Account_admin_addUser() 失敗! ");
-            i_event.done("Account_admin_addUser", { 'iRetun': -100 });
+            i_event.done("Account_admin_addUser", { 'iReturn': -100 });
         });
 ---
 
@@ -105,21 +104,18 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-
-變數名稱: i_data
-
-變數類型: object
-
-變數說明:
+  變數名稱: i_data
+  變數類型: object
+  變數說明:
     l_data = 
         {
             strAccount:帳號,
         }
 
  + 傳出(output)
-變數名稱: bRetun
-   變數類型: bool
-   變數說明: 是否成功
+  變數名稱: bRetun
+  變數類型: bool
+  變數說明: 是否成功
 
  + 回傳(return)
 無
@@ -149,15 +145,15 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-無
+  無
 
  + 傳出(output)
-變數名稱: l_strUserAr
-   變數類型: Array
-   變數說明: 使用者帳號陣列
+  變數名稱: l_strUserAr
+  變數類型: Array
+  變數說明: 使用者帳號陣列
 
  + 回傳(return)
-無
+  無
 
  + 範例:
 ---
@@ -184,22 +180,21 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-
-變數名稱: i_data
-變數類型: object
-變數說明:
+  變數名稱: i_data
+  變數類型: object
+  變數說明:
 i_data = {
         strAccount:帳號,
    strPassword:密碼
 };
 
  + 傳出(output)
-變數名稱: bRetun
-   變數類型: bool
-   變數說明: 是否成功
+  變數名稱: bRetun
+  變數類型: bool
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+  無
 
  + 範例:
 ---
