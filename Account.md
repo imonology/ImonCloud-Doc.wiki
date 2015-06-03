@@ -82,7 +82,7 @@ i_data = {
 
  + 回傳(return)
 
-無
+  無
 
  + 範例:
 ---
@@ -129,7 +129,8 @@ i_data = {
   變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -245,11 +246,11 @@ i_data = {
 
  + 傳入(input)
 
-變數名稱: i_data
+  變數名稱: i_data
 
-變數類型: object
+  變數類型: object
 
-變數說明:
+  變數說明:
     l_data = 
         {
             'strAccount'://帳號,
@@ -306,15 +307,21 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-無
+
+  無
 
  + 傳出(output)
-變數名稱: l_obj
-   變數類型: Object
-   變數說明: l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
+
+  變數名稱: l_obj
+
+  變數類型: Object
+
+  變數說明: 
+l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -341,23 +348,28 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: i_data
 
-變數類型: object
+  變數名稱: i_data
 
-變數說明:
+  變數類型: object
+
+  變數說明:
     l_data = 
         {
             strNewPassword:新密碼,
         }
 
  + 傳出(output)
-變數名稱: bRetun
-   變數類型: bool
-   變數說明: 是否成功
+
+  變數名稱: bRetun
+
+  變數類型: bool
+
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -384,15 +396,20 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-無
+
+  無
 
  + 傳出(output)
-變數名稱: l_strGroupsAr
-   變數類型: Array
-   變數說明: 群組名稱陣列
+
+  變數名稱: l_strGroupsAr
+
+  變數類型: Array
+
+  變數說明: 群組名稱陣列
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -419,20 +436,28 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: l_data 
-   變數類型: Object
-   變數說明:     l_data = 
+
+  變數名稱: l_data
+ 
+  變數類型: Object
+
+  變數說明:
+     l_data = 
         {
             strGroupsName:群組名稱,
         }
 
  + 傳出(output)
-變數名稱: 沒有定義
-   變數類型: bool
-   變數說明: 是否成功
+
+  變數名稱: 沒有定義
+
+  變數類型: bool
+
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -459,20 +484,28 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: l_data 
-   變數類型: Object
-   變數說明:     l_data = 
+
+  變數名稱: l_data
+
+  變數類型: Object
+
+  變數說明:
+     l_data = 
         {
             strGroupsName:群組名稱,
         }
 
  + 傳出(output)
-變數名稱: 沒有定義
-   變數類型: bool
-   變數說明: 是否成功
+
+  變數名稱: 沒有定義
+
+  變數類型: bool
+
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -499,20 +532,28 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: l_data 
-   變數類型: Object
-   變數說明:     l_data = 
+
+  變數名稱: l_data
+
+  變數類型: Object
+
+  變數說明:
+     l_data = 
         {
             strGroupsName:群組名稱,
         }
 
  + 傳出(output)
-變數名稱: l_strUserAr
-   變數類型: Array
-   變數說明: 使用者帳號陣列
+
+  變數名稱: l_strUserAr
+
+  變數類型: Array
+
+  變數說明: 使用者帳號陣列
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -539,20 +580,28 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: l_data 
-   變數類型: Object
-   變數說明:     l_data = 
+
+  變數名稱: l_data
+
+  變數類型: Object
+
+  變數說明:
+     l_data = 
         {
             strGroupsName:群組名稱,
         }
 
  + 傳出(output)
-變數名稱: l_strDeviceAr
-   變數類型: Array
-   變數說明: 設備名稱陣列
+
+  變數名稱: l_strDeviceAr
+
+  變數類型: Array
+
+  變數說明: 設備名稱陣列
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -579,22 +628,29 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: l_data 
-   變數類型: Object
-   變數說明:         l_data = 
+
+  變數名稱: l_data
+
+  變數類型: Object
+
+  變數說明: 
+        l_data = 
         {
             strGroupsName:群組名稱,
             strDevice:設備
         }
 
-
  + 傳出(output)
-變數名稱: 沒有定義
-   變數類型: bool
-   變數說明: 是否成功
+
+  變數名稱: 沒有定義
+
+  變數類型: bool
+
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -621,23 +677,29 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: l_data 
-   變數類型: Object
-   變數說明:             l_data = 
+
+  變數名稱: l_data 
+
+  變數類型: Object
+
+  變數說明:
+             l_data = 
         {
             strGroupsName:群組名稱,
             strDevice:設備
         }
 
-
-
  + 傳出(output)
-變數名稱: 沒有定義
-   變數類型: bool
-   變數說明: 是否成功
+
+  變數名稱: 沒有定義
+
+  變數類型: bool
+
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -664,21 +726,29 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: l_data 
-   變數類型: Object
-   變數說明:     l_data = 
+
+  變數名稱: l_data 
+
+  變數類型: Object
+
+  變數說明:
+     l_data = 
         {
             strGroupsName:群組名稱,
             strAccount:帳號
         }
 
  + 傳出(output)
-變數名稱: 沒有定義
-   變數類型: bool
-   變數說明: 是否成功
+
+  變數名稱: 沒有定義
+
+  變數類型: bool
+
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -705,21 +775,29 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: l_data 
-   變數類型: Object
-   變數說明:     l_data = 
+
+  變數名稱: l_data
+
+  變數類型: Object
+
+  變數說明:
+     l_data = 
         {
             strGroupsName:群組名稱,
             strAccount:帳號
         }
 
  + 傳出(output)
-變數名稱: 沒有定義
-   變數類型: bool
-   變數說明: 是否成功
+
+  變數名稱: 沒有定義
+
+  變數類型: bool
+
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -746,21 +824,29 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: l_data 
-   變數類型: Object
-   變數說明:     l_data = 
+
+  變數名稱: l_data
+
+  變數類型: Object
+
+  變數說明: 
+    l_data = 
         {
             strGroupsName:群組名稱,
             strDeviceAr:設備表
         }
 
  + 傳出(output)
-變數名稱: 沒有定義
-   變數類型: bool
-   變數說明: 是否成功
+
+  變數名稱: 沒有定義
+
+  變數類型: bool
+
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -787,21 +873,29 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: l_data 
-   變數類型: Object
-   變數說明:     l_data = 
+
+  變數名稱: l_data
+
+  變數類型: Object
+
+  變數說明: 
+    l_data = 
         {
             strDevice:設備名稱,
             strNewDevice:新設備名稱
         }
 
  + 傳出(output)
-變數名稱: 沒有定義
-   變數類型: bool
-   變數說明: 是否成功
+
+  變數名稱: 沒有定義
+
+  變數類型: bool
+
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -828,18 +922,26 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: l_data 
-   變數類型: Object
-   變數說明:     l_data = 
+
+  變數名稱: l_data 
+
+  變數類型: Object
+
+  變數說明:
+     l_data = 
         {
             strAccount:帳號,
             strPassword:密碼
         }
 
  + 傳出(output)
-變數名稱: l_obj
-   變數類型: Object
-   變數說明: l_obj =
+
+  變數名稱: l_obj
+
+  變數類型: Object
+
+  變數說明: 
+l_obj =
             {
                 'iReturn': 事件編號,(-99忘記密碼 1正常登入)
                 'strAccount': 使用者帳號,
@@ -849,7 +951,8 @@ i_data = {
             };
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -885,15 +988,20 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-無
+
+  無
 
  + 傳出(output)
-變數名稱: 沒有定義
-   變數類型: bool
-   變數說明: 是否成功
+
+  變數名稱: 沒有定義
+
+  變數類型: bool
+
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -920,9 +1028,11 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: l_data 
-   變數類型: Object
-   變數說明:     l_data = 
+
+  變數名稱: l_data 
+  變數類型: Object
+  變數說明: 
+    l_data = 
         {
             'strEmail':       //電子信箱
             'bEmailNotify':   //信箱通知勾選
@@ -934,12 +1044,16 @@ i_data = {
         }
 
  + 傳出(output)
-變數名稱: 沒有定義
-   變數類型: bool
-   變數說明: 是否成功
+
+  變數名稱: 沒有定義
+
+  變數類型: bool
+
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -966,21 +1080,27 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-變數名稱: l_data 
-   變數類型: Object
-   變數說明:     l_data = 
+
+  變數名稱: l_data 
+  變數類型: Object
+  變數說明: 
+    l_data = 
         {
             'strOldPassword':   //原本的密碼
             'strNewPassword':   //新的密碼
         }
 
  + 傳出(output)
-變數名稱: 沒有定義
-   變數類型: bool
-   變數說明: 是否成功
+
+  變數名稱: 沒有定義
+
+  變數類型: bool
+
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -1007,12 +1127,17 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-無
+
+  無
 
  + 傳出(output)
-變數名稱: l_obj定義
-   變數類型: Object
-   變數說明: l_obj = {
+
+  變數名稱: l_obj定義
+
+  變數類型: Object
+
+  變數說明:
+ l_obj = {
             'bVideo': 控制錄影權限
             'bPlayback': 操作回放權限
             'bMoveScale': 設備位移縮放
@@ -1030,7 +1155,8 @@ i_data = {
         };
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
@@ -1057,15 +1183,20 @@ i_data = {
 變數說明：
 
  + 傳入(input)
-無
+
+  無
 
  + 傳出(output)
-變數名稱: l_strGroupsAr
-   變數類型: Array
-   變數說明: 群組名稱陣列
+
+  變數名稱: l_strGroupsAr
+
+  變數類型: Array
+
+  變數說明: 群組名稱陣列
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
