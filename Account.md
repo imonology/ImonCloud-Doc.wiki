@@ -122,7 +122,7 @@ i_data = {
 
  + 傳出(output)
 
-  變數名稱: bRetun
+  變數名稱: bReturn
 
   變數類型: bool
 
@@ -139,7 +139,7 @@ i_data = {
         {
             log.Json("handlerPermissions::Account_admin_deleteUser ii_data", ii_data);
             //回傳
-            i_event.done("Account_admin_deleteUser", { 'bRetun': ii_data.bRetun });
+            i_event.done("Account_admin_deleteUser", { 'bReturn': ii_data.bReturn });
         },
         function ()
         {
@@ -210,7 +210,7 @@ i_data = {
 
  + 傳出(output)
 
-  變數名稱: bRetun
+  變數名稱: bReturn
 
   變數類型: bool
 
@@ -227,7 +227,7 @@ i_data = {
         {
             log.Json("handlerPermissions::Account_admin_setUserPassword ii_data", ii_data);
             //回傳
-            i_event.done("Account_admin_setUserPassword", { 'bRetun': ii_data.bRetun });
+            i_event.done("Account_admin_setUserPassword", { 'bReturn': ii_data.bReturn });
         },
         function ()
         {
@@ -272,7 +272,7 @@ i_data = {
 
  + 傳出(output)
 
-  變數名稱: bRetun
+  變數名稱: bReturn
 
   變數類型: bool
 
@@ -289,7 +289,7 @@ i_data = {
         {
             log.Json("handlerPermissions::Account_admin_setUserPermission ii_data", ii_data);
             //回傳
-            i_event.done("Account_admin_setUserPermission", { 'bRetun': ii_data });
+            i_event.done("Account_admin_setUserPermission", { 'bReturn': ii_data });
         },
         function ()
         {
@@ -361,7 +361,7 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 傳出(output)
 
-  變數名稱: bRetun
+  變數名稱: bReturn
 
   變數類型: bool
 
@@ -378,7 +378,7 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
         {
             log.Json("handlerPermissions::Account_admin_setAdminPassword ii_data", ii_data);
             //回傳
-            i_event.done("Account_admin_setAdminPassword", { 'bRetun': ii_data });
+            i_event.done("Account_admin_setAdminPassword", { 'bReturn': ii_data });
         },
         function ()
         {
@@ -466,7 +466,7 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
         {
             log.Json("handlerPermissions::Account_group_add ii_data", ii_data);
             //回傳
-            i_event.done("Account_group_add", { 'bRetun': ii_data });
+            i_event.done("Account_group_add", { 'bReturn': ii_data });
         },
         function ()
         {
@@ -514,7 +514,7 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
         {
             log.Json("handlerPermissions::Account_group_delete ii_data", ii_data);
             //回傳
-            i_event.done("Account_group_delete", { 'bRetun': ii_data });
+            i_event.done("Account_group_delete", { 'bReturn': ii_data });
         },
         function ()
         {
@@ -659,7 +659,7 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
         {
             log.Json("handlerPermissions::Account_group_addDevice ii_data", ii_data);
             //回傳
-            i_event.done("Account_group_addDevice", { 'bRetun': ii_data });
+            i_event.done("Account_group_addDevice", { 'bReturn': ii_data });
         },
         function ()
         {
@@ -708,7 +708,7 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
         {
             log.Json("handlerPermissions::Account_group_deleteDevice ii_data", ii_data);
             //回傳
-            i_event.done("Account_group_deleteDevice", { 'bRetun': ii_data });
+            i_event.done("Account_group_deleteDevice", { 'bReturn': ii_data });
         },
         function ()
         {
@@ -757,7 +757,7 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
         {
             log.Json("handlerPermissions::Account_group_addUser ii_data", ii_data);
             //回傳
-            i_event.done("Account_group_addUser", { 'bRetun': ii_data });
+            i_event.done("Account_group_addUser", { 'bReturn': ii_data });
         },
         function ()
         {
@@ -806,7 +806,7 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
         {
             log.Json("handlerPermissions::Account_group_deleteUser ii_data", ii_data);
             //回傳
-            i_event.done("Account_group_deleteUser", { 'bRetun': ii_data });
+            i_event.done("Account_group_deleteUser", { 'bReturn': ii_data });
         },
         function ()
         {
@@ -1010,7 +1010,7 @@ l_obj =
         {
             log.Json("handlerPermissions::Account_user_logout ii_data", ii_data);
             //回傳
-            i_event.done("Account_user_logout", { 'bRetun': ii_data });
+            i_event.done("Account_user_logout", { 'bReturn': ii_data });
         },
         function ()
         {
@@ -1062,7 +1062,7 @@ l_obj =
         {
             log.Json("handlerPermissions::Account_user_setInfo ii_data", ii_data);
             //回傳
-            i_event.done("Account_user_setInfo", { 'bRetun': ii_data });
+            i_event.done("Account_user_setInfo", { 'bReturn': ii_data });
         },
         function ()
         {
@@ -1109,7 +1109,7 @@ l_obj =
         {
             log.Json("handlerPermissions::Account_user_setPassword ii_data", ii_data);
             //回傳
-            i_event.done("Account_user_setPassword", { 'bRetun': ii_data });
+            i_event.done("Account_user_setPassword", { 'bReturn': ii_data });
         },
         function ()
         {
