@@ -73,10 +73,15 @@ i_data = {
 };
 
  + 傳出(output)
-  變數名稱: iReturn變數類型: int
+
+  變數名稱: iReturn
+
+  變數類型: int
+
   變數說明: 1(成功)，-1(失敗)
 
  + 回傳(return)
+
 無
 
  + 範例:
@@ -104,8 +109,11 @@ i_data = {
 變數說明：
 
  + 傳入(input)
+
   變數名稱: i_data
+
   變數類型: object
+
   變數說明:
     l_data = 
         {
@@ -113,8 +121,11 @@ i_data = {
         }
 
  + 傳出(output)
+
   變數名稱: bRetun
+
   變數類型: bool
+
   變數說明: 是否成功
 
  + 回傳(return)
@@ -145,14 +156,19 @@ i_data = {
 變數說明：
 
  + 傳入(input)
+
   無
 
  + 傳出(output)
+
   變數名稱: l_strUserAr
+
   變數類型: Array
+
   變數說明: 使用者帳號陣列
 
  + 回傳(return)
+
   無
 
  + 範例:
@@ -180,8 +196,11 @@ i_data = {
 變數說明：
 
  + 傳入(input)
+
   變數名稱: i_data
+
   變數類型: object
+
   變數說明:
 i_data = {
         strAccount:帳號,
@@ -189,11 +208,15 @@ i_data = {
 };
 
  + 傳出(output)
+
   變數名稱: bRetun
+
   變數類型: bool
+
   變數說明: 是否成功
 
  + 回傳(return)
+
   無
 
  + 範例:
@@ -247,12 +270,16 @@ i_data = {
         }
 
  + 傳出(output)
-變數名稱: bRetun
-   變數類型: bool
-   變數說明: 是否成功
+
+  變數名稱: bRetun
+
+  變數類型: bool
+
+  變數說明: 是否成功
 
  + 回傳(return)
-無
+
+  無
 
  + 範例:
 ---
