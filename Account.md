@@ -251,24 +251,26 @@ i_data = {
   變數類型: object
 
   變數說明:
+---
     l_data = 
-        {
-            'strAccount'://帳號,
-            'bVideo':           //控制錄影權限
-            'bPlayback':        //操作回放權限
-            'bMoveScale':       //設備位移縮放
-            'bAdjustment':      //影像調整權限
-            'bSoundOutput':     //聲音輸出
-            'bSetDate':         //設定日期時間
-            'bSetDeviceName':   //設定設備名稱
-            'bSetFPS':          //設定FPS
-            'bSetSubtitle':     //設定字幕打印
-            'bAlertEvent':      //警報事件處理
-            'bBackup':          //下載備份權限
-            'bPhotograph':      //拍照畫面權限
-            'bUpdate':          //軟體更新權限
-            'bLogin':           //登入系統權限
-        }
+    {
+        'strAccount'://帳號,
+        'bVideo':           //控制錄影權限
+        'bPlayback':        //操作回放權限
+        'bMoveScale':       //設備位移縮放
+        'bAdjustment':      //影像調整權限
+        'bSoundOutput':     //聲音輸出
+        'bSetDate':         //設定日期時間
+        'bSetDeviceName':   //設定設備名稱
+        'bSetFPS':          //設定FPS
+        'bSetSubtitle':     //設定字幕打印
+        'bAlertEvent':      //警報事件處理
+        'bBackup':          //下載備份權限
+        'bPhotograph':      //拍照畫面權限
+        'bUpdate':          //軟體更新權限
+        'bLogin':           //登入系統權限
+    }
+---
 
  + 傳出(output)
 
