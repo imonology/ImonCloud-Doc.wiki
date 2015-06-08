@@ -1,9 +1,9 @@
 Record
 ---------------------------------------------------------------
 
-[start(i_vid, i_callback)](#newstreami_vid-i_callback) -- 開始錄影
+[start(i_vid, i_callback)](#starti_vid-i_callback) -- 開始錄影
 
-[stop(i_vid, i_callback)](#delstreami_vid-i_callback) -- 結束錄影	
+[stop(i_vid, i_callback)](#stopi_vid-i_callback) -- 結束錄影	
 
 [listRecord()](#listrecord)  -- 取得錄影檔案列表
 
