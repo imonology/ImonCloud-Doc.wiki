@@ -1,15 +1,15 @@
 WebRtc
 ---------------------------------------------------------------
 
-[newStream(i_strUrl, i_callback)](#) -- 新增串流
+[newStream(i_strUrl, i_callback)](#newstreami_strurl-i_callback) -- 新增串流
 
-[delStream(i_vid, i_callback)](#) -- 刪除串流		
+[delStream(i_vid, i_callback)](#delstreami_vid-i_callback) -- 刪除串流		
 
-[start(i_vid, i_uid, i_sdpOffer, i_callback)](#) -- 播放串流				
+[start(i_vid, i_uid, i_sdpOffer, i_callback)](#starti_vid-i_uid-i_sdpoffer-i_callback) -- 播放串流				
 
 [listStream()](#liststream)  -- 取得串流列表
 
-[getStreamById(i_vid)](#) -- 取得指定串流資料
+[getStreamById(i_vid)](#getstreambyidi_vid) -- 取得指定串流資料
 
 
 
@@ -77,7 +77,7 @@ WebRtc
 
  + 範例:
 ---
-	IC.Video.WebRtc.delStream(tempUrl ,function ( error , o_state ){
+	IC.Video.WebRtc.delStream(tempVid, function ( error , o_state ){
 	});
 ---
 
