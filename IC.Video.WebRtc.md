@@ -1,0 +1,195 @@
+WebRtc
+---------------------------------------------------------------
+
+[newStream(i_strUrl, i_callback)](#) -- 新增串流
+
+[delStream(i_vid, i_callback)](#) -- 刪除串流		
+
+[start(i_vid, i_uid, i_sdpOffer, i_callback)](#) -- 播放串流				
+
+[listStream()](#liststream)  -- 取得串流列表
+
+[getStreamById(i_vid)](#) -- 取得指定串流資料
+
+
+
+***---------------------------------------------------------------***
+
+###newStream(i_strUrl, i_callback);
+
+功能說明：新增串流
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_strUrl
+
+  變數類型: string
+
+  變數說明: 串流網址
+
+ + 傳出(output)
+
+  變數名稱: callback( error, 影像ID )
+
+  變數類型: 
+
+  變數說明: error = null(沒錯誤)，error != null(發生錯誤)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+	IC.Video.WebRtc.newStream(tempUrl ,function ( error , o_id  ){
+	});
+---
+
+***---------------------------------------------------------------***
+
+###delStream(i_vid, i_callback);
+
+功能說明：刪除串流
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_vid
+
+  變數類型: string
+
+  變數說明: 影片ID
+
+ + 傳出(output)
+
+  變數名稱: callback( ( error , o_state ) )
+
+  變數類型: 
+
+  變數說明: error = null(沒錯誤)，error != null(發生錯誤)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+	IC.Video.WebRtc.delStream(tempUrl ,function ( error , o_state ){
+	});
+---
+
+***---------------------------------------------------------------***
+
+###start(i_vid, i_uid, i_sdpOffer, i_callback);
+
+功能說明：播放串流
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_vid
+
+  變數類型: string
+
+  變數說明: 影像ID
+
+  變數名稱: i_uid
+
+  變數類型: string
+
+  變數說明: 使用者ID
+
+  變數名稱: i_sdpOffer
+
+  變數類型: 
+
+  變數說明: 
+
+ + 傳出(output)
+
+  變數名稱: callback( error, sdpAnswer )
+
+  變數類型: 
+
+  變數說明: error = null(沒錯誤)，error != null(發生錯誤)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+	IC.Video.WebRtc.start(tempVID, l_uid, tempSdpOffer ,
+		function(error, sdpAnswer)
+                {
+		}
+	 });
+---
+
+***---------------------------------------------------------------***
+
+###listStream();
+
+功能說明：取得串流列表
+
+變數說明：
+
+ + 傳入(input)
+
+  無
+
+ + 傳出(output)
+
+  變數名稱: 未定義
+
+  變數類型: Array[Object]
+
+  變數說明: 串流資料的陣列
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+	var l_streamAr = IC.Video.WebRtc.listStream();
+---
+
+***---------------------------------------------------------------***
+
+###getStreamById(i_vid);
+
+功能說明：取得指定串流資料
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_vid
+
+  變數類型: string
+
+  變數說明: 影像ID
+
+ + 傳出(output)
+
+  變數名稱: 未定義
+
+  變數類型: Object
+
+  變數說明: 串流資料
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+	var l_objStream = IC.Video.WebRtc.getStreamById(l_vid);
+---
+
+***---------------------------------------------------------------***
