@@ -140,3 +140,5 @@
 + [IC.Video.WebRTC](IC.Video.WebRTC-client-js)
     + Client-side javascript
 
++ [IC.Video.Record](IC.Video.Record-client-js)
+    + Client-side javascript
