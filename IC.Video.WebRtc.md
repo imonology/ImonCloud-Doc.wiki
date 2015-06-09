@@ -1,7 +1,7 @@
 WebRtc
 ---------------------------------------------------------------
 
-[init(i_kmsServerURL)](#initi_kmsserverurl) -- 初始化 KMS工具
+[init(i_kmsServerURL, i_callback)](#initi_kmsserverurl-i_callback) -- 初始化 KMS工具
 
 [newStream(i_strUrl, i_callback)](#newstreami_strurl-i_callback) -- 新增串流
 
