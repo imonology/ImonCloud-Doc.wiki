@@ -136,3 +136,7 @@
 
 + [IC.Video](IC.Video-client-js)
     + Client-side javascript REST binding for Video
+
++ [IC.Video.WebRTC](IC.Video.WebRTC-client-js)
+    + Client-side javascript
+
