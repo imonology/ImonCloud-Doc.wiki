@@ -1,17 +1,50 @@
 WebRtc
 ---------------------------------------------------------------
 
+[init(i_kmsServerURL)](#initkmsserverurl) -- 初始化 KMS工具
+
 [newStream(i_strUrl, i_callback)](#newstreami_strurl-i_callback) -- 新增串流
 
 [delStream(i_vid, i_callback)](#delstreami_vid-i_callback) -- 刪除串流		
 
-[start(i_vid, i_uid, i_sdpOffer, i_callback)](#starti_vid-i_uid-i_sdpoffer-i_callback) -- 播放串流				
+[start(i_vid, i_uid, i_sdpOffer, i_callback)](#starti_vid-i_uid-i_sdpoffer-i_callback) -- 播放串流
+		
+[clearWebRtcPool(i_uid)](#clearWebRtcPooli_uid) -- 釋放 WEBRTC 資源 
 
 [listStream()](#liststream)  -- 取得串流列表
 
 [getStreamById(i_vid)](#getstreambyidi_vid) -- 取得指定串流資料
 
 
+
+***---------------------------------------------------------------***
+
+###init(i_kmsServerURL, i_callback);
+
+功能說明：初始化 KMS工具
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_kmsServerURL
+
+  變數類型: string
+
+  變數說明: KMS SERVER 的URL
+
+ + 傳出(output)
+
+  無
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+IC.Video.WebRTC.init("http://xxxxx.xxxx.xx");
+---
 
 ***---------------------------------------------------------------***
 
@@ -43,7 +76,7 @@ WebRtc
 
  + 範例:
 ---
-	IC.Video.WebRtc.newStream(tempUrl ,function ( error , o_id  ){
+	IC.Video.WebRTC.newStream(tempUrl ,function ( error , o_id  ){
 	});
 ---
 
@@ -77,7 +110,7 @@ WebRtc
 
  + 範例:
 ---
-	IC.Video.WebRtc.delStream(tempVid, function ( error , o_state ){
+	IC.Video.WebRTC.delStream(tempVid, function ( error , o_state ){
 	});
 ---
 
@@ -123,7 +156,7 @@ WebRtc
 
  + 範例:
 ---
-	IC.Video.WebRtc.start(tempVID, l_uid, tempSdpOffer ,
+	IC.Video.WebRTC.start(tempVID, l_uid, tempSdpOffer ,
 		function(error, sdpAnswer)
                 {
 		}
@@ -132,6 +165,34 @@ WebRtc
 
 ***---------------------------------------------------------------***
 
+###clear(i_uid);
+
+功能說明：釋放 WEBRTC 資源 
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_uid
+
+  變數類型: string
+
+  變數說明: 使用者ID
+
+ + 傳出(output)
+
+  無
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+IC.Video.WebRTC.clear(i_uid);
+---
+
+***---------------------------------------------------------------***
 ###listStream();
 
 功能說明：取得串流列表
@@ -156,7 +217,7 @@ WebRtc
 
  + 範例:
 ---
-	var l_streamAr = IC.Video.WebRtc.listStream();
+	var l_streamAr = IC.Video.WebRTC.listStream();
 ---
 
 ***---------------------------------------------------------------***
@@ -189,7 +250,7 @@ WebRtc
 
  + 範例:
 ---
-	var l_objStream = IC.Video.WebRtc.getStreamById(l_vid);
+	var l_objStream = IC.Video.WebRTC.getStreamById(l_vid);
 ---
 
 ***---------------------------------------------------------------***
