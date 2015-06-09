@@ -45,7 +45,8 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.newStream( document.getElementById('address').value, procees_REST );
+	IC.Video.WebRTC.newStream( document.getElementById('address').value,
+ procees_REST );
 ---
 ***---------------------------------------------------------------***
 
@@ -77,7 +78,8 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.deleteStream( document.getElementById('vid').value, procees_REST );
+	IC.Video.WebRTC.deleteStream( document.getElementById('vid').value,
+ procees_REST );
 ---
 
 ***---------------------------------------------------------------***
@@ -125,7 +127,8 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.start( document.getElementById('vid').value, 'i_uid', document.getElementById('video'),     procees_REST );
+	IC.Video.WebRTC.start( document.getElementById('vid').value, 'i_uid',
+ document.getElementById('video'), procees_REST );
 ---
 
 ***---------------------------------------------------------------***
@@ -216,7 +219,8 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.getStreamById( document.getElementById('vid').value, procees_REST );
+	IC.Video.WebRTC.getStreamById( document.getElementById('vid').value,
+ procees_REST );
 ---
 
 ***---------------------------------------------------------------***
