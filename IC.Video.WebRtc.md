@@ -1,7 +1,7 @@
 WebRtc
 ---------------------------------------------------------------
 
-[init(i_kmsServerURL)](#initkmsserverurl) -- 初始化 KMS工具
+[init(i_kmsServerURL)](#initi_kmsserverurl) -- 初始化 KMS工具
 
 [newStream(i_strUrl, i_callback)](#newstreami_strurl-i_callback) -- 新增串流
 
@@ -9,7 +9,7 @@ WebRtc
 
 [start(i_vid, i_uid, i_sdpOffer, i_callback)](#starti_vid-i_uid-i_sdpoffer-i_callback) -- 播放串流
 		
-[clearWebRtcPool(i_uid)](#clearWebRtcPooli_uid) -- 釋放 WEBRTC 資源 
+[clear(i_uid)](#cleari_uid) -- 釋放 WEBRTC 資源 
 
 [listStream()](#liststream)  -- 取得串流列表
 
