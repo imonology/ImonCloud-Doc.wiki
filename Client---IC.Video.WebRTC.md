@@ -110,7 +110,9 @@ WebRTC
 
   變數說明: 
 ---
-	<video id="video" poster="./img/transparent-1px.png" width="480px" height="360px" autoplay="" 		style="background: url(http://src.imoncloud.com:37904/web/img/spinner.gif) 50% 50% no-repeat transparent;"></video>
+	<video id="video" poster="./img/transparent-1px.png" width="480px" height="360px" autoplay=""
+	style="background: url(http://src.imoncloud.com:37904/web/img/spinner.gif) 50% 50%
+	no-repeat transparent;"></video>
 ---
 
  + 傳出(output)
