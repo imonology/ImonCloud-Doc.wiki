@@ -1,4 +1,4 @@
-WebRtc
+WebRTC
 ---------------------------------------------------------------
 
 [init(i_kmsServerURL, i_callback)](#initi_kmsserverurl-i_callback) -- 初始化 KMS工具
