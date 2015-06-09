@@ -5,9 +5,9 @@ Record
 
 [stop(i_vid, i_callback)](#stopi_vid-i_callback) -- 刪除串流		
 
-[listRecord()](#liststream)  -- 取得串流列表
+[listRecord()](#listrecord)  -- 取得串流列表
 
-[getRecordById(i_vid)](#getRecordByIdi_vid) -- 取得指定串流資料
+[getRecordById(i_vid)](#getrecordbyidi_vid) -- 取得指定串流資料
 
 
 
