@@ -5,9 +5,9 @@ WebRTC
 
 [delStream(i_vid, i_callback)](#delstreami_vid-i_callback) -- 刪除串流		
 
-[start(i_vid, i_uid, i_objVideo, i_callback)](#starti_vid-i_uid-i_objvideo-i_callback) -- 播放串流
+[start(i_vid, i_objVideo, i_callback)](#starti_vid-i_objvideo-i_callback) -- 播放串流
 		
-[clear(i_uid)](#cleari_uid) -- 釋放 WEBRTC 資源 
+[clear()](#clear) -- 釋放 WEBRTC 資源 
 
 [listStream()](#liststream)  -- 取得串流列表
 
@@ -84,7 +84,7 @@ WebRTC
 
 ***---------------------------------------------------------------***
 
-###start(i_vid, i_uid, i_objVideo, i_callback);
+###start(i_vid, i_objVideo, i_callback);
 
 功能說明：播放串流
 
@@ -124,13 +124,13 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.start( document.getElementById('vid').value, 'i_uid',
+	IC.Video.WebRTC.start( document.getElementById('vid').value,
  	document.getElementById('video'), procees_REST );
 ---
 
 ***---------------------------------------------------------------***
 
-###clear(i_uid);
+###clear();
 
 功能說明：釋放 WEBRTC 資源 
 
@@ -138,11 +138,11 @@ WebRTC
 
  + 傳入(input)
 
-  變數名稱: i_uid
+  變數名稱: 
 
-  變數類型: string
+  變數類型: 
 
-  變數說明: 使用者ID
+  變數說明: 
 
  + 傳出(output)
 
@@ -154,7 +154,7 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.clear('i_uid');
+	IC.Video.WebRTC.clear();
 ---
 
 ***---------------------------------------------------------------***
