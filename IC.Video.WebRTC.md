@@ -7,9 +7,9 @@ WebRTC
 
 [delStream(i_vid, i_callback)](#delstreami_vid-i_callback) -- 刪除串流		
 
-[start(i_vid, i_connID, i_sdpOffer, i_callback)](#starti_vid-i_connID-i_sdpoffer-i_callback) -- 播放串流
+[start(i_vid, i_connID, i_sdpOffer, i_callback)](#starti_vid-i_connid-i_sdpoffer-i_callback) -- 播放串流
 		
-[clear(i_connID)](#cleari_connID) -- 釋放 WEBRTC 資源 
+[clear(i_connID)](#cleari_connid) -- 釋放 WEBRTC 資源 
 
 [listStream()](#liststream)  -- 取得串流列表
 
