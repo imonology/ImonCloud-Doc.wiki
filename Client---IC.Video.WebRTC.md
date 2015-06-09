@@ -45,7 +45,7 @@ WebRTC
 
  + 範例:
 ---
-  IC.Video.WebRTC.newStream( document.getElementById('address').value, procees_REST );
+    IC.Video.WebRTC.newStream( document.getElementById('address').value, procees_REST );
 ---
 ***---------------------------------------------------------------***
 
