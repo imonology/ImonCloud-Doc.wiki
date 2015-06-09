@@ -1,4 +1,4 @@
-
+***Server Side API
 + [IC.Utility](IC.Utility)
     + 通用工具
 
@@ -122,3 +122,11 @@
 
 + [Account](Account)
     + 使用 帳號權限 相關工具
+
+***Client Side API
+
++ [IC.REST](IC.REST-client)
+    + Client-side javascript REST binding
+
++ [IC.Video](IC.Video-client)
+    + Client-side javascript REST binding for Video
