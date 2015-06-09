@@ -43,7 +43,7 @@ WebRtc
 
  + 範例:
 ---
-IC.Video.WebRTC.init("http://xxxxx.xxxx.xx");
+	IC.Video.WebRTC.init("http://xxxxx.xxxx.xx");
 ---
 
 ***---------------------------------------------------------------***
@@ -189,7 +189,7 @@ IC.Video.WebRTC.init("http://xxxxx.xxxx.xx");
 
  + 範例:
 ---
-IC.Video.WebRTC.clear(i_uid);
+	IC.Video.WebRTC.clear(i_uid);
 ---
 
 ***---------------------------------------------------------------***
