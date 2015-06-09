@@ -45,7 +45,7 @@ WebRTC
 
  + 範例:
 ---
-    IC.Video.WebRTC.newStream( document.getElementById('address').value, procees_REST );
+	IC.Video.WebRTC.newStream( document.getElementById('address').value, procees_REST );
 ---
 ***---------------------------------------------------------------***
 
@@ -77,7 +77,7 @@ WebRTC
 
  + 範例:
 ---
-  IC.Video.WebRTC.deleteStream( document.getElementById('vid').value, procees_REST );
+	IC.Video.WebRTC.deleteStream( document.getElementById('vid').value, procees_REST );
 ---
 
 ***---------------------------------------------------------------***
@@ -108,7 +108,7 @@ WebRTC
 
   變數說明: 
 ---
-  <video id="video" poster="./img/transparent-1px.png" width="480px" height="360px" autoplay="" style="background: url(http://src.imoncloud.com:37904/web/img/spinner.gif) 50% 50% no-repeat transparent;"></video>
+	<video id="video" poster="./img/transparent-1px.png" width="480px" height="360px" autoplay="" style="background: url(http://src.imoncloud.com:37904/web/img/spinner.gif) 50% 50% no-repeat transparent;"></video>
 ---
 
  + 傳出(output)
@@ -125,7 +125,7 @@ WebRTC
 
  + 範例:
 ---
-  IC.Video.WebRTC.start( document.getElementById('vid').value, 'i_uid', document.getElementById('video'),     procees_REST );
+	IC.Video.WebRTC.start( document.getElementById('vid').value, 'i_uid', document.getElementById('video'),     procees_REST );
 ---
 
 ***---------------------------------------------------------------***
@@ -154,7 +154,7 @@ WebRTC
 
  + 範例:
 ---
-  IC.Video.WebRTC.clear('i_uid');
+	IC.Video.WebRTC.clear('i_uid');
 ---
 
 ***---------------------------------------------------------------***
@@ -183,7 +183,7 @@ WebRTC
 
  + 範例:
 ---
-  IC.Video.WebRTC.listStream( procees_REST );
+	IC.Video.WebRTC.listStream( procees_REST );
 ---
 
 ***---------------------------------------------------------------***
@@ -216,7 +216,7 @@ WebRTC
 
  + 範例:
 ---
-  IC.Video.WebRTC.getStreamById( document.getElementById('vid').value, procees_REST );
+	IC.Video.WebRTC.getStreamById( document.getElementById('vid').value, procees_REST );
 ---
 
 ***---------------------------------------------------------------***
