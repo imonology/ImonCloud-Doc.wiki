@@ -125,8 +125,8 @@
 
 ***Client Side API
 
-+ [IC.REST](IC.REST-client)
++ [IC.REST](IC.REST-client-js)
     + Client-side javascript REST binding
 
-+ [IC.Video](IC.Video-client)
++ [IC.Video](IC.Video-client-js)
     + Client-side javascript REST binding for Video
