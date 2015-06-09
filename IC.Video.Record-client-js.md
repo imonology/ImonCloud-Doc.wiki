@@ -1,13 +1,13 @@
 Record
 ---------------------------------------------------------------
 
-[start(i_vid, i_callBack)](#starti_vid-i_callback) -- 新增串流
+[start(i_vid, i_callBack)](#starti_vid-i_callback) -- 開始錄影
 
-[stop(i_vid, i_callback)](#stopi_vid-i_callback) -- 刪除串流		
+[stop(i_vid, i_callback)](#stopi_vid-i_callback) -- 結束錄影		
 
-[listRecord()](#listrecord)  -- 取得串流列表
+[listRecord()](#listrecord)  -- 取得錄影檔案列表
 
-[getRecordById(i_vid)](#getrecordbyidi_vid) -- 取得指定串流資料
+[getRecordById(i_vid)](#getrecordbyidi_vid) -- 取得特定錄影檔案資料
 
 
 
@@ -15,7 +15,7 @@ Record
 
 ###start(i_vid, i_callback);
 
-功能說明：新增串流
+功能說明：開始錄影
 
 變數說明：
 
@@ -47,7 +47,7 @@ Record
 
 ###stop(i_vid, i_callback);
 
-功能說明：刪除串流
+功能說明：結束錄影
 
 變數說明：
 
@@ -80,7 +80,7 @@ Record
 
 ###listRecord();
 
-功能說明：取得串流列表
+功能說明：取得錄影檔案列表
 
 變數說明：
 
@@ -109,7 +109,7 @@ Record
 
 ###getRecordById(i_vid);
 
-功能說明：取得指定串流資料
+功能說明：取得特定錄影檔案資料
 
 變數說明：
 
