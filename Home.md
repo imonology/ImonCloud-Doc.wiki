@@ -123,6 +123,12 @@
 + [Account](Account)
     + 使用 帳號權限 相關工具
 
++ [IC.Video.WebRTC](IC.Video.WebRTC)
+    + 即時影像播放 相關工具
+
++ [IC.Video.Record](IC.Video.Record)
+    + 基本錄影回放 相關工具
+
 ***Client Side API
 
 + [IC.REST](IC.REST-client-js)
