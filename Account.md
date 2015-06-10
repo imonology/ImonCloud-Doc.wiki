@@ -1079,6 +1079,52 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
 ***---------------------------------------------------------------***
 
+###Account.user.getInfo(i_strAccount, o_onDone, o_onFail);
+
+功能說明：取得帳號資訊
+
+變數說明：
+
+ + 傳入(input)
+
+  無
+
+ + 傳出(output)
+
+  變數名稱: 沒有定義
+
+  變數類型: Object
+
+  變數說明:
+---     
+    var l_obj = {
+            'strEmail':     //電子信箱
+            'bEmailNotify': //信箱通知勾選
+            'strPhone':     //電話資料
+            'bSMSNotify':   //簡訊通知勾選
+            'strUserName':  //使用者名稱
+            'strLanguages': //語系控制
+            'bSystemAegis': //系統保護
+    };
+---
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Account.user.getInfo(l_user.strAccount,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
 ###Account.user.setPassword(i_data, i_strAccount, o_onDone, o_onFail);
 
 功能說明：修改密碼
