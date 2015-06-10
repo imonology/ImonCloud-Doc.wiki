@@ -688,7 +688,7 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
   變數類型: Object
 
   變數說明:
-             l_data = 
+        l_data = 
         {
             strGroupsName:群組名稱,
             strDevice:設備
@@ -1042,6 +1042,8 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
   變數類型: Object
 
   變數說明: 
+
+---
     i_data= 
         {
             'strEmail':       //電子信箱
@@ -1051,7 +1053,8 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
             'strUserName':    //使用者名稱
             'strLanguages':   //語系控制
             'bSystemAegis':   //系統保護
-        }
+        };
+---
 
  + 傳出(output)
 
