@@ -43,7 +43,7 @@ Account
 
 [user.setInfo(i_data, i_strAccount, o_onDone, o_onFail)](#accountusersetinfoi_data-i_straccount-o_ondone-o_onfail) -- 使用者設定帳號資訊
 
-[user.getInfo(i_strAccount, o_onDone, o_onFail)](#accountusersetinfoi_straccount-o_ondone-o_onfail) -- 使用者取得帳號資訊
+[user.getInfo(i_strAccount, o_onDone, o_onFail)](#accountusergetinfoi_straccount-o_ondone-o_onfail) -- 使用者取得帳號資訊
 
 [user.setPassword(i_data, i_strAccount, o_onDone, o_onFail)](#accountusersetpasswordi_data-i_straccount-o_ondone-o_onfail) -- 修改密碼
 
@@ -1100,6 +1100,7 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
   變數類型: Object
 
   變數說明:
+
 ---     
     var l_obj = {
             'strEmail':     //電子信箱
@@ -1109,7 +1110,7 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
             'strUserName':  //使用者名稱
             'strLanguages': //語系控制
             'bSystemAegis': //系統保護
-        };
+    };
 ---
 
  + 回傳(return)
