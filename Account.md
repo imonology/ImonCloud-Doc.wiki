@@ -51,7 +51,7 @@ Account
 
 [user.listGroup(i_data, i_strAccount, o_onDone, o_onFail)](#accountuserlistgroupi_data-i_straccount-o_ondone-o_onfail)  -- 使用者查看所在哪些群組
 
-[user.getLogin(i_connObj, o_onDone, o_onFail)](#accountusergetlogini_connObj-o_ondone-o_onfail)  -- 取得是否登入中
+[user.getLogin(i_connObj, o_onDone, o_onFail)](#accountusergetlogini_connobj-o_ondone-o_onfail)  -- 取得是否登入中
 
 
 
