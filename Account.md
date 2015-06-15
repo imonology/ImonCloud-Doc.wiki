@@ -93,14 +93,9 @@ i_data = {
     Account.admin.addUser(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_admin_addUserii_data", ii_data);
-            //回傳
-            i_event.done("Account_admin_addUser", { 'iReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_admin_addUser() 失敗! ");
-            i_event.done("Account_admin_addUser", { 'iReturn': -100 });
         });
 ---
 
@@ -141,14 +136,9 @@ i_data = {
     Account.admin.deleteUser(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_admin_deleteUser ii_data", ii_data);
-            //回傳
-            i_event.done("Account_admin_deleteUser", { 'bReturn': ii_data.bReturn });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_admin_deleteUser() 失敗! ");
-            i_event.done("Account_admin_deleteUser", { 'bReturn': false });
         });
 ---
 
@@ -181,14 +171,9 @@ i_data = {
     Account.admin.listUser(
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_admin_listUser ii_data", ii_data);
-            //回傳
-            i_event.done("Account_admin_listUser", { 'strUserAr': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_admin_listUser() 失敗! ");
-            i_event.done("Account_admin_listUser", { 'strUserAr': null });
         });
 ---
 
@@ -229,14 +214,9 @@ i_data = {
     Account.admin.setUserPassword(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_admin_setUserPassword ii_data", ii_data);
-            //回傳
-            i_event.done("Account_admin_setUserPassword", { 'bReturn': ii_data.bReturn });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_admin_setUserPassword() 失敗! ");
-            i_event.done("Account_admin_setUserPassword", { 'bReturn': false });
         });
 ---
 
@@ -294,14 +274,9 @@ i_data = {
     Account.admin.setUserPermission(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_admin_setUserPermission ii_data", ii_data);
-            //回傳
-            i_event.done("Account_admin_setUserPermission", { 'bReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_admin_setUserPermission() 失敗! ");
-            i_event.done("Account_admin_setUserPermission", { 'bReturn': false });
         });
 ---
 
@@ -335,14 +310,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.admin.resetAdminPassword(
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_admin_resetAdminPassword ii_data", ii_data);
-            //回傳
-            i_event.done("Account_admin_resetAdminPassword", { 'objVersionData': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_admin_resetAdminPassword() 失敗! ");
-            i_event.done("Account_admin_resetAdminPassword", { 'objVersionData': null });
         });
 ---
 
@@ -383,14 +353,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.admin.setAdminPassword(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_admin_setAdminPassword ii_data", ii_data);
-            //回傳
-            i_event.done("Account_admin_setAdminPassword", { 'bReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_admin_setAdminPassword() 失敗! ");
-            i_event.done("Account_admin_setAdminPassword", { 'bReturn': false });
         });
 ---
 
@@ -423,14 +388,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.group.list(
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_group_list ii_data", ii_data);
-            //回傳
-            i_event.done("Account_group_list", { 'strGroupsAr': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_group_list() 失敗! ");
-            i_event.done("Account_group_list", { 'strGroupsAr': null });
         });
 ---
 
@@ -471,14 +431,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.group.add(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_group_add ii_data", ii_data);
-            //回傳
-            i_event.done("Account_group_add", { 'bReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_group_add() 失敗! ");
-            i_event.done("Account_group_add", { 'bReturn': false });
         });
 ---
 
@@ -519,14 +474,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.group.delete(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_group_delete ii_data", ii_data);
-            //回傳
-            i_event.done("Account_group_delete", { 'bReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_group_delete() 失敗! ");
-            i_event.done("Account_group_delete", { 'bReturn': false });
         });
 ---
 
@@ -567,14 +517,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.group.listUsers(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_group_listUsers ii_data", ii_data);
-            //回傳
-            i_event.done("Account_group_listUsers", { 'strGroupsUserAr': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_group_listUsers() 失敗! ");
-            i_event.done("Account_group_listUsers", { 'strGroupsUserAr': null });
         });
 ---
 
@@ -615,14 +560,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.group.listDevice(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_group_listDevice ii_data", ii_data);
-            //回傳
-            i_event.done("Account_group_listDevice", { 'strGroupsDeviceAr': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_group_listDevice() 失敗! ");
-            i_event.done("Account_group_listDevice", { 'strGroupsDeviceAr': null });
         });
 ---
 
@@ -664,14 +604,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.group.addDevice(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_group_addDevice ii_data", ii_data);
-            //回傳
-            i_event.done("Account_group_addDevice", { 'bReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_group_addDevice() 失敗! ");
-            i_event.done("Account_group_addDevice", { 'bReturn': false });
         });
 ---
 
@@ -713,14 +648,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.group.deleteDevice(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_group_deleteDevice ii_data", ii_data);
-            //回傳
-            i_event.done("Account_group_deleteDevice", { 'bReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_group_deleteDevice() 失敗! ");
-            i_event.done("Account_group_deleteDevice", { 'bReturn': false });
         });
 ---
 
@@ -762,14 +692,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.group.addUser(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_group_addUser ii_data", ii_data);
-            //回傳
-            i_event.done("Account_group_addUser", { 'bReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_group_addUser() 失敗! ");
-            i_event.done("Account_group_addUser", { 'bReturn': false });
         });
 ---
 
@@ -811,14 +736,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.group.deleteUser(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_group_deleteUser ii_data", ii_data);
-            //回傳
-            i_event.done("Account_group_deleteUser", { 'bReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_group_deleteUser() 失敗! ");
-            i_event.done("Account_group_deleteUser", { 'bReturn': false });
         });
 ---
 
@@ -860,14 +780,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.group.setBulkDevice(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_group_setBulkDevice ii_data", ii_data);
-            //回傳
-            i_event.done("Account_group_setBulkDevice", { 'bReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_group_setBulkDevice() 失敗! ");
-            i_event.done("Account_group_setBulkDevice", { 'bReturn': false });
         });
 ---
 
@@ -909,14 +824,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.group.setDevice(l_data,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_group_setDevice ii_data", ii_data);
-            //回傳
-            i_event.done("Account_group_setDevice", { 'bReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_group_setDevice() 失敗! ");
-            i_event.done("Account_group_setDevice", { 'bReturn': false });
         });
 ---
 
@@ -971,21 +881,13 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
         {
             if (ii_data.bForget != undefined)
             {
-                log.Json("handlerPermissions::Account_user_login 忘記密碼 ii_data", ii_data);
-                //回傳
-                i_event.done("ForgetPass", { 'bForget': true });
             }
             else
             {
-                log.Json("handlerPermissions::Account_user_login ii_data", ii_data);
-                //回傳
-                i_event.done("Account_user_login", { 'objLogin': ii_data });
             }
         },
         function ()
         {
-            log.Error("handlerPermissions::LoginAccount() 失敗! ");
-            i_event.done("Account_user_login", { 'objLogin': null });
         });
 ---
 
@@ -1018,14 +920,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.user.logout(i_event.conn,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_user_logout ii_data", ii_data);
-            //回傳
-            i_event.done("Account_user_logout", { 'bReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_user_logout() 失敗! ");
-            i_event.done("Account_user_logout", { 'bReturn': false });
         });
 ---
 
@@ -1075,14 +972,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.user.setInfo(l_data, l_user.strAccount,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_user_setInfo ii_data", ii_data);
-            //回傳
-            i_event.done("Account_user_setInfo", { 'bReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_user_setInfo() 失敗! ");
-            i_event.done("Account_user_setInfo", { 'bReturn': false });
         });
 ---
 
@@ -1169,14 +1061,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.user.setPassword(l_data, l_user.strAccount,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_user_setPassword ii_data", ii_data);
-            //回傳
-            i_event.done("Account_user_setPassword", { 'bReturn': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_user_setPassword() 失敗! ");
-            i_event.done("Account_user_setPassword", { 'bReturn': false });
         });
 ---
 
@@ -1229,14 +1116,9 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.user.getPermission(l_user.strAccount,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_user_getPermission ii_data", ii_data);
-            //回傳
-            i_event.done("Account_user_getPermission", { 'objPermissions': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_user_getPermission() 失敗! ");
-            i_event.done("Account_user_getPermission", { 'objPermissions': null });
         });
 ---
 
@@ -1269,13 +1151,43 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
     Account.user.listGroup(l_data, l_user.strAccount,
         function (ii_data)
         {
-            log.Json("handlerPermissions::Account_user_listGroup ii_data", ii_data);
-            //回傳
-            i_event.done("Account_user_listGroup", { 'strGroupsAr': ii_data });
         },
         function ()
         {
-            log.Error("handlerPermissions::Account_user_listGroup() 失敗! ");
-            i_event.done("Account_user_listGroup", { 'strGroupsAr': null });
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Account.user.getLogin(i_connObj, o_onDone, o_onFail);
+
+功能說明：取得是否登入中
+
+變數說明：
+
+ + 傳入(input)
+
+  無
+
+ + 傳出(output)
+
+  變數名稱: 沒有定義
+
+  變數類型: string
+
+  變數說明: 在線上回傳 : 帳號，不在線上回傳 : null
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Account.user.getLogin(i_event.conn,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
         });
 ---
