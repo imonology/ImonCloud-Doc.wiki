@@ -123,7 +123,7 @@
 + [Account](Account)
     + 使用 帳號權限 相關工具
 
-+ [IC.Video.WebRTC](IC.Video.WebRTC)
++ [IC.Video.Stream](IC.Video.Stream)
     + 即時影像播放 相關工具
 
 + [IC.Video.Record](IC.Video.Record)
@@ -137,7 +137,7 @@
 + [IC.Video](IC.Video-client-js)
     + Client-side javascript REST binding for Video
 
-+ [IC.Video.WebRTC](IC.Video.WebRTC-client-js)
++ [IC.Video.Stream](IC.Video.Stream-client-js)
     + Client-side javascript
 
 + [IC.Video.Record](IC.Video.Record-client-js)
