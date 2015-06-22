@@ -1,7 +1,7 @@
 Stream
 ---------------------------------------------------------------
 
-[init(i_strName, i_kmsServerURL, i_callback)](#initi_strName-i_kmsserverurl-i_callback) -- 初始化 KMS工具
+[init(i_strName, i_kmsServerURL, i_callback)](#initi_strname-i_kmsserverurl-i_callback) -- 初始化 KMS工具
 
 [new(i_strUrl, i_callback)](#newi_strurl-i_callback) -- 新增串流
 
