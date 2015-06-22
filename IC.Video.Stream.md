@@ -1,31 +1,37 @@
-WebRTC
+Stream
 ---------------------------------------------------------------
 
-[init(i_kmsServerURL, i_callback)](#initi_kmsserverurl-i_callback) -- 初始化 KMS工具
+[init(i_strName, i_kmsServerURL, i_callback)](#initi_strName-i_kmsserverurl-i_callback) -- 初始化 KMS工具
 
-[newStream(i_strUrl, i_callback)](#newstreami_strurl-i_callback) -- 新增串流
+[new(i_strUrl, i_callback)](#newi_strurl-i_callback) -- 新增串流
 
-[delStream(i_vid, i_callback)](#delstreami_vid-i_callback) -- 刪除串流		
+[del(i_vid, i_callback)](#deli_vid-i_callback) -- 刪除串流		
 
 [start(i_vid, i_connID, i_sdpOffer, i_callback)](#starti_vid-i_connid-i_sdpoffer-i_callback) -- 播放串流
 		
 [clear(i_connID)](#cleari_connid) -- 釋放 WEBRTC 資源 
 
-[listStream()](#liststream)  -- 取得串流列表
+[getList()](#getlist)  -- 取得串流列表
 
-[getStreamById(i_vid)](#getstreambyidi_vid) -- 取得指定串流資料
+[getById(i_vid)](#getbyidi_vid) -- 取得指定串流資料
 
 
 
 ***---------------------------------------------------------------***
 
-###init(i_kmsServerURL, i_callback);
+###init(i_strName, i_kmsServerURL, i_callback);
 
 功能說明：初始化 KMS工具
 
 變數說明：
 
  + 傳入(input)
+
+  變數名稱: i_strName
+
+  變數類型: string
+
+  變數說明: 名稱
 
   變數名稱: i_kmsServerURL
 
@@ -43,12 +49,12 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.init("http://xxxxx.xxxx.xx");
+	IC.Video.Stream.init("WebRTC", "http://xxxxx.xxxx.xx");
 ---
 
 ***---------------------------------------------------------------***
 
-###newStream(i_strUrl, i_callback);
+###new(i_strUrl, i_callback);
 
 功能說明：新增串流
 
@@ -76,13 +82,13 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.newStream(tempUrl ,function ( error , o_id  ){
+	IC.Video.Stream.new(tempUrl ,function ( error , o_id  ){
 	});
 ---
 
 ***---------------------------------------------------------------***
 
-###delStream(i_vid, i_callback);
+###del(i_vid, i_callback);
 
 功能說明：刪除串流
 
@@ -110,7 +116,7 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.delStream(tempVid, function ( error , o_state ){
+	IC.Video.Stream.del(tempVid, function ( error , o_state ){
 	});
 ---
 
@@ -156,7 +162,7 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.start(tempVID, i_connID, tempSdpOffer ,
+	IC.Video.Stream.start(tempVID, i_connID, tempSdpOffer ,
 		function(error, sdpAnswer)
                 {
 		}
@@ -189,11 +195,11 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.clear(i_connID);
+	IC.Video.Stream.clear(i_connID);
 ---
 
 ***---------------------------------------------------------------***
-###listStream();
+###getList();
 
 功能說明：取得串流列表
 
@@ -217,12 +223,12 @@ WebRTC
 
  + 範例:
 ---
-	var l_streamAr = IC.Video.WebRTC.listStream();
+	var l_streamAr = IC.Video.Stream.getList();
 ---
 
 ***---------------------------------------------------------------***
 
-###getStreamById(i_vid);
+###getById(i_vid);
 
 功能說明：取得指定串流資料
 
@@ -250,7 +256,7 @@ WebRTC
 
  + 範例:
 ---
-	var l_objStream = IC.Video.WebRTC.getStreamById(l_vid);
+	var l_objStream = IC.Video.Stream.getById(l_vid);
 ---
 
 ***---------------------------------------------------------------***
