@@ -5,9 +5,9 @@ Record
 
 [stop(i_vid, i_callback)](#stopi_vid-i_callback) -- 結束錄影	
 
-[listRecord()](#listrecord)  -- 取得錄影檔案列表
+[getList()](#getlist)  -- 取得錄影檔案列表
 
-[getRecordById(i_vid)](#getrecordbyidi_vid) -- 取得特定錄影檔案資料
+[getById(i_vid)](#getbyidi_vid) -- 取得特定錄影檔案資料
 
 
 
@@ -81,7 +81,7 @@ Record
 
 ***---------------------------------------------------------------***
 
-###listRecord();
+###getList();
 
 功能說明：取得串流列表
 
@@ -105,12 +105,12 @@ Record
 
  + 範例:
 ---
-	var l_recordAr = IC.Video.Record.listRecord();	
+	var l_recordAr = IC.Video.Record.getList();	
 ---
 
 ***---------------------------------------------------------------***
 
-###getRecordById(i_vid);
+###getById(i_vid);
 
 功能說明：取得指定串流資料
 
@@ -138,7 +138,7 @@ Record
 
  + 範例:
 ---
-	var l_objRecord = IC.Video.Record.getRecordById(l_vid);	
+	var l_objRecord = IC.Video.Record.getById(l_vid);	
 ---
 
 ***---------------------------------------------------------------***
