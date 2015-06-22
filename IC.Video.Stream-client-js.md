@@ -1,23 +1,23 @@
-WebRTC
+Stream
 ---------------------------------------------------------------
 
-[newStream(i_strUrl, i_callback)](#newstreami_strurl-i_callback) -- 新增串流
+[new(i_strUrl, i_callback)](#newi_strurl-i_callback) -- 新增串流
 
-[delStream(i_vid, i_callback)](#delstreami_vid-i_callback) -- 刪除串流		
+[del(i_vid, i_callback)](#deli_vid-i_callback) -- 刪除串流		
 
 [start(i_vid, i_objVideo, i_callback)](#starti_vid-i_objvideo-i_callback) -- 播放串流
 		
 [clear()](#clear) -- 釋放 WEBRTC 資源 
 
-[listStream()](#liststream)  -- 取得串流列表
+[getList()](#getlist)  -- 取得串流列表
 
-[getStreamById(i_vid)](#getstreambyidi_vid) -- 取得指定串流資料
+[getById(i_vid)](#getbyidi_vid) -- 取得指定串流資料
 
 
 
 ***---------------------------------------------------------------***
 
-###newStream(i_strUrl, i_callback);
+###new(i_strUrl, i_callback);
 
 功能說明：新增串流
 
@@ -45,12 +45,12 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.newStream( document.getElementById('address').value,
+	IC.Video.Stream.new( document.getElementById('address').value,
 	procees_REST );
 ---
 ***---------------------------------------------------------------***
 
-###delStream(i_vid, i_callback);
+###del(i_vid, i_callback);
 
 功能說明：刪除串流
 
@@ -78,7 +78,7 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.deleteStream( document.getElementById('vid').value,
+	IC.Video.Stream.del( document.getElementById('vid').value,
 	procees_REST );
 ---
 
@@ -124,7 +124,7 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.start( document.getElementById('vid').value,
+	IC.Video.Stream.start( document.getElementById('vid').value,
  	document.getElementById('video'), procees_REST );
 ---
 
@@ -154,12 +154,12 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.clear();
+	IC.Video.Stream.clear();
 ---
 
 ***---------------------------------------------------------------***
 
-###listStream();
+###getList();
 
 功能說明：取得串流列表
 
@@ -183,12 +183,12 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.listStream( procees_REST );
+	IC.Video.Stream.getList( procees_REST );
 ---
 
 ***---------------------------------------------------------------***
 
-###getStreamById(i_vid);
+###getById(i_vid);
 
 功能說明：取得指定串流資料
 
@@ -216,7 +216,7 @@ WebRTC
 
  + 範例:
 ---
-	IC.Video.WebRTC.getStreamById( document.getElementById('vid').value,
+	IC.Video.Stream.getById( document.getElementById('vid').value,
 	procees_REST );
 ---
 
