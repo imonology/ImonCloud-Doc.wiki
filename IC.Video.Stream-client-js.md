@@ -7,7 +7,7 @@ Stream
 
 [start(i_vid, i_objVideo, i_callback)](#starti_vid-i_objvideo-i_callback) -- 播放串流
 		
-[clear()](#clear) -- 釋放 WEBRTC 資源 
+[stop()](#clear) -- 釋放 WEBRTC 資源 
 
 [getList()](#getlist)  -- 取得串流列表
 
@@ -98,12 +98,6 @@ Stream
 
   變數說明: 影像ID
 
-  變數名稱: i_uid
-
-  變數類型: string
-
-  變數說明: 使用者ID
-
   變數名稱: i_objVideo
 
   變數類型: 網頁上須先有空的VIDEO物件
@@ -130,7 +124,7 @@ Stream
 
 ***---------------------------------------------------------------***
 
-###clear();
+###stop();
 
 功能說明：釋放 WEBRTC 資源 
 
