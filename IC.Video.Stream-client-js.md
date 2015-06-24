@@ -9,9 +9,8 @@ Stream
 		
 [stop()](#clear) -- 釋放 WEBRTC 資源 
 
-[getList()](#getlist)  -- 取得串流列表
+[getList()](#getlist)  -- 取得串流列表(未傳值:撈全部, 傳i_vid:指定資料)
 
-[getById(i_vid)](#getbyidi_vid) -- 取得指定串流資料
 
 
 
@@ -161,15 +160,17 @@ Stream
 
  + 傳入(input)
 
-  無
+  (未傳值:撈全部, 傳i_vid:指定資料)
 
  + 傳出(output)
 
   變數名稱: callback( type, res )
 
-  變數類型: 
+  變數類型: 陣列
 
-  變數說明: type : (封包名稱)，res : (串流資料)
+  變數說明: type : (封包名稱)，res : (串流資料陣列)
+
+  res : Object : {'id':影像ID, 'url':串流網址}
 
  + 回傳(return)
 
