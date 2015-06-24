@@ -170,7 +170,7 @@ Stream
 
   變數說明: type : (封包名稱)，res : (串流資料陣列)
 
-  res : Object : {'id':影像ID, 'url':串流網址}
+  res : Object : { 'id':影像ID, 'url':串流網址}
 
  + 回傳(return)
 
