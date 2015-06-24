@@ -1,9 +1,9 @@
 Stream
 ---------------------------------------------------------------
 
-[new(i_strUrl, i_callback)](#newi_strurl-i_callback) -- 新增串流
+[new(i_strUrl, i_callback)](#newi_strurl-i_callback) -- 新增串流(前端不使用)
 
-[del(i_vid, i_callback)](#deli_vid-i_callback) -- 刪除串流		
+[del(i_vid, i_callback)](#deli_vid-i_callback) -- 刪除串流(前端不使用)	
 
 [start(i_vid, i_objVideo, i_callback)](#starti_vid-i_objvideo-i_callback) -- 播放串流
 		
@@ -148,7 +148,7 @@ Stream
 
  + 範例:
 ---
-	IC.Video.Stream.clear();
+	IC.Video.Stream.stop();
 ---
 
 ***---------------------------------------------------------------***
