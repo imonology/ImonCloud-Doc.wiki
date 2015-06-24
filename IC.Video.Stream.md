@@ -5,7 +5,7 @@ Stream
 
 [del(i_vid, i_callback)](#deli_vid-i_callback) -- 刪除串流		
 
-[getList()](#getlist)  -- 取得串流列表
+[getList()](#getlist)  -- 取得串流列表(未傳值:撈全部, 傳i_vid:指定資料)
 
 [getById(i_vid)](#getbyidi_vid) -- 取得指定串流資料
 
@@ -201,7 +201,7 @@ Stream
 
  + 傳入(input)
 
-  無
+  (未傳值:撈全部, 傳i_vid:指定資料)
 
  + 傳出(output)
 
@@ -209,7 +209,9 @@ Stream
 
   變數類型: Array[Object]
 
-  變數說明: 串流資料的陣列
+  變數說明: (串流資料陣列)
+
+  Object : { 'id':影像ID, 'url':串流網址}
 
  + 回傳(return)
 
