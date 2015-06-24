@@ -1,15 +1,9 @@
 Stream
 ---------------------------------------------------------------
 
-[init(i_strName, i_kmsServerURL, i_callback)](#initi_strname-i_kmsserverurl-i_callback) -- 初始化 KMS工具
-
 [new(i_strUrl, i_callback)](#newi_strurl-i_callback) -- 新增串流
 
 [del(i_vid, i_callback)](#deli_vid-i_callback) -- 刪除串流		
-
-[start(i_vid, i_connID, i_sdpOffer, i_callback)](#starti_vid-i_connid-i_sdpoffer-i_callback) -- 播放串流
-		
-[clear(i_connID)](#cleari_connid) -- 釋放 WEBRTC 資源 
 
 [getList()](#getlist)  -- 取得串流列表
 
