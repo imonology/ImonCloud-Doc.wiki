@@ -3,25 +3,256 @@ Event
 
 [getEventList(o_onDone, o_onFail)](#geteventlisto_ondone-o_onfail) -- 取得全部事件列表
 
-[AddEventDevice(i_data, o_onDone, o_onFail)](#addeventdevicei_data-o_ondone-o_onfail) -- 新增設備事件		
+[addEventDevice(i_data, o_onDone, o_onFail)](#addeventdevicei_data-o_ondone-o_onfail) -- 新增設備事件		
 
-[DelEventDevice(i_data, o_onDone, o_onFail)](#deleventdevicei_data-o_ondone-o_onfail) -- 刪除設備事件			
+[delEventDevice(i_data, o_onDone, o_onFail)](#deleventdevicei_data-o_ondone-o_onfail) -- 刪除設備事件			
 
-[SwitchEvent(i_data, o_onDone, o_onFail)](#switcheventi_data-o_ondone-o_onfail)  -- 開關事件	
+[switchEvent(i_data, o_onDone, o_onFail)](#switcheventi_data-o_ondone-o_onfail)  -- 開關事件	
 
-[SetEventInfo(i_data, o_onDone, o_onFail)](#seteventinfoitype-i_data-o_ondone-o_onfail) -- 設定(編輯)事件
+[setEventInfo(i_iType, i_data, o_onDone, o_onFail)](#seteventinfoi_itype-i_data-o_ondone-o_onfail) -- 設定(編輯)事件
 
-[SetWarningInfo(i_data, o_onDone, o_onFail)](#setwarninginfoi_data-o_ondone-o_onfail) -- 警報事件編輯(編輯/添加)
+[setWarningInfo(i_data, o_onDone, o_onFail)](#setwarninginfoi_data-o_ondone-o_onfail) -- 警報事件編輯(編輯/添加)
 
-[GetWarningInfo(i_data, o_onDone, o_onFail)](#getwarninginfoi_data-o_ondone-o_onfail) -- 警報事件查看
+[getWarningInfo(i_data, o_onDone, o_onFail)](#getwarninginfoi_data-o_ondone-o_onfail) -- 警報事件查看
 
-[SearchWarningLog(i_data, o_onDone, o_onFail)](#searchwarninglogi_data_ondone-o_onfail)  -- 警報搜尋事件
+[searchWarningLog(i_data, o_onDone, o_onFail)](#searchwarninglogi_data_ondone-o_onfail)  -- 警報搜尋事件
 
-[SearchEventLog(i_data, o_onDone, o_onFail)](#searcheventlogi_data-o_ondone-o_onfail) -- 歷史搜尋事件
+[searchEventLog(i_data, o_onDone, o_onFail)](#searcheventlogi_data-o_ondone-o_onfail) -- 歷史搜尋事件
 
-[group.delete(i_data, o_onDone, o_onFail)](#accountgroupdeletei_data-o_ondone-o_onfail) -- 管理者刪除群組
-
+[onEvent(i_data, o_onDone, o_onFail)](#oneventi_data-o_ondone-o_onfail) -- 觸發事件
 
 
 
 ***---------------------------------------------------------------***
+
+###getEventList(o_onDone, o_onFail);
+
+功能說明：取得全部事件列表
+
+變數說明：
+
+ + 傳入(input)
+
+  無
+
+ + 傳出(output)
+
+  變數名稱: ii_data
+
+  變數類型: Object
+
+  變數說明: 失敗回傳 null 0(成功)，1(失敗)
+
+  ii_data:{'EventDeviceAr': 設備事件陣列, 'EventActionAr': 行為事件陣列, 'EventSystemAr': 系統事件陣列}
+
+  objEventDeviceAr:{'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫)}
+
+  objEventActionAr:{'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫), 'bSwitch':事件開關}
+
+  objEventSystemAr:{'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫), 'bSwitch':事件開關}
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Event.getEventList(
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+###addEventDevice(i_data, o_onDone, o_onFail);
+
+功能說明：新增設備事件
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data:{'strEventName':事件名稱}
+
+  變數類型: Object
+
+  變數說明: 
+
+ + 傳出(output)
+
+  變數名稱: ii_data
+
+  變數類型: int
+
+  變數說明: 0(成功)，1(失敗)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Event.addEventDevice(l_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+###delEventDevice(i_data, o_onDone, o_onFail);
+
+功能說明：刪除設備事件
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data:{'strEventName':事件名稱}
+
+  變數類型: Object
+
+  變數說明: 
+
+ + 傳出(output)
+
+  變數名稱: ii_data
+
+  變數類型: int
+
+  變數說明: 0(成功)，1(失敗)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Event.delEventDevice(l_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+###switchEvent(i_data, o_onDone, o_onFail);
+
+功能說明：開關事件
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data:{'iType':類型, 'strEventName':事件名稱, 'bSwitch':開關狀態}
+
+  變數類型: Object
+
+  變數說明: iType類型 : 系統事件(1)、行為事件(2)、設備事件(3)
+
+  'bSwitch':開關狀態(bool)
+
+ + 傳出(output)
+
+  變數名稱: ii_data
+
+  變數類型: int
+
+  變數說明: 0(成功)，1(失敗)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Event.switchEvent(l_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+###setEventInfo(i_iType, i_data, o_onDone, o_onFail);
+
+功能說明：設定(編輯)事件
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_iType
+
+  變數類型: int
+
+  變數說明: 系統事件(1)、行為事件(2)、設備事件(3)
+
+  變數名稱: i_data
+
+  變數類型: Object
+
+  變數說明: 
+
+---
+    設備事件資料:
+    string	strEventName	        事件名稱
+    string	strTriggerMode	        觸發項目
+    string	strTriggerDevice	觸發設備
+    string	strTriggerChannel	觸發頻道
+    string	strTriggerGroups	群組名稱
+    int 	iEventLevel	事件層級
+    bool	bEmail	        群組電子郵件通知
+    bool	bSMS	        群組簡訊通知
+    bool	bFTP	        FTP上傳
+    bool	bEmailAdmin	電子通知管理者
+    bool	bSMSAdmin	簡訊通知管理者
+    bool	bSnapshot	快照
+    bool	bCallPolice	警報提示
+    bool	bScreenBounce	畫面彈跳
+    bool	bPlaybackJump	回播跳出
+    bool	bScreenFlash	螢幕閃框
+    string	strMp3	        可設定一首MP3上傳檔案(每個事件獨立音檔)
+    int 	iMp3PlayBin	可讓使用者設定播放秒數(開始)
+    int 	iMp3PlayEnd	可讓使用者設定播放秒數(結束)
+    bool	bLoop 	        是否Loop回放
+---
+
+ + 傳出(output)
+
+  變數名稱: ii_data
+
+  變數類型: int
+
+  變數說明: 0(成功)，1(失敗)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Event.setEventInfo(i_Type, l_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
