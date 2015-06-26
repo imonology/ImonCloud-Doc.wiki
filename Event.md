@@ -15,7 +15,7 @@ Event
 
 [getWarningInfo(i_data, o_onDone, o_onFail)](#getwarninginfoi_data-o_ondone-o_onfail) -- 警報事件查看
 
-[searchWarningLog(i_data, o_onDone, o_onFail)](#searchwarninglogi_data_ondone-o_onfail)  -- 警報搜尋事件
+[searchWarningLog(i_data, o_onDone, o_onFail)](#searchwarninglogi_data-o_ondone-o_onfail)  -- 警報搜尋事件
 
 [searchEventLog(i_data, o_onDone, o_onFail)](#searcheventlogi_data-o_ondone-o_onfail) -- 歷史搜尋事件
 
