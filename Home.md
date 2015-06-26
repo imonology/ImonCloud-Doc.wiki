@@ -123,6 +123,9 @@
 + [Account](Account)
     + 使用 帳號權限 相關工具
 
++ [Event](Event)
+    + 使用 事件觸發 相關工具
+
 + [IC.Video.Stream](IC.Video.Stream)
     + 即時影像播放 相關工具
 
