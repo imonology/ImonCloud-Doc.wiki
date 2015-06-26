@@ -372,6 +372,120 @@ Event
 
 ***---------------------------------------------------------------***
 
+###searchWarningLog(i_data, o_onDone, o_onFail);
+
+功能說明：警報搜尋事件
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data:{'strTimeBin':時間區段, 'strTimeEnd':時間區段, 'iEventLevel':事件層級, 'iType':事件類型}
+
+  變數類型: Object
+
+  變數說明: 
+
+  'strTimeBin':時間區段：可選擇起始時間與終止時間搜尋這段時間的事件。西元年/月/日(20150626)
+
+  'strTimeEnd':時間區段：可選擇起始時間與終止時間搜尋這段時間的事件。西元年/月/日(20150627)
+
+  'iEventLevel':事件層級：可選擇事件的緊急層級：全部(警告+急迫)(4)、警告(2)、急迫(3)。
+
+  'iType':事件類型：可選擇事件的類型：全部(4)、系統事件(1)、行為事件(2)、設備事件(3)。
+
+ + 傳出(output)
+
+  變數名稱: ii_dataAr
+
+  變數類型: Object[]
+
+  變數說明: 
+
+---
+    ii_dataAr:
+    int		iEventInx	事件流水號	
+    int		iType		事件類型	1.系統事件 2.行為事件 3.設備事件
+    int		iEventLevel	事件層級	2. 警告 3. 急迫
+    string	strEventName	事件名稱	
+    string	strTimeBin	發生時間	
+    string	strAccount	處理帳號	
+    string	strTimeEnd	已處理時間	
+    bool	bEdit	是否編輯過	
+---
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Event.searchWarningLog(l_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+###searchEventLog(i_data, o_onDone, o_onFail);
+
+功能說明：歷史搜尋事件
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data:{'strTimeBin':時間區段, 'strTimeEnd':時間區段, 'iEventLevel':事件層級, 'iType':事件類型}
+
+  變數類型: Object
+
+  變數說明: 
+
+  'strTimeBin':時間區段：可選擇起始時間與終止時間搜尋這段時間的事件。西元年/月/日(20150626)
+
+  'strTimeEnd':時間區段：可選擇起始時間與終止時間搜尋這段時間的事件。西元年/月/日(20150627)
+
+  'iEventLevel':事件層級：可選擇事件的緊急層級：全部(4)、一般(1)、警告(2)、急迫(3)。
+
+  'iType':事件類型：可選擇事件的類型：全部(4)、系統事件(1)、行為事件(2)、設備事件(3)。
+
+ + 傳出(output)
+
+  變數名稱: ii_dataAr
+
+  變數類型: Object[]
+
+  變數說明: 
+
+---
+    ii_dataAr:
+    int		iEventInx	事件流水號	
+    int		iType		事件類型	1.系統事件 2.行為事件 3.設備事件
+    int		iEventLevel	事件層級	1.一般 2. 警告 3. 急迫
+    string	strEventName	事件名稱	
+    string	strTimeBin	發生時間	
+---
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Event.searchEventLog(l_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
 
 
 
