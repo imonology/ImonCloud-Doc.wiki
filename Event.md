@@ -209,15 +209,15 @@ Event
 
 ---
     設備事件資料 i_data:
-    string	strEventName	        事件名稱
-    string	strTriggerMode	        觸發項目
+    string	strEventName		事件名稱
+    string	strTriggerMode		觸發項目
     string	strTriggerDevice	觸發設備
     string	strTriggerChannel	觸發頻道
     string	strTriggerGroups	群組名稱
-    int 	iEventLevel	事件層級
-    bool	bEmail	        群組電子郵件通知
-    bool	bSMS	        群組簡訊通知
-    bool	bFTP	        FTP上傳
+    int		iEventLevel	事件層級
+    bool	bEmail		群組電子郵件通知
+    bool	bSMS		群組簡訊通知
+    bool	bFTP		FTP上傳
     bool	bEmailAdmin	電子通知管理者
     bool	bSMSAdmin	簡訊通知管理者
     bool	bSnapshot	快照
@@ -225,18 +225,18 @@ Event
     bool	bScreenBounce	畫面彈跳
     bool	bPlaybackJump	回播跳出
     bool	bScreenFlash	螢幕閃框
-    string	strMp3	        可設定一首MP3上傳檔案(每個事件獨立音檔)
-    int 	iMp3PlayBin	可讓使用者設定播放秒數(開始)
-    int 	iMp3PlayEnd	可讓使用者設定播放秒數(結束)
-    bool	bLoop 	        是否Loop回放
+    string	strMp3		可設定一首MP3上傳檔案(每個事件獨立音檔)
+    int		iMp3PlayBin	可讓使用者設定播放秒數(開始)
+    int		iMp3PlayEnd	可讓使用者設定播放秒數(結束)
+    bool	bLoop		是否Loop回放
 
     系統事件&行為事件 資料 i_data:
-    string	strEventName	事件名稱
-    int	        iEventLevel	事件層級
+    string	strEventName		事件名稱
+    int		iEventLevel		事件層級
     string	strTriggerGroups	群組名稱
-    bool	bEmail	群組電子郵件通知
-    bool	bSMS	群組簡訊通知
-    bool	bFTP	FTP上傳
+    bool	bEmail		群組電子郵件通知
+    bool	bSMS		群組簡訊通知
+    bool	bFTP		FTP上傳
     bool	bEmailAdmin	電子通知管理者
     bool	bSMSAdmin	簡訊通知管理者
     bool	bSnapshot	快照
@@ -244,10 +244,10 @@ Event
     bool	bScreenBounce	畫面彈跳
     bool	bPlaybackJump	回播跳出
     bool	bScreenFlash	螢幕閃框
-    string	strMp3	音檔名稱
-    int	        iMp3PlayBin	可讓使用者設定播放秒數(開始)
-    int	        iMp3PlayEnd	可讓使用者設定播放秒數(結束)
-    bool	bLoop	是否Loop回放
+    string	strMp3		音檔名稱
+    int		iMp3PlayBin	可讓使用者設定播放秒數(開始)
+    int		iMp3PlayEnd	可讓使用者設定播放秒數(結束)
+    bool	bLoop		是否Loop回放
 ---
 
  + 傳出(output)
@@ -274,3 +274,104 @@ Event
 ---
 
 ***---------------------------------------------------------------***
+
+###setWarningInfo(i_data, o_onDone, o_onFail);
+
+功能說明：警報事件編輯(編輯/添加)
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data:{'iEventInx':索引, 'strEventName':項目名稱, 'strAccount':處理帳號, 'strTimeEnd':處理時間, 'strText':處理說明：處理事件說明。}
+
+  變數類型: Object
+
+  變數說明: 
+
+  'iEventInx' : Log索引編號(int)
+
+  'strEventName': 項目名稱(string)
+
+  'strEventName': 帳號(string)
+
+  'strTimeEnd': 時間(string)  EX: 20150626235959(年月日時分秒)
+
+  'strText': 針對此事件的處理說明(string)
+
+ + 傳出(output)
+
+  變數名稱: ii_data
+
+  變數類型: int
+
+  變數說明: 0(成功)，1(失敗)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Event.setWarningInfo(l_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+###getWarningInfo(i_data, o_onDone, o_onFail);
+
+功能說明：警報事件查看
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data:{'iEventInx':索引}
+
+  變數類型: Object
+
+  變數說明: 'iEventInx' : Log索引編號(int)
+
+ + 傳出(output)
+
+  變數名稱: ii_data
+
+  變數類型: Object
+
+  變數說明: 
+
+---
+    ii_data:
+    string	strEventName	事件名稱
+    string	strAccount	帳號名稱
+    string	strTimeBin	發生時間
+    string	strTimeEnd	處理時間
+    string	strText		敘述說明
+---
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Event.getWarningInfo(l_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+
+
+
