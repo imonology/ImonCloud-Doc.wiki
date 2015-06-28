@@ -11,6 +11,8 @@ Account
 
 [admin.setUserPermission(i_data, o_onDone, o_onFail)](#adminprototypesetuserpermission-i_data-o_ondone-o_onfail) -- 管理者修改用戶權限
 
+[admin.getUserPermission(i_data, o_onDone, o_onFail)](#adminprototypegetuserpermission-i_data-o_ondone-o_onfail) -- 管理者取得用戶權限
+
 [admin.resetAdminPassword(o_onDone, o_onFail)](#accountadminresetadminpassword-o_ondone-o_onfail) -- 管理者忘記密碼
 
 [admin.setAdminPassword(i_data, o_onDone, o_onFail)](#accountadminsetadminpasswordi_data-o_ondone-o_onfail) -- 管理者 - 重設密碼
@@ -272,6 +274,72 @@ i_data = {
  + 範例:
 ---
     Account.admin.setUserPermission(l_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Admin.prototype.getUserPermission (i_data, o_onDone, o_onFail);
+
+功能說明：管理者取得使用者權限
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data
+
+  變數類型: object
+
+  變數說明:
+
+---
+    i_data = 
+    {
+        'strAccount'://帳號,
+    };
+---
+
+ + 傳出(output)
+
+  變數名稱: l_obj定義
+
+  變數類型: Object
+
+  變數說明:
+
+---
+    l_obj = 
+    {
+        'bVideo': 控制錄影權限
+        'bPlayback': 操作回放權限
+        'bMoveScale': 設備位移縮放
+        'bAdjustment': 影像調整權限
+        'bSoundOutput': 聲音輸出
+        'bSetDate': 設定日期時間
+        'bSetDeviceName': 設定設備名稱
+        'bSetFPS': 設定FPS
+        'bSetSubtitle': 設定字幕打印
+        'bAlertEvent': 警報事件處理
+        'bBackup': 下載備份權限
+        'bPhotograph': 拍照畫面權限
+        'bUpdate': 軟體更新權限
+        'bLogin': 登入權限
+    };
+---
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Account.admin.getUserPermission(l_data,
         function (ii_data)
         {
         },
