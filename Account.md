@@ -1138,7 +1138,7 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
   變數名稱: l_strGroupsAr
 
-  變數類型: Array
+  變數類型: String[]
 
   變數說明: 群組名稱陣列
 
