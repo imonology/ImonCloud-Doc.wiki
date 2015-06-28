@@ -931,6 +931,7 @@ i_data = {
     {
         'iReturn': 事件編號,(-99忘記密碼 0正常登入)
         'strAccount': 使用者帳號,
+        'strUUID': 登入編號,
         'iLoginCount': 登入次數,
         'strLoginTime': 登入時間,
         'objPermissions': 權限(物件)
