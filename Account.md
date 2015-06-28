@@ -82,7 +82,7 @@ i_data = {
 
   變數類型: int
 
-  變數說明: 1(成功)，-1(失敗)
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -121,11 +121,11 @@ i_data = {
 
  + 傳出(output)
 
-  變數名稱: bReturn
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -199,11 +199,11 @@ i_data = {
 
  + 傳出(output)
 
-  變數名稱: bReturn
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -259,11 +259,11 @@ i_data = {
 
  + 傳出(output)
 
-  變數名稱: bReturn
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -298,8 +298,7 @@ i_data = {
 
   變數類型: Object
 
-  變數說明: 
-l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
+  變數說明: l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 回傳(return)
 
@@ -338,11 +337,11 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 傳出(output)
 
-  變數名稱: bReturn
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -416,11 +415,11 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 傳出(output)
 
-  變數名稱: 沒有定義
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -459,11 +458,11 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 傳出(output)
 
-  變數名稱: 沒有定義
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -589,11 +588,11 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 傳出(output)
 
-  變數名稱: 沒有定義
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -633,11 +632,11 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 傳出(output)
 
-  變數名稱: 沒有定義
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -677,11 +676,11 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 傳出(output)
 
-  變數名稱: 沒有定義
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -721,11 +720,11 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 傳出(output)
 
-  變數名稱: 沒有定義
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -765,11 +764,11 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 傳出(output)
 
-  變數名稱: 沒有定義
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -809,11 +808,11 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 傳出(output)
 
-  變數名稱: 沒有定義
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -905,11 +904,11 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 傳出(output)
 
-  變數名稱: 沒有定義
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -957,11 +956,11 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 傳出(output)
 
-  變數名稱: 沒有定義
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
@@ -1046,11 +1045,11 @@ l_obj = {'strVersion': 版本號, 'strCustomerService': 客服電話};
 
  + 傳出(output)
 
-  變數名稱: 沒有定義
+  變數名稱: iReturn
 
-  變數類型: bool
+  變數類型: int
 
-  變數說明: 是否成功
+  變數說明: 0(成功)，1(失敗)
 
  + 回傳(return)
 
