@@ -1,7 +1,7 @@
 IC.KMS
 ---------------------------------------------------------------
 
-+ [init(kmsServerURL)](#ickmsinitkmsserverurl)
++ [init(i_obj , callback )](#ickmsiniti_objcallback)
     + 初始化 KMS工具
 
 + [newStream(i_uri,callback)](#ickmsnewstreami_uricallback)
@@ -37,7 +37,7 @@ getRecorderInfoById
 
 ***---------------------------------------------------------------***
 
-###IC.KMS.init(kmsServerURL)
+###IC.KMS.init(i_obj,callback)
 
 功能說明
 ---------------------------------------------------------------
@@ -49,15 +49,15 @@ getRecorderInfoById
 
 + 傳入(input)
 
-    + kmsServerURL
+    + i_obj
 
-    變數類型:字串
+    變數類型: Object 
 
-    變數說明:KMS SERVER 的URL
+    變數說明:{  url : type=String ,  sysCallback : type=function }
 
 + 傳出(output)
 
-    無
+    callback(err)
 
 + 回傳(return)
 
@@ -66,9 +66,9 @@ getRecorderInfoById
 範例
 ---------------------------------------------------------------
 
-IC.KMS.init();
+`IC.KMS.init({  url : "ws://xxxxx.xxxx.xx"  ,  sysCallback : sysCallbackFunctoin } ,function (err) {} )`
 
-`IC.KMS.init("http://xxxxx.xxxx.xx")`
+`functoin sysCallbackFunctoin ( obj ) {  }`
 
 
 ***---------------------------------------------------------------***
