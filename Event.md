@@ -71,6 +71,8 @@ Event
 
   ii_data:{'EventDeviceAr': 設備事件陣列, 'EventActionAr': 行為事件陣列, 'EventSystemAr': 系統事件陣列}
 
+  類型：系統事件(1)、行為事件(2)、設備事件(3)。
+
   objEventDeviceAr:{'iType': 類型, 'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫)}
 
   objEventActionAr:{'iType': 類型, 'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫), 'bSwitch':事件開關}
@@ -588,4 +590,3 @@ Event
 ---
 
 ***---------------------------------------------------------------***
-
