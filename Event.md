@@ -489,7 +489,7 @@ Event
 
 ###onEvent(i_data, o_onDone, o_onFail);
 
-功能說明：歷史搜尋事件
+功能說明：觸發事件
 
 變數說明：
 
