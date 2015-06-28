@@ -929,7 +929,7 @@ i_data = {
 ---
     l_obj =
     {
-        'iReturn': 事件編號,(-99忘記密碼 1正常登入)
+        'iReturn': 事件編號,(-99忘記密碼 0正常登入)
         'strAccount': 使用者帳號,
         'iLoginCount': 登入次數,
         'strLoginTime': 登入時間,
