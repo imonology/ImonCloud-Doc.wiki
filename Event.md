@@ -71,11 +71,11 @@ Event
 
   ii_data:{'EventDeviceAr': 設備事件陣列, 'EventActionAr': 行為事件陣列, 'EventSystemAr': 系統事件陣列}
 
-  objEventDeviceAr:{'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫)}
+  objEventDeviceAr:{'iType': 類型, 'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫)}
 
-  objEventActionAr:{'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫), 'bSwitch':事件開關}
+  objEventActionAr:{'iType': 類型, 'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫), 'bSwitch':事件開關}
 
-  objEventSystemAr:{'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫), 'bSwitch':事件開關}
+  objEventSystemAr:{'iType': 類型, 'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫), 'bSwitch':事件開關}
 
  + 回傳(return)
 
@@ -588,5 +588,4 @@ Event
 ---
 
 ***---------------------------------------------------------------***
-
 
