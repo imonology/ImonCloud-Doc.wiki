@@ -158,7 +158,7 @@ i_data = {
 
   變數名稱: l_strUserAr
 
-  變數類型: Array
+  變數類型: String[]
 
   變數說明: 使用者帳號陣列
 
