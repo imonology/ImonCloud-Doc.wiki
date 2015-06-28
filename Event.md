@@ -309,15 +309,13 @@ Event
 
  + 傳入(input)
 
-  變數名稱: i_data:{'iEventInx':索引, 'strEventName':項目名稱, 'strAccount':處理帳號, 'strTimeEnd':處理時間, 'strText':處理說明：處理事件說明。}
+  變數名稱: i_data:{'iEventInx':索引, 'strAccount':處理帳號, 'strTimeEnd':處理時間, 'strText':處理說明：處理事件說明。}
 
   變數類型: Object
 
   變數說明: 
 
   'iEventInx' : Log索引編號(int)
-
-  'strEventName': 項目名稱(string)
 
   'strEventName': 帳號(string)
 
