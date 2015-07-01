@@ -5,7 +5,7 @@ IC.DB
     + 未編輯未編輯未編輯未編輯未編輯
 
 + [useCollections(names)](#icdbusecollectionsnames)
-    + 設定使用的 Collection   
+    + 設定使用的 Collection   names = [ name1, name2 , ......]
 
 + [addCollection(name,onDone)](#icdbaddcollectionnameondone)
     + 未編輯未編輯未編輯未編輯未編輯
