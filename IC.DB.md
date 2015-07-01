@@ -5,7 +5,7 @@ IC.DB
     + 未編輯未編輯未編輯未編輯未編輯
 
 + [useCollections(names)](#icdbusecollectionsnames)
-    + 未編輯未編輯未編輯未編輯未編輯
+    + 設定使用的 Collection   
 
 + [addCollection(name,onDone)](#icdbaddcollectionnameondone)
     + 未編輯未編輯未編輯未編輯未編輯
@@ -14,13 +14,13 @@ IC.DB
     + 未編輯未編輯未編輯未編輯未編輯
 
 + [setData(clt_name,data_obj,onSuccess,onFail)](#icdbsetdataclt_namedata_objonsuccessonfail)
-    + 未編輯未編輯未編輯未編輯未編輯
+    + 寫入一筆資料 ，資料不存在 會發生錯誤
 
 + [getData(clt_name,query,onSuccess,onFail)](#icdbgetdataclt_namequeryonsuccessonfail)
-    + 未編輯未編輯未編輯未編輯未編輯
+    + 獲得一筆資料 (OBJCET) 
 
 + [updateData(clt_name,query,data_obj,onSuccess,onFail)](#icdbupdatedataclt_namequerydata_objonsuccessonfail)
-    + 未編輯未編輯未編輯未編輯未編輯
+    + 更新一筆資料 根據 query 條件
 
 + [deleteData(clt_name,onSuccess,onFail,query_or_id)](#icdbdeletedataclt_nameonsuccessonfailquery_or_id)
     + 未編輯未編輯未編輯未編輯未編輯
@@ -35,7 +35,7 @@ IC.DB
     + 未編輯未編輯未編輯未編輯未編輯
 
 + [getArray(clt_name,onSuccess,onFail,query,condition,start,end)](#icdbgetarrayclt_nameonsuccessonfailqueryconditionstartend)
-    + 未編輯未編輯未編輯未編輯未編輯
+    + 獲得一個 ARRAY 資料
 
 + [getPageBySkippingDocs(clt_name,query,opts,page_num,cb)](#icdbgetpagebyskippingdocsclt_namequeryoptspage_numcb)
     + 說明：使用`skip`方式取得一個page。根據[MongoDB官方文件](http://docs.mongodb.org/manual/reference/method/cursor.skip/#cursor.skip)`skip`的數量過大會造成效能瓶頸，此API只是做驗證，若需要分頁功能建議使用`paginate`與`getPage`，或`getPageByReferDoc`。
@@ -50,7 +50,7 @@ IC.DB
     + 說明：根據`name`取得一個page。**必須先呼叫`paginate`建立`name`**。
 
 + [updateArray(clt_name,query,data,onSuccess,onFail)](#icdbupdatearrayclt_namequerydataonsuccessonfail)
-    + 未編輯未編輯未編輯未編輯未編輯
+    + 一次更新一整組 ARRAY
 
 + [getCachedData(clt_name,onSuccess,onFail,query_item)](#icdbgetcacheddataclt_nameonsuccessonfailquery_item)
     + 未編輯未編輯未編輯未編輯未編輯
@@ -124,7 +124,7 @@ IC.DB
 功能說明
 ---------------------------------------------------------------
 
-未編輯未編輯未編輯未編輯未編輯
+設定使用的 Collection 
 
 變數說明
 ---------------------------------------------------------------
