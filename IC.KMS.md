@@ -57,7 +57,7 @@ getRecorderInfoById
 
 + 傳出(output)
 
-    callback(err)
+    callback(obj)
 
 + 回傳(return)
 
