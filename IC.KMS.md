@@ -35,10 +35,10 @@ IC.KMS
     + 獲得 特定的ID 的錄製資訊
 
 + [setRecorderFilePath(i_path,callback)](#setrecorderfilepathi_pathcallback)
-    + 獲得 特定的ID 的錄製資訊
+    + 設定 錄影存檔位置
 
 + [getRecorderFilePath()](#getrecorderfilepath)
-    + 獲得 特定的ID 的錄製資訊
+    + 獲得 錄影存檔位置
 
 
 ***---------------------------------------------------------------***
