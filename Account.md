@@ -39,6 +39,7 @@ Account
 
 [group.setDevice(i_data, o_onDone, o_onFail)](#accountgroupsetdevicei_data-o_ondone-o_onfail) -- 管理者修改設備名稱
 
+[group.renameGroup(i_data, o_onDone, o_onFail)](#accountgrouprenamegroupi_data-o_ondone-o_onfail) -- 管理者修改群組名稱
 [user.login(i_data, i_connObj, o_onDone, o_onFail)](#accountuserlogini_data-i_connobj-o_ondone-o_onfail) -- 登入帳號
 
 [user.logout(i_connObj, o_onDone, o_onFail)](#accountuserlogouti_connobj-o_ondone-o_onfail) -- 登出帳號
@@ -897,6 +898,49 @@ i_data = {
         });
 ---
 
+***---------------------------------------------------------------***
+
+###Account.group.renameGroup(i_data, o_onDone, o_onFail);
+
+功能說明：管理者修改群組名稱
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: l_data
+
+  變數類型: Object
+
+  變數說明: 
+    l_data = 
+        {
+            strOldGroupsName:舊的名稱,
+            strNewGroupsName:新名稱
+        }
+
+ + 傳出(output)
+
+  變數名稱: iReturn
+
+  變數類型: int
+
+  變數說明: 0(成功)，1(失敗)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Account.group.renameGroup(l_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
 ***---------------------------------------------------------------***
 
 ###Account.user.login(i_data, i_connObj, o_onDone, o_onFail);
