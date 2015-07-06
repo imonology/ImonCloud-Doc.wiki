@@ -33,7 +33,13 @@ IC.KMS
 
 + [getRecorderInfoById(i_vid)](#ickmsgetrecorderinfobyidi_vid)
     + 獲得 特定的ID 的錄製資訊
-getRecorderInfoById
+
++ [setRecorderFilePath(i_path,callback)](#setrecorderfilepathi_pathcallback)
+    + 獲得 特定的ID 的錄製資訊
+
++ [getRecorderFilePath()](#getrecorderfilepath)
+    + 獲得 特定的ID 的錄製資訊
+
 
 ***---------------------------------------------------------------***
 
@@ -461,23 +467,54 @@ IC.KMS.clearWebRtcPool()
 
 ***---------------------------------------------------------------***
 
-###IC.KMS.getRecorderInfoById(i_vid)
+###IC.KMS.setRecorderFilePath(i_path,callback)
 
 功能說明
 ---------------------------------------------------------------
 
-獲得 特定的ID 的錄製資訊
+設定錄影存檔位置
 
 變數說明
 ---------------------------------------------------------------
 
 + 傳入(input)
 
-    + i_vid
+    + i_path
 
     變數類型: 字串
 
-    變數說明: 影片ID
+    變數說明: 錄影存檔位置
+
++ 傳出(output)
+
+    + callback(err);
+
+    變數類型: err = 判對 PATH 是否存在 ，錯誤回傳，成功不回傳
+
+    變數說明: 判對 PATH 是否存在 ，錯誤回傳，成功不回傳
+
+
++ 回傳(return)
+
+
+範例
+---------------------------------------------------------------
+
+IC.KMS.setRecorderFilePath(i_path,function(err){ } ) ;
+
+***---------------------------------------------------------------***
+
+###IC.KMS.getRecorderFilePath()
+
+功能說明
+---------------------------------------------------------------
+
+獲得錄製檔案存檔位置
+
+變數說明
+---------------------------------------------------------------
+
++ 傳入(input)
 
 + 傳出(output)
 
@@ -485,11 +522,15 @@ IC.KMS.clearWebRtcPool()
 
 + 回傳(return)
 
-    + INFO_ARR
+    + path
 
-    變數類型: 陣列 infoArr(url,fileName,startTime,stopTime) 
+    變數類型: 字串
 				
-    變數說明: 特定的錄影資訊
+    變數說明: 錄影存檔位置
 
 範例
 ---------------------------------------------------------------
+
+var path = IC.KMS.getRecorderFilePath() ;
+
+
