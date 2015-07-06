@@ -34,10 +34,10 @@ IC.KMS
 + [getRecorderInfoById(i_vid)](#ickmsgetrecorderinfobyidi_vid)
     + 獲得 特定的ID 的錄製資訊
 
-+ [setRecorderFilePath(i_path,callback)](#setrecorderfilepathi_pathcallback)
++ [setRecorderFilePath(i_path,callback)](#ickmssetrecorderfilepathi_pathcallback)
     + 設定 錄影存檔位置
 
-+ [getRecorderFilePath()](#getrecorderfilepath)
++ [getRecorderFilePath()](#ickmsgetrecorderfilepath)
     + 獲得 錄影存檔位置
 
 
@@ -532,5 +532,4 @@ IC.KMS.setRecorderFilePath(i_path,function(err){ } ) ;
 ---------------------------------------------------------------
 
 var path = IC.KMS.getRecorderFilePath() ;
-
 
