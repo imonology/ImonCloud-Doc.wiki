@@ -40,6 +40,7 @@ Account
 [group.setDevice(i_data, o_onDone, o_onFail)](#accountgroupsetdevicei_data-o_ondone-o_onfail) -- 管理者修改設備名稱
 
 [group.renameGroup(i_data, o_onDone, o_onFail)](#accountgrouprenamegroupi_data-o_ondone-o_onfail) -- 管理者修改群組名稱
+
 [user.login(i_data, i_connObj, o_onDone, o_onFail)](#accountuserlogini_data-i_connobj-o_ondone-o_onfail) -- 登入帳號
 
 [user.logout(i_connObj, o_onDone, o_onFail)](#accountuserlogouti_connobj-o_ondone-o_onfail) -- 登出帳號
