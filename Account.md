@@ -160,11 +160,27 @@ i_data = {
 
  + 傳出(output)
 
-  變數名稱: l_strUserAr
+  變數名稱: objUserInfoAr
 
-  變數類型: String[]
+  變數類型: Object[]
 
-  變數說明: 使用者帳號陣列
+  變數說明: 使用者帳號資訊陣列
+
+---
+    data = 
+    {
+        'strAccount' :   //使用者帳號,
+        'strEmail' :     //電子信箱,
+        'bEmailNotify' : //信箱通知勾選,
+        'strPhone' :     //電話資料,
+        'bSMSNotify' :   //簡訊通知勾選,
+        'strUserName' :  //使用者名稱,
+        'strLanguages' : //語系控制,
+        'bSystemAegis' : //系統保護,
+        'iLoginCount' :  //登入次數,
+        'iLastLogout' :  //最後登出時間,
+    }
+---
 
  + 回傳(return)
 
