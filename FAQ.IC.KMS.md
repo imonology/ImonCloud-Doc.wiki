@@ -47,6 +47,9 @@ service kurento-media-server {start|stop|restart|status}
 
 `IC.Video.Stream.start( VID , callback );`
 
+Stream_start  ERROR Error: Connection error ===  kurento server fail
+
+
 正常 kurento 運作流程  LOG
 
 Created SDP offer
