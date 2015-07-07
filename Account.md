@@ -43,7 +43,7 @@ Account
 
 [user.login(i_data, i_connObj, o_onDone, o_onFail)](#accountuserlogini_data-i_connobj-o_ondone-o_onfail) -- 登入帳號
 
-[user.logout(i_connObj, o_onDone, o_onFail)](#accountuserlogouti_connobj-o_ondone-o_onfail) -- 登出帳號
+[user.logout(i_connObj, o_onDone, o_onFail)](#accountuserlogouti_data-o_ondone-o_onfail) -- 登出帳號
 
 [user.setInfo(i_data, i_strAccount, o_onDone, o_onFail)](#accountusersetinfoi_data-i_straccount-o_ondone-o_onfail) -- 使用者設定帳號資訊
 
@@ -1006,7 +1006,7 @@ i_data = {
 
 ***---------------------------------------------------------------***
 
-###Account.user.logout(i_connObj, o_onDone, o_onFail);
+###Account.user.logout(i_data, o_onDone, o_onFail);
 
 功能說明：帳號登出
 
@@ -1014,7 +1014,15 @@ i_data = {
 
  + 傳入(input)
 
-  無
+  變數名稱: i_data
+
+  變數類型: Object
+
+  變數說明:
+     i_data= 
+        {
+            'strUUID': UUID,
+        }
 
  + 傳出(output)
 
