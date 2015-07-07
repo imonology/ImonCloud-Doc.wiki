@@ -120,6 +120,9 @@
 + [IC.KMS](IC.KMS)
     + 使用 Kurento 相關工具
 
++ [FAQ.IC.KMS](FAQ.IC.KMS)
+    + IC.KMS FAQ
+
 + [Account](Account)
     + 使用 帳號權限 相關工具
 
