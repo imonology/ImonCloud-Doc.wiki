@@ -70,7 +70,7 @@
     + 
 
 + [IC.DB](IC.DB)
-    + 
+    + 使用DB功能
 
 + [IC.Video](IC.Video)
     + 
