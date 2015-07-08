@@ -21,6 +21,9 @@ Event
 
 [onEvent(i_data, o_onDone, o_onFail)](#oneventi_data-o_ondone-o_onfail) -- 觸發事件
 
+[onEventEnd(i_data, o_onDone, o_onFail)](#oneventendi_data-o_ondone-o_onfail) -- 觸發事件結束
+
+
 ---
     系統事件列表:
     CPU超載：超過80%時，紀錄一次事件LOG，降至70%以下，恢復正常可再次紀錄一次Log。
@@ -581,6 +584,84 @@ Event
  + 範例:
 ---
     Event.onEvent(l_data,
+        function (ii_dataAr)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+###onEventEnd(i_data, o_onDone, o_onFail);
+
+功能說明：觸發事件結束
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data:{'iType':類型, 'iEventInx':事件索引, 'strTime':時間, 'strTriggerMode':觸發項目, 'strTriggerDevice':觸發設備, 'strTriggerChannel':觸發頻道, 'strText':內容：}
+
+  變數類型: Object
+
+  變數說明: 
+
+  'iType':類型：系統事件(1)、行為事件(2)、設備事件(3)。
+
+  'iEventInx':事件索引 (*行為、系統用欄位)
+
+  'strTime':時間：西元年月日時分秒
+
+  'strTriggerMode':觸發項目：(*設備觸發用欄位)
+
+  'strTriggerDevice':觸發設備：(*設備觸發用欄位)
+
+  'strTriggerChannel':觸發頻道：(*設備觸發用欄位)
+
+  'strText':內容：
+
+ + 傳出(output)
+
+  變數名稱: ii_dataAr:{'objEvent': 事件資料, 'objTriggerAr': 要被觸發的使用者資料陣列}
+
+  變數類型: Object[]
+
+  變數說明: 
+
+---
+    objEvent:
+    string	strEventName	事件名稱
+    int		iEventLevel	事件層級
+    string	strTriggerGroups	群組名稱
+    bool	bEmail		群組電子郵件通知
+    bool	bSMS		群組簡訊通知
+    bool	bFTP		FTP上傳
+    bool	bEmailAdmin	電子通知管理者
+    bool	bSMSAdmin	簡訊通知管理者
+    bool	bSnapshot	快照
+    bool	bCallPolice	警報提示
+    bool	bScreenBounce	畫面彈跳
+    bool	bPlaybackJump	回播跳出
+    bool	bScreenFlash	螢幕閃框
+    string	strMp3		音檔名稱
+    int		iMp3PlayBin	可讓使用者設定播放秒數(開始)
+    int		iMp3PlayEnd	可讓使用者設定播放秒數(結束)
+    bool	bLoop		是否Loop回放
+
+    objTriggerAr[]:
+    string	strEmail	使用者信箱
+    string	strPhone	使用者電話
+---
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Event.onEventEnd(l_data,
         function (ii_dataAr)
         {
         },
