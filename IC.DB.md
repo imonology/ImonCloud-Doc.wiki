@@ -1,7 +1,7 @@
 IC.DB
 ---------------------------------------------------------------
 
-[rock mongo ]  http://src.imoncloud.com/rkmg/
+[rock mongo src](http://src.imoncloud.com/rkmg/)
 
 
 + [getCollection(clt_name,onFail)](#icdbgetcollectionclt_nameonfail)
