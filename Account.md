@@ -169,16 +169,16 @@ i_data = {
 ---
     data = 
     {
-        'strAccount' :   //使用者帳號,
-        'strEmail' :     //電子信箱,
-        'bEmailNotify' : //信箱通知勾選,
-        'strPhone' :     //電話資料,
-        'bSMSNotify' :   //簡訊通知勾選,
-        'strUserName' :  //使用者名稱,
-        'strLanguages' : //語系控制,
-        'bSystemAegis' : //系統保護,
-        'iLoginCount' :  //登入次數,
-        'iLastLogout' :  //最後登出時間,
+        string 'strAccount' :   //使用者帳號,
+        string 'strEmail' :     //電子信箱,
+        bool   'bEmailNotify' : //信箱通知勾選,
+        string 'strPhone' :     //電話資料,
+        bool   'bSMSNotify' :   //簡訊通知勾選,
+        string 'strUserName' :  //使用者名稱,
+        string 'strLanguages' : //語系控制,
+        bool   'bSystemAegis' : //系統保護,
+        int    'iLoginCount' :  //登入次數,
+        int    'iLastLogout' :  //最後登出時間(年月日時分秒),
     }
 ---
 
