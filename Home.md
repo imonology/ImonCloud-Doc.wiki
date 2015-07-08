@@ -129,6 +129,12 @@
 + [Event](Event)
     + 使用 事件觸發 相關工具
 
++ [RecordTrigger](RecordTrigger)
+    + 使用 觸發錄影 相關工具
+
++ [RecordPlayback](RecordPlayback)
+    + 使用 回放錄影 相關工具
+
 + [IC.Video.Stream](IC.Video.Stream)
     + 即時影像播放 相關工具
 
