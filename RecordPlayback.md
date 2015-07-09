@@ -29,7 +29,7 @@ RecordPlayback
 ---
     i_data = 
     {
-        int    'iDate':日期(年月)
+        int    'iDate':日期(年月:201501)
     }
 ---
 
