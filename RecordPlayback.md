@@ -35,7 +35,7 @@ RecordPlayback
 
  + 傳出(output)
 
-  變數名稱: ii_data
+  變數名稱: ii_dataAr
 
   變數類型: int[]
 
@@ -48,7 +48,7 @@ RecordPlayback
  + 範例:
 ---
     RecordPlayback.searchDate(i_data,
-        function (ii_data)
+        function (ii_dataAr)
         {
         },
         function ()
@@ -82,11 +82,11 @@ RecordPlayback
 
  + 傳出(output)
 
-  變數名稱: ii_data
+  變數名稱: ii_dataAr
 
-  變數類型: int
+  變數類型: string[]
 
-  變數說明: 0(成功)，1(失敗)
+  變數說明: 攝影機陣列 strDeviceAr[]
 
  + 回傳(return)
 
@@ -95,7 +95,7 @@ RecordPlayback
  + 範例:
 ---
     RecordPlayback.searchDevice(i_data,
-        function (ii_data)
+        function (ii_dataAr)
         {
         },
         function ()
@@ -129,11 +129,19 @@ RecordPlayback
 
  + 傳出(output)
 
-  變數名稱: ii_data
+  變數名稱: ii_dataAr
 
-  變數類型: int
+  變數類型: Object[]
 
   變數說明: 0(成功)，1(失敗)
+
+---
+    data = 
+    string	strEvent	事件名稱	
+    string	iTimeBin	發生時間	年月日時分秒
+    string	iTimeEnd	結束時間	年月日時分秒
+    string[]	strFileNameAr	影像名稱(串流)	
+---
 
  + 回傳(return)
 
@@ -142,7 +150,7 @@ RecordPlayback
  + 範例:
 ---
     RecordPlayback.getRecordLog(i_data,
-        function (ii_data)
+        function (ii_dataAr)
         {
         },
         function ()
@@ -151,4 +159,3 @@ RecordPlayback
 ---
 
 ***---------------------------------------------------------------***
-
