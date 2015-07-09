@@ -146,10 +146,12 @@ RecordPlayback
 
 ---
     data = 
+    {
     string	strEvent	事件名稱	
     string	iTimeBin	發生時間	年月日時分秒
     string	iTimeEnd	結束時間	年月日時分秒
     string[]	strFileNameAr	影像名稱(串流)	
+    }
 ---
 
  + 回傳(return)
