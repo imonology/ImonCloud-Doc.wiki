@@ -35,13 +35,17 @@ RecordPlayback
 
  + 傳出(output)
 
-  變數名稱: ii_dataAr
+  變數名稱: ii_data
 
-  變數類型: int[]
+  變數類型: object
 
-  變數說明: 有無錄影陣列	EX:[1,3,4,20]  1,3,4,20號 當天有錄影
+  變數說明: 
 
-  string 'strEventAr': 事件陣列(事件索引陣列)
+---
+    ii_data = 
+    int	   'iRecordDateAr': 有無錄影陣列EX:[1,3,4,20]  1,3,4,20號 當天有錄影
+    string 'strEventAr':    事件陣列(事件索引陣列)
+---
 
 
  + 回傳(return)
