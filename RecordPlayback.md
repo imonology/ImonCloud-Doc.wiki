@@ -1,0 +1,154 @@
+RecordPlayback
+---------------------------------------------------------------
+
+[searchDate(i_data, o_onDone, o_onFail)](#searchdatei_data-o_ondone-o_onfail) -- 錄影日搜尋
+
+[searchDevice(i_data, o_onDone, o_onFail)](#searchdevicei_data-o_ondone-o_onfail) -- 條件尋找有錄影攝影機	
+
+[getRecordLog(i_data, o_onDone, o_onFail)](#getrecordlogi_data-o_ondone-o_onfail) -- 取得攝影機錄影LOG			
+
+
+
+
+***---------------------------------------------------------------***
+
+###searchDate(i_data, o_onDone, o_onFail);
+
+功能說明：錄影日搜尋
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data
+
+  變數類型: Object
+
+  變數說明: 
+
+---
+    i_data = 
+    {
+        int    'iDate':日期(年月)
+    }
+---
+
+ + 傳出(output)
+
+  變數名稱: ii_data
+
+  變數類型: int[]
+
+  變數說明: 有無錄影陣列	EX:[1,3,4,20]  1,3,4,20號 當天有錄影
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    RecordPlayback.searchDate(i_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+###searchDevice(i_data, o_onDone, o_onFail);
+
+功能說明：條件尋找有錄影攝影機
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data
+
+  變數類型: Object
+
+  變數說明: 
+
+---
+    i_data = 
+    {
+        string 'iDate':      日期(年月日 EX:20150701),
+        string 'strEventAr': 事件陣列(事件索引陣列)
+    }
+---
+
+ + 傳出(output)
+
+  變數名稱: ii_data
+
+  變數類型: int
+
+  變數說明: 0(成功)，1(失敗)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    RecordPlayback.searchDevice(i_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+###getRecordLog(i_data, o_onDone, o_onFail);
+
+功能說明：取得攝影機錄影LOG
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data
+
+  變數類型: Object
+
+  變數說明: 
+
+---
+    i_data = 
+    {
+        int    'iDate':日期(年月日 EX:20150701),
+        string 'strDevice':攝影機
+    }
+---
+
+ + 傳出(output)
+
+  變數名稱: ii_data
+
+  變數類型: int
+
+  變數說明: 0(成功)，1(失敗)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    RecordPlayback.getRecordLog(i_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
