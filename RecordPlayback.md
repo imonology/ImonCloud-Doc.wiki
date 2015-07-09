@@ -130,7 +130,8 @@ RecordPlayback
 ---
     i_data = 
     {
-        int    'iDate':日期(年月日 EX:20150701),
+        int    'iDateBin':日期(年月日 EX:20150701),
+        int    'iDateEnd':日期(年月日 EX:20150701),
         string 'strDevice':攝影機
     }
 ---
