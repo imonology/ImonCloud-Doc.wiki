@@ -36,7 +36,7 @@ RecordTrigger
     i_data = 
     {
         string 'strGroupsName': 群組名稱,
-        int    'iScheduleAr2':	時間排程	二維陣列int[7,48]	( 7天 , 24小時 *2 )
+        int    'iScheduleAr2':	時間排程	二維陣列int[7,48](1:不錄影 2:持續錄影 3:事件錄影)( 7天 , 24小時 *2 )
     }
 ---
 
