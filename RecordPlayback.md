@@ -40,6 +40,8 @@ RecordPlayback
   變數類型: int[]
 
   變數說明: 有無錄影陣列	EX:[1,3,4,20]  1,3,4,20號 當天有錄影
+        string 'strEventAr': 事件陣列(事件索引陣列)
+
 
  + 回傳(return)
 
@@ -75,7 +77,8 @@ RecordPlayback
 ---
     i_data = 
     {
-        string 'iDate':      日期(年月日 EX:20150701),
+        string 'iDateBin':      開始日期(年月日 EX:20150701),
+        string 'iDateEnd':      結束日期(年月日 EX:20150701),
         string 'strEventAr': 事件陣列(事件索引陣列)
     }
 ---
