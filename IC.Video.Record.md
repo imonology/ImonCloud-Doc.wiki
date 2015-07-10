@@ -7,7 +7,7 @@ Record
 
 [getList()](#getlist)  -- 取得錄影檔案列表
 
-[getById(i_vid)](#getbyidi_vid) -- 取得特定錄影檔案資料
+[setFilePath(i_vid, i_path, callback)](#setfilepathi_vid-i_path-callback) -- 設定錄影存檔位置
 
 
 
@@ -25,15 +25,23 @@ Record
 
   變數類型: string
 
-  變數說明: 串流網址
+  變數說明: 影片ID
 
  + 傳出(output)
 
-  變數名稱: callback( error, o_info )
+    +  callback(error,o_infoArr);
 
-  變數類型: 
+        + error
 
-  變數說明: error = null(沒錯誤)，error != null(發生錯誤)
+        變數類型:字串
+
+        變數說明:錯誤訊息 or NULL
+
+        + o_infoArr
+
+        變數類型: ARRAY( state , infoArr(url,fileName,startTime,stopTime) )  
+
+        變數說明: 錄影資訊
 
  + 回傳(return)
 
@@ -41,7 +49,9 @@ Record
 
  + 範例:
 ---
-	IC.Video.Record.start(tempVid ,function ( error , o_info ){
+    IC.Video.Record.start(Vid,
+        function ( error , o_info )
+        {
 	});	
 ---
 
@@ -63,11 +73,19 @@ Record
 
  + 傳出(output)
 
-  變數名稱: callback( error , o_info )
+    +  callback(error,o_infoArr);
 
-  變數類型: 
+        + error
 
-  變數說明: error = null(沒錯誤)，error != null(發生錯誤)
+        變數類型:字串
+
+        變數說明:錯誤訊息 or NULL
+
+        + o_infoArr
+
+        變數類型: ARRAY( state , infoArr(url,fileName,startTime,stopTime) )  
+
+        變數說明: 錄影資訊
 
  + 回傳(return)
 
@@ -75,7 +93,9 @@ Record
 
  + 範例:
 ---
-	IC.Video.Record.stop(tempVid ,function ( error , o_info  ){
+    IC.Video.Record.stop(Vid,
+        function ( error , o_info  )
+        {
 	});	
 ---
 
@@ -83,25 +103,49 @@ Record
 
 ###getList();
 
-功能說明：取得串流列表
+功能說明：取得 全部的錄製資訊
 
 變數說明：
 
  + 傳入(input)
 
-  無
+  變數名稱: 不傳入(undefine)
+
+  變數類型: undefine
+
+  變數說明: 取得全部
+
+  變數名稱: i_vid
+
+  變數類型: string
+
+  變數說明: 指定影像ID
 
  + 傳出(output)
 
-  變數名稱: 未定義
-
-  變數類型: Array[Object]
-
-  變數說明: 串流資料的陣列
+  無
 
  + 回傳(return)
 
-  無
+  變數名稱: 全部的錄影資訊
+
+  變數類型: object[]
+
+  變數說明: 
+
+---
+    data = 
+    {
+    string 'url' : ,       //來源串流網址
+    string 'vid' : ,       //來源影片ID
+    string 'fileName' : ,  //檔案名稱
+    string 'fileType' : ,  //檔案類型
+    string 'path' : ,      //檔案位置
+    int    'startTime' : , //開始時間
+    int    'stopTime' : ,  //結束時間
+    bool   'autoDelete' :  //自動刪除
+    }
+---
 
  + 範例:
 ---
@@ -110,9 +154,9 @@ Record
 
 ***---------------------------------------------------------------***
 
-###getById(i_vid);
+###setFilePath(i_vid, i_path, callback)
 
-功能說明：取得指定串流資料
+功能說明：設定錄影存檔位置
 
 變數說明：
 
@@ -124,13 +168,19 @@ Record
 
   變數說明: 影像ID
 
+  變數名稱: i_path
+
+  變數類型: 字串
+
+  變數說明: 錄影存檔位置
+
  + 傳出(output)
 
-  變數名稱: 未定義
+    + callback(err);
 
-  變數類型: Object
+    變數類型: err = 判對 PATH 是否存在 ，錯誤回傳，成功不回傳
 
-  變數說明: 串流資料
+    變數說明: 判對 PATH 是否存在 ，錯誤回傳，成功不回傳
 
  + 回傳(return)
 
@@ -138,7 +188,7 @@ Record
 
  + 範例:
 ---
-	var l_objRecord = IC.Video.Record.getById(l_vid);	
+    IC.Video.Record.setFilePath(i_vid, i_path, function(err){ } ) ;
 ---
 
 ***---------------------------------------------------------------***
