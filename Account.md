@@ -264,7 +264,6 @@ i_data = {
         'bPlayback':        //操作回放權限
         'bMoveScale':       //設備位移縮放
         'bAdjustment':      //影像調整權限
-        'bSoundOutput':     //聲音輸出
         'bSetDate':         //設定日期時間
         'bSetDeviceName':   //設定設備名稱
         'bSetFPS':          //設定FPS
@@ -338,7 +337,6 @@ i_data = {
         'bPlayback': 操作回放權限
         'bMoveScale': 設備位移縮放
         'bAdjustment': 影像調整權限
-        'bSoundOutput': 聲音輸出
         'bSetDate': 設定日期時間
         'bSetDeviceName': 設定設備名稱
         'bSetFPS': 設定FPS
@@ -1227,7 +1225,6 @@ i_data = {
         'bPlayback': 操作回放權限
         'bMoveScale': 設備位移縮放
         'bAdjustment': 影像調整權限
-        'bSoundOutput': 聲音輸出
         'bSetDate': 設定日期時間
         'bSetDeviceName': 設定設備名稱
         'bSetFPS': 設定FPS
