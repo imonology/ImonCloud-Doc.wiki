@@ -5,7 +5,7 @@ Record
 
 [stop(i_vid, i_callback)](#stopi_vid-i_callback) -- 結束錄影	
 
-[getList()](#getlist)  -- 取得錄影檔案資料列表/取得單一影像資料
+[getList()](#getlist)  -- 取得錄影檔案資料列表 / 取得單一影像資料
 
 [setFilePath(i_vid, i_path, callback)](#setfilepathi_vid-i_path-callback) -- 設定錄影存檔位置
 
