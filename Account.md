@@ -456,7 +456,7 @@ i_data = {
 
  + 傳出(output)
 
-  變數名稱: l_strGroupsAr
+  變數名稱: l_strGroupAr
 
   變數類型: String[]
 
@@ -494,7 +494,7 @@ i_data = {
   變數說明:
      l_data = 
         {
-            strGroupsName:群組名稱,
+            strGroupName:群組名稱,
         }
 
  + 傳出(output)
@@ -537,7 +537,7 @@ i_data = {
   變數說明:
      l_data = 
         {
-            strGroupsName:群組名稱,
+            'iGroupId':群組ID,
         }
 
  + 傳出(output)
@@ -580,7 +580,7 @@ i_data = {
   變數說明:
      l_data = 
         {
-            strGroupsName:群組名稱,
+            'iGroupId':群組ID,
         }
 
  + 傳出(output)
@@ -623,7 +623,7 @@ i_data = {
   變數說明:
      l_data = 
         {
-            strGroupsName:群組名稱,
+            'iGroupId':群組ID,
         }
 
  + 傳出(output)
@@ -666,8 +666,8 @@ i_data = {
   變數說明: 
         l_data = 
         {
-            strGroupsName:群組名稱,
-            strDevice:設備
+            'iGroupId':群組ID,
+            'strDevice':設備
         }
 
  + 傳出(output)
@@ -710,8 +710,8 @@ i_data = {
   變數說明:
         l_data = 
         {
-            strGroupsName:群組名稱,
-            strDevice:設備
+            'iGroupId':群組ID,
+            'strDevice':設備
         }
 
  + 傳出(output)
@@ -754,8 +754,8 @@ i_data = {
   變數說明:
      l_data = 
         {
-            strGroupsName:群組名稱,
-            strAccount:帳號
+            'iGroupId':群組ID,
+            'strAccount':帳號
         }
 
  + 傳出(output)
@@ -798,8 +798,8 @@ i_data = {
   變數說明:
      l_data = 
         {
-            strGroupsName:群組名稱,
-            strAccount:帳號
+            'iGroupId':群組ID,
+            'strAccount':帳號
         }
 
  + 傳出(output)
@@ -842,8 +842,8 @@ i_data = {
   變數說明: 
     l_data = 
         {
-            strGroupsName:群組名稱,
-            strDeviceAr:設備表
+            'iGroupId':群組ID,
+            'strDeviceAr':設備表
         }
 
  + 傳出(output)
@@ -930,8 +930,8 @@ i_data = {
   變數說明: 
     l_data = 
         {
-            strOldGroupsName:舊的名稱,
-            strNewGroupsName:新名稱
+            strOldGroupName:舊的名稱,
+            strNewGroupName:新名稱
         }
 
  + 傳出(output)
@@ -1266,7 +1266,7 @@ i_data = {
 
  + 傳出(output)
 
-  變數名稱: l_strGroupsAr
+  變數名稱: l_strGroupAr
 
   變數類型: String[]
 
@@ -1279,7 +1279,7 @@ i_data = {
  + 範例:
 ---
     Account.user.listGroup(l_data, l_user.strAccount,
-        function (ii_data)
+        function (ii_dataAr)
         {
         },
         function ()
