@@ -456,11 +456,19 @@ i_data = {
 
  + 傳出(output)
 
-  變數名稱: l_strGroupAr
+  變數名稱: objGroupAr
 
-  變數類型: String[]
+  變數類型: object[]
 
   變數說明: 群組名稱陣列
+
+---
+    l_data = 
+    {
+        'strGroupName': 群組名稱,
+        'iGroupId': 群組ID
+    }
+---
 
  + 回傳(return)
 
@@ -469,7 +477,7 @@ i_data = {
  + 範例:
 ---
     Account.group.list(
-        function (ii_data)
+        function (ii_dataAr)
         {
         },
         function ()
