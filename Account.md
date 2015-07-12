@@ -246,7 +246,7 @@ i_data = {
 
 ***---------------------------------------------------------------***
 
-###Admin.prototype.setUserInfo (i_data, o_onDone, o_onFail);
+###Account.admin.setUserInfo (i_data, o_onDone, o_onFail);
 
 功能說明：設定使用者資訊
 
@@ -299,7 +299,7 @@ i_data = {
 
 ***---------------------------------------------------------------***
 
-###Admin.prototype.getUserInfo (i_data, o_onDone, o_onFail);
+###Account.admin.getUserInfo (i_data, o_onDone, o_onFail);
 
 功能說明：管理者取得使用者權限
 
@@ -358,7 +358,7 @@ i_data = {
 
 ***---------------------------------------------------------------***
 
-###Admin.prototype.setUserPermission (i_data, o_onDone, o_onFail);
+###Account.admin.setUserPermission (i_data, o_onDone, o_onFail);
 
 功能說明：設定使用者權限
 
@@ -417,7 +417,7 @@ i_data = {
 
 ***---------------------------------------------------------------***
 
-###Admin.prototype.getUserPermission (i_data, o_onDone, o_onFail);
+###Account.admin.getUserPermission (i_data, o_onDone, o_onFail);
 
 功能說明：管理者取得使用者權限
 
