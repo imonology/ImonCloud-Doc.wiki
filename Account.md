@@ -9,6 +9,10 @@ Account
 
 [admin.setUserPassword(i_data, o_onDone, o_onFail)](#accountadminsetuserpassword-i_data-o_ondone-o_onfail)  -- 管理者修改用戶密碼	
 
+[admin.setUserInfo(i_data, o_onDone, o_onFail)](#adminprototypesetuserinfo-i_data-o_ondone-o_onfail) -- 管理者修改用戶資訊
+
+[admin.getUserInfo(i_data, o_onDone, o_onFail)](#adminprototypegetuserinfo-i_data-o_ondone-o_onfail) -- 管理者取得用戶資訊
+
 [admin.setUserPermission(i_data, o_onDone, o_onFail)](#adminprototypesetuserpermission-i_data-o_ondone-o_onfail) -- 管理者修改用戶權限
 
 [admin.getUserPermission(i_data, o_onDone, o_onFail)](#adminprototypegetuserpermission-i_data-o_ondone-o_onfail) -- 管理者取得用戶權限
