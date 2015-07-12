@@ -246,6 +246,118 @@ i_data = {
 
 ***---------------------------------------------------------------***
 
+###Admin.prototype.setUserInfo (i_data, o_onDone, o_onFail);
+
+功能說明：設定使用者資訊
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data
+
+  變數類型: object
+
+  變數說明:
+
+---
+    i_data= 
+        {
+            'strAccount':     //帳號,
+            'strEmail':       //電子信箱
+            'bEmailNotify':   //信箱通知勾選
+            'strPhone':       //電話資料
+            'bSMSNotify':     //簡訊通知勾選
+            'strUserName':    //使用者名稱
+            'strLanguages':   //語系控制
+            'bSystemAegis':   //系統保護
+        };
+---
+
+ + 傳出(output)
+
+  變數名稱: iReturn
+
+  變數類型: int
+
+  變數說明: 0(成功)，1(失敗)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Account.admin.setUserInfo(l_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+###Admin.prototype.getUserInfo (i_data, o_onDone, o_onFail);
+
+功能說明：管理者取得使用者權限
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data
+
+  變數類型: object
+
+  變數說明:
+
+---
+    i_data = 
+    {
+        'strAccount'://帳號,
+    };
+---
+
+ + 傳出(output)
+
+  變數名稱: l_obj定義
+
+  變數類型: Object
+
+  變數說明:
+
+---
+    l_obj = 
+    {
+            'strEmail':     //電子信箱
+            'bEmailNotify': //信箱通知勾選
+            'strPhone':     //電話資料
+            'bSMSNotify':   //簡訊通知勾選
+            'strUserName':  //使用者名稱
+            'strLanguages': //語系控制
+            'bSystemAegis': //系統保護
+    };
+---
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Account.admin.getUserInfo(l_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
 ###Admin.prototype.setUserPermission (i_data, o_onDone, o_onFail);
 
 功能說明：設定使用者權限
@@ -1142,7 +1254,8 @@ i_data = {
   變數說明:
 
 ---     
-    var l_obj = {
+    l_obj = 
+    {
             'strEmail':     //電子信箱
             'bEmailNotify': //信箱通知勾選
             'strPhone':     //電話資料
