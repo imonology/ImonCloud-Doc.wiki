@@ -1112,12 +1112,13 @@ i_data = {
 ---
     l_obj =
     {
-        'iReturn': 事件編號,(-99忘記密碼 0正常登入)
-        'strAccount': 使用者帳號,
-        'strUUID': 登入編號,
-        'iLoginCount': 登入次數,
-        'strLoginTime': 登入時間,
-        'objPermissions': 權限(物件)
+        int    'iReturn':      事件編號,(-99忘記密碼 0正常登入)
+        string 'strAccount':   使用者帳號,
+        string 'strUUID':      登入編號,
+        int    'iLoginCount':  登入次數,
+        string 'strLoginTime': 登入時間("2015/7/14 17:36:46"),
+        string 'strIP':        IP,
+        object 'objPermissions': 權限(物件)
     };
 ---
 
