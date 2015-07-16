@@ -290,7 +290,8 @@ Event
     int		iMp3PlayEnd	可讓使用者設定播放秒數(結束)
     bool	bLoop		是否Loop回放
 
-    系統事件&行為事件 資料 i_data:
+    系統事件&行為事件 資料 
+    i_data:
     string	strEventName	事件名稱
     int		iEventLevel	事件層級
     int		iGroupId	群組ID
@@ -367,7 +368,7 @@ Event
 
 ---
     設備事件資料 
-    i_data:
+    ii_data:
     string	strEventName		事件名稱
     string	strTriggerMode		觸發項目
     string	strTriggerDevice	觸發設備
@@ -389,7 +390,8 @@ Event
     int		iMp3PlayEnd	可讓使用者設定播放秒數(結束)
     bool	bLoop		是否Loop回放
 
-    系統事件&行為事件 資料 i_data:
+    系統事件&行為事件 資料 
+    ii_data:
     string	strEventName	事件名稱
     int		iEventLevel	事件層級
     int		iGroupId	群組ID
