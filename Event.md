@@ -335,6 +335,97 @@ Event
 
 ***---------------------------------------------------------------***
 
+###getEventInfo(i_data, o_onDone, o_onFail);
+
+功能說明：警報事件查看
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data
+
+  變數類型: Object
+
+  變數說明:
+
+---
+    i_data = 
+    {
+        'iType':類型,
+        'strEventName':事件名稱
+    }
+---
+
+ + 傳出(output)
+
+  變數名稱: ii_data
+
+  變數類型: Object
+
+  變數說明: 
+
+---
+    設備事件資料 
+    i_data:
+    string	strEventName		事件名稱
+    string	strTriggerMode		觸發項目
+    string	strTriggerDevice	觸發設備
+    string	strTriggerChannel	觸發頻道
+    int		iGroupId	群組ID
+    int		iEventLevel	事件層級
+    bool	bEmail		群組電子郵件通知
+    bool	bSMS		群組簡訊通知
+    bool	bEmailAdmin	電子通知管理者
+    bool	bSMSAdmin	簡訊通知管理者
+    bool	bSnapshot	快照
+    bool	bCallPolice	警報提示
+    bool	bScreenBounce	畫面彈跳
+    bool	bPlaybackJump	回播跳出
+    bool	bScreenFlash	螢幕閃框
+    string	strFTP		FTP上傳位址
+    string	strMp3		可設定一首MP3上傳檔案(每個事件獨立音檔)
+    int		iMp3PlayBin	可讓使用者設定播放秒數(開始)
+    int		iMp3PlayEnd	可讓使用者設定播放秒數(結束)
+    bool	bLoop		是否Loop回放
+
+    系統事件&行為事件 資料 i_data:
+    string	strEventName	事件名稱
+    int		iEventLevel	事件層級
+    int		iGroupId	群組ID
+    bool	bEmail		群組電子郵件通知
+    bool	bSMS		群組簡訊通知
+    bool	bEmailAdmin	電子通知管理者
+    bool	bSMSAdmin	簡訊通知管理者
+    bool	bSnapshot	快照
+    bool	bCallPolice	警報提示
+    bool	bScreenBounce	畫面彈跳
+    bool	bPlaybackJump	回播跳出
+    bool	bScreenFlash	螢幕閃框
+    string	strFTP		FTP上傳位址
+    string	strMp3		音檔名稱
+    int		iMp3PlayBin	可讓使用者設定播放秒數(開始)
+    int		iMp3PlayEnd	可讓使用者設定播放秒數(結束)
+    bool	bLoop		是否Loop回放
+---
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Event.getEventInfo(l_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
 ###setWarningInfo(i_data, o_onDone, o_onFail);
 
 功能說明：警報事件編輯(編輯/添加)
