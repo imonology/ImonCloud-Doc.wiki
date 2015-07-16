@@ -467,7 +467,7 @@ IC.KMS.clearWebRtcPool()
 
 ***---------------------------------------------------------------***
 
-###IC.KMS.setRecorderFilePath(i_vid,i_path,callback)
+###IC.KMS.setOneRecorderFilePath(i_vid,i_path,callback)
 
 功能說明
 ---------------------------------------------------------------
@@ -506,11 +506,11 @@ IC.KMS.clearWebRtcPool()
 範例
 ---------------------------------------------------------------
 
-IC.KMS.setRecorderFilePath(i_vid,i_path,function(err){ } ) ;
+IC.KMS.setOneRecorderFilePath(i_vid,i_path,function(err){ } ) ;
 
 ***---------------------------------------------------------------***
 
-###IC.KMS.setRecorderFilePath(i_path,callback)
+###IC.KMS.setAllRecorderFilePath(i_path,callback)
 
 功能說明
 ---------------------------------------------------------------
