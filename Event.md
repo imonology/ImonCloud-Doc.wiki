@@ -11,6 +11,8 @@ Event
 
 [setEventInfo(i_iType, i_data, o_onDone, o_onFail)](#seteventinfoi_itype-i_data-o_ondone-o_onfail) -- 設定(編輯)事件
 
+[getEventInfo(i_data, o_onDone, o_onFail)](#geteventinfoi_data-o_ondone-o_onfail) -- 取得(編輯)事件
+
 [setWarningInfo(i_data, o_onDone, o_onFail)](#setwarninginfoi_data-o_ondone-o_onfail) -- 警報事件編輯(編輯/添加)
 
 [getWarningInfo(i_data, o_onDone, o_onFail)](#getwarninginfoi_data-o_ondone-o_onfail) -- 警報事件查看
