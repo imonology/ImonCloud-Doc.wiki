@@ -72,15 +72,41 @@ Event
 
   變數說明: 失敗回傳 null 0(成功)，1(失敗)
 
-  ii_data:{'EventDeviceAr': 設備事件陣列, 'EventActionAr': 行為事件陣列, 'EventSystemAr': 系統事件陣列}
+---
+    ii_data :
+    {
+        'EventDeviceAr': 設備事件陣列,
+        'EventActionAr': 行為事件陣列,
+        'EventSystemAr': 系統事件陣列
+    }
+---
 
   類型：系統事件(1)、行為事件(2)、設備事件(3)。
 
-  objEventDeviceAr:{'iType': 類型, 'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫)}
+---
+    objEventDeviceAr:
+    {
+        'iType': 類型,
+        'strEventName':事件名稱,
+        'iEventLevel':事件等級 (1:一般 2:警告 3:急迫)
+    }
 
-  objEventActionAr:{'iType': 類型, 'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫), 'bSwitch':事件開關}
+    objEventActionAr:
+    {
+        'iType': 類型,
+        'strEventName':事件名稱,
+        'iEventLevel':事件等級 (1:一般 2:警告 3:急迫),
+        'bSwitch':事件開關
+    }
 
-  objEventSystemAr:{'iType': 類型, 'strEventName':事件名稱, 'iEventLevel':事件等級 (1:一般 2:警告 3:急迫), 'bSwitch':事件開關}
+    objEventSystemAr:
+    {
+        'iType': 類型,
+        'strEventName':事件名稱,
+        'iEventLevel':事件等級 (1:一般 2:警告 3:急迫),
+        'bSwitch':事件開關
+    }
+---
 
  + 回傳(return)
 
@@ -239,7 +265,8 @@ Event
   變數說明: 
 
 ---
-    設備事件資料 i_data:
+    設備事件資料 
+    i_data:
     string	strEventName		事件名稱
     string	strTriggerMode		觸發項目
     string	strTriggerDevice	觸發設備
@@ -248,7 +275,6 @@ Event
     int		iEventLevel	事件層級
     bool	bEmail		群組電子郵件通知
     bool	bSMS		群組簡訊通知
-    bool	bFTP		FTP上傳
     bool	bEmailAdmin	電子通知管理者
     bool	bSMSAdmin	簡訊通知管理者
     bool	bSnapshot	快照
@@ -256,6 +282,7 @@ Event
     bool	bScreenBounce	畫面彈跳
     bool	bPlaybackJump	回播跳出
     bool	bScreenFlash	螢幕閃框
+    string	strFTP		FTP上傳位址
     string	strMp3		可設定一首MP3上傳檔案(每個事件獨立音檔)
     int		iMp3PlayBin	可讓使用者設定播放秒數(開始)
     int		iMp3PlayEnd	可讓使用者設定播放秒數(結束)
@@ -267,7 +294,6 @@ Event
     string	strTriggerGroups	群組名稱
     bool	bEmail		群組電子郵件通知
     bool	bSMS		群組簡訊通知
-    bool	bFTP		FTP上傳
     bool	bEmailAdmin	電子通知管理者
     bool	bSMSAdmin	簡訊通知管理者
     bool	bSnapshot	快照
@@ -275,6 +301,7 @@ Event
     bool	bScreenBounce	畫面彈跳
     bool	bPlaybackJump	回播跳出
     bool	bScreenFlash	螢幕閃框
+    string	strFTP		FTP上傳位址
     string	strMp3		音檔名稱
     int		iMp3PlayBin	可讓使用者設定播放秒數(開始)
     int		iMp3PlayEnd	可讓使用者設定播放秒數(結束)
