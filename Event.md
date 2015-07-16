@@ -271,7 +271,7 @@ Event
     string	strTriggerMode		觸發項目
     string	strTriggerDevice	觸發設備
     string	strTriggerChannel	觸發頻道
-    string	strTriggerGroups	群組名稱
+    int		iGroupId	群組ID
     int		iEventLevel	事件層級
     bool	bEmail		群組電子郵件通知
     bool	bSMS		群組簡訊通知
@@ -289,9 +289,9 @@ Event
     bool	bLoop		是否Loop回放
 
     系統事件&行為事件 資料 i_data:
-    string	strEventName		事件名稱
-    int		iEventLevel		事件層級
-    string	strTriggerGroups	群組名稱
+    string	strEventName	事件名稱
+    int		iEventLevel	事件層級
+    int		iGroupId	群組ID
     bool	bEmail		群組電子郵件通知
     bool	bSMS		群組簡訊通知
     bool	bEmailAdmin	電子通知管理者
