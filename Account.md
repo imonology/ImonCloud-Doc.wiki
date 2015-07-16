@@ -79,10 +79,14 @@ Account
   變數類型: object
 
   變數說明:
-i_data = {
+
+---
+    i_data = 
+    {
         strAccount:帳號,
-   strPassword:密碼
-};
+        strPassword:密碼
+    };
+---
 
  + 傳出(output)
 
@@ -122,10 +126,13 @@ i_data = {
   變數類型: object
 
   變數說明:
+
+---
     l_data = 
-        {
-            strAccount:帳號,
-        }
+    {
+        strAccount:帳號,
+    }
+---
 
  + 傳出(output)
 
