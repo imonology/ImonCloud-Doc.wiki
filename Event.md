@@ -337,7 +337,7 @@ Event
 
 ###getEventInfo(i_data, o_onDone, o_onFail);
 
-功能說明：警報事件查看
+功能說明：取得(編輯)事件
 
 變數說明：
 
