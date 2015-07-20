@@ -1,7 +1,7 @@
 Stream
 ---------------------------------------------------------------
 
-[new(i_strUrl, i_callback)](#newi_strurl-i_callback) -- 新增串流
+[new(i_obj, i_callback)](#newi_obj-i_callback) -- 新增串流
 
 [del(i_vid, i_callback)](#deli_vid-i_callback) -- 刪除串流		
 
@@ -46,7 +46,7 @@ Stream
 
 ***---------------------------------------------------------------***
 
-###new(i_strUrl, i_callback);
+###new(i_obj, i_callback);
 
 功能說明：新增串流
 
@@ -54,11 +54,13 @@ Stream
 
  + 傳入(input)
 
-  變數名稱: i_strUrl
+  變數名稱: i_obj
 
-  變數類型: string
+  變數類型: object
 
-  變數說明: 串流網址
+  變數說明: 串流資訊 `{  url :網址 , type : 串流格式 } ` 
+  
+   串流格式 tpye  =   IPCAM , DVR 
 
  + 傳出(output)
 
