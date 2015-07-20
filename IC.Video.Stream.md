@@ -60,7 +60,7 @@ Stream
 
   變數說明: 串流資訊 `{  url :網址 , type : 串流格式 } ` 
   
-   串流格式 tpye  =   IPCAM , DVR 
+   串流格式 type  =   IPCAM , DVR 
 
  + 傳出(output)
 
@@ -78,11 +78,11 @@ Stream
 ---
 	IC.Video.Stream.new(i_obj,function ( error , o_obj ){
 
-o_data.id
+o_obj.id
 
-o_data.url
+o_obj.url
 
-o_data.type
+o_obj.type
 
 	});
 ---
