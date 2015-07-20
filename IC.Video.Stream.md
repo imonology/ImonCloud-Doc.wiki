@@ -76,7 +76,12 @@ Stream
 
  + 範例:
 ---
-	IC.Video.Stream.new(tempUrl ,function ( error , o_id  ){
+	IC.Video.Stream.new(tempUrl ,function ( error , o_data  ){
+
+o_data.id
+
+o_data.type
+
 	});
 ---
 
