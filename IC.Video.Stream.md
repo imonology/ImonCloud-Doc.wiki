@@ -64,7 +64,7 @@ Stream
 
  + 傳出(output)
 
-  變數名稱: callback( error, 影像ID )
+  變數名稱: callback( error, o_obj )
 
   變數類型: 
 
@@ -76,9 +76,11 @@ Stream
 
  + 範例:
 ---
-	IC.Video.Stream.new(tempUrl ,function ( error , o_data  ){
+	IC.Video.Stream.new(tempUrl ,function ( error , o_obj ){
 
 o_data.id
+
+o_data.url
 
 o_data.type
 
