@@ -177,7 +177,7 @@ RecordTrigger
     i_data = 
     {
         int    'iGroupId': 群組ID,
-        bool   'bHardDiskFull':	停止錄影 xor 複寫覆蓋	(true:停止錄影  false:複寫覆蓋)
+        bool   'bRewrite': 停止錄影 xor 複寫覆蓋	(true:複寫覆蓋  false:停止錄影)
     }
 ---
 
@@ -310,4 +310,3 @@ RecordTrigger
 ---
 
 ***---------------------------------------------------------------***
-
