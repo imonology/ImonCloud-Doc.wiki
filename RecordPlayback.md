@@ -44,7 +44,7 @@ RecordPlayback
 ---
     ii_data = 
     int	   'iRecordDateAr': 有無錄影陣列EX:[1,3,4,20]  1,3,4,20號 當天有錄影
-    string 'strEventAr':    事件陣列(事件索引陣列)
+    string 'strEventAr':    事件名稱陣列
 ---
 
 
@@ -55,7 +55,7 @@ RecordPlayback
  + 範例:
 ---
     RecordPlayback.searchDate(i_data,
-        function (ii_dataAr)
+        function (ii_data)
         {
         },
         function ()
@@ -84,7 +84,7 @@ RecordPlayback
     {
         string   'iDateBin':      開始日期(年月日 EX:20150701),
         string   'iDateEnd':      結束日期(年月日 EX:20150701),
-        string[] 'strEventAr':    事件陣列(事件索引陣列)
+        string[] 'strEventAr':    事件名稱陣列(給空值會找不到東西)
     }
 ---
 
@@ -94,7 +94,7 @@ RecordPlayback
 
   變數類型: string[]
 
-  變數說明: 攝影機陣列 strDeviceAr[]
+  變數說明: 攝影機ID陣列 strDeviceAr[]
 
  + 回傳(return)
 
@@ -132,7 +132,7 @@ RecordPlayback
     {
         int    'iDateBin':日期(年月日 EX:20150701),
         int    'iDateEnd':日期(年月日 EX:20150701),
-        string 'strDevice':攝影機
+        string 'strDevice':攝影機ID
     }
 ---
 
@@ -142,7 +142,7 @@ RecordPlayback
 
   變數類型: Object[]
 
-  變數說明: 0(成功)，1(失敗)
+  變數說明: 
 
 ---
     data = 
@@ -150,7 +150,7 @@ RecordPlayback
     string	strEvent	事件名稱	
     string	iTimeBin	發生時間	年月日時分秒
     string	iTimeEnd	結束時間	年月日時分秒
-    string[]	strFileNameAr	影像名稱(串流)	
+    string[]	strFileNameAr	影像名稱(EX: "/event/IC_VIDEO?action=retrieve&path=/tmp/6DB17030-2F79-4D15-929D-E65FE05C240B_20150721-173659_20150721-173731.webm")	
     }
 ---
 
