@@ -35,7 +35,7 @@ RecordTrigger
 ---
     i_data = 
     {
-        string 'strGroupsName': 群組名稱,
+        int    'iGroupId': 群組ID,
         int    'iScheduleAr2':	時間排程	二維陣列int[7,48](1:不錄影 2:持續錄影 3:事件錄影)( 7天 , 24小時 *2 )
     }
 ---
@@ -82,7 +82,7 @@ RecordTrigger
 ---
     i_data = 
     {
-        string 'strGroupsName': 群組名稱,
+        int    'iGroupId': 群組ID,
         int    'iPreRecordSec':	預錄影秒數	單位:秒
     }
 ---
@@ -129,7 +129,7 @@ RecordTrigger
 ---
     i_data = 
     {
-        string 'strGroupsName': 群組名稱,
+        int    'iGroupId': 群組ID,
         string 'strFilePath':	儲存路徑
     }
 ---
@@ -176,7 +176,7 @@ RecordTrigger
 ---
     i_data = 
     {
-        string 'strGroupsName': 群組名稱,
+        int    'iGroupId': 群組ID,
         bool   'bHardDiskFull':	停止錄影 xor 複寫覆蓋	(true:停止錄影  false:複寫覆蓋)
     }
 ---
@@ -223,7 +223,7 @@ RecordTrigger
 ---
     i_data = 
     {
-        string 'strGroupsName': 群組名稱,
+        int    'iGroupId': 群組ID,
         bool   'bVoiceRecord':	錄音
     }
 ---
@@ -270,7 +270,7 @@ RecordTrigger
 ---
     i_data = 
     {
-        string 'strGroupsName': 群組名稱
+        int    'iGroupId': 群組ID,
     }
 ---
 
