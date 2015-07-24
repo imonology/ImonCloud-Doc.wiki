@@ -152,8 +152,11 @@ HTML 必須掛載  `<script src="/lib/kurento_tools/require_Tool.js"></script>`
 `IC.setSocketServer({port: base_port,  onDone: onConnected});`
 
 `function onConnected () { `
+
 `IC.subscribe('kurento', 0 , onMessage);`
+
 `IC.sendEvent('getWebID',{} , procees_GET_WEBID );`
+
 `}`
 
 + [IC.REST](IC.REST-client-js)
