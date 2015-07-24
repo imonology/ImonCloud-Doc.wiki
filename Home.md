@@ -143,6 +143,19 @@
 
 ***Client Side API
 
+<!---必要工具--->
+
+HTML 必須掛載  `<script src="/lib/kurento_tools/require_Tool.js"></script>`
+
+`<script> `內加入 IC socket 功能
+
+`IC.setSocketServer({port: base_port,  onDone: onConnected});`
+
+`function onConnected () { `
+`IC.subscribe('kurento', 0 , onMessage);`
+`IC.sendEvent('getWebID',{} , procees_GET_WEBID );`
+`}`
+
 + [IC.REST](IC.REST-client-js)
     + Client-side javascript REST binding
 
