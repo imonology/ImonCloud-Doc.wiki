@@ -174,17 +174,18 @@ Record
            "stopTime": 1438048860660,
            "autoDelete": false 
         },
-    ]
+    ]}
+//----------------------------------
     object = 
     {
-    string 'url' : ,       //來源串流網址
-    string 'vid' : ,       //來源影片ID
-    string 'fileName' : ,  //檔案名稱
-    string 'fileType' : ,  //檔案類型
-    string 'path' : ,      //檔案位置
-    int    'startTime' : , //開始時間
-    int    'stopTime' : ,  //結束時間
-    bool   'autoDelete' :  //自動刪除
+        string 'url' : ,       //來源串流網址
+        string 'vid' : ,       //來源影片ID
+        string 'fileName' : ,  //檔案名稱
+        string 'fileType' : ,  //檔案類型
+        string 'path' : ,      //檔案位置
+        int    'startTime' : , //開始時間
+        int    'stopTime' : ,  //結束時間
+        bool   'autoDelete' :  //自動刪除
     }
 ---
 
