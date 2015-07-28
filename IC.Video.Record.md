@@ -127,14 +127,29 @@ Record
 
  + 回傳(return)
 
-  變數名稱: 全部的錄影資訊
+  變數名稱: 錄影資訊
 
-  變數類型: object[]
+  變數類型: 物件陣列 object{ vid: object[], ... }
 
   變數說明: 
 
 ---
-    data = 
+    EX: 
+    object = 
+    {
+    "EA8F2B00-DD79-4FE3-A8F7-C8EAFD0FE7A6": [
+        {
+           "vid": "EA8F2B00-DD79-4FE3-A8F7-C8EAFD0FE7A6",
+           "url": "rtsp://163.22.32.118/live1.sdp"▼,
+           "fileName": "EA8F2B00-DD79-4FE3-A8F7-C8EAFD0FE7A6_20150727-145900",
+           "fileType": ".webm",
+           "path": "/tmp/EA8F2B00-DD79-4FE3-A8F7-C8EAFD0FE7A6_20150727-145900.webm",
+           "startTime": 1438046940530,
+           "stopTime": 1438048860660,
+           "autoDelete": false 
+        },
+    ]
+    object = 
     {
     string 'url' : ,       //來源串流網址
     string 'vid' : ,       //來源影片ID
