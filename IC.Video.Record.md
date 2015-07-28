@@ -105,6 +105,7 @@ Record
         變數類型: object 
 
         變數說明: 錄影資訊
+
 ---
     object = 
     {
