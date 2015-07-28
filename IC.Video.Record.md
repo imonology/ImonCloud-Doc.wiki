@@ -15,7 +15,7 @@ Record
 
 ###start(i_vid, i_callback);
 
-功能說明：新增串流
+功能說明：啟動錄影
 
 變數說明：
 
@@ -39,9 +39,28 @@ Record
 
         + o_infoArr
 
-        變數類型: ARRAY( state , infoArr(url,fileName,startTime,stopTime) )  
+        變數類型: object 
 
         變數說明: 錄影資訊
+
+---
+    object = 
+    {
+        string    'state': 動作名稱
+        object[]  'info': 資訊陣列
+    }
+    info = 
+    {
+    string 'url' : ,       //來源串流網址
+    string 'vid' : ,       //來源影片ID
+    string 'fileName' : ,  //檔案名稱
+    string 'fileType' : ,  //檔案類型
+    string 'path' : ,      //檔案位置
+    int    'startTime' : , //開始時間
+    int    'stopTime' : ,  //結束時間
+    bool   'autoDelete' :  //自動刪除
+    }
+---
 
  + 回傳(return)
 
@@ -59,7 +78,7 @@ Record
 
 ###stop(i_vid, i_callback);
 
-功能說明：刪除串流
+功能說明：停止錄影
 
 變數說明：
 
@@ -83,9 +102,15 @@ Record
 
         + o_infoArr
 
-        變數類型: ARRAY( state , infoArr(url,fileName,startTime,stopTime) )  
+        變數類型: object 
 
         變數說明: 錄影資訊
+---
+    object = 
+    {
+        string    'state': 動作名稱
+    }
+---
 
  + 回傳(return)
 
