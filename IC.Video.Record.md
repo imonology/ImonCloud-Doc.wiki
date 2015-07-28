@@ -166,7 +166,7 @@ Record
     "EA8F2B00-DD79-4FE3-A8F7-C8EAFD0FE7A6": [
         {
            "vid": "EA8F2B00-DD79-4FE3-A8F7-C8EAFD0FE7A6",
-           "url": "rtsp://163.22.32.118/live1.sdp"▼,
+           "url": "rtsp://163.22.32.118/live1.sdp",
            "fileName": "EA8F2B00-DD79-4FE3-A8F7-C8EAFD0FE7A6_20150727-145900",
            "fileType": ".webm",
            "path": "/tmp/EA8F2B00-DD79-4FE3-A8F7-C8EAFD0FE7A6_20150727-145900.webm",
