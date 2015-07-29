@@ -13,8 +13,8 @@
 * [alert(name,info,level,cb)](#icnotifyalertnameinfolevel)
   * Description: Issue a notification to accounts who would like to receive it when an event occurred with specific level.
 
-* [ftpUpload(host,filepaths,cb)](#icnotifyftpuploadhostfilepathscb)
-  * Description: Upload files to home directory of a preset user(see `IC.Settings.ftp` in settings.js) at `host`.
+* [ftpUpload(config,filepaths,cb)](#icnotifyftpuploadconfigfilepathscb)
+  * Description: Upload files to home directory of an user of a FTP server.
 
 ***---------------------------------------------------***
 
@@ -216,20 +216,20 @@ IC.Notify.alert("Hello World!", info, "black");
 
 ***---------------------------------------------------***
 
-# IC.Notify.ftpUpload(host,filepaths,cb)
-* Description: Upload files to home directory of a preset user(see `IC.Settings.ftp` in settings.js) at `host`.
+# IC.Notify.ftpUpload(config,filepaths,cb)
+* Description: Upload files to home directory of an user of a FTP server.
 
 ***
 
 ## Parameters
 
-1. ***host***
-  * Type: `String`
-  * Description: IP address or hostname of an ftp server.
+1. ***config***
+  * Type: `Object`
+  * Description: Object must have at least three `String` type properties: `host`, `user` and `password`. See [this](https://github.com/mscdex/node-ftp#methods) for more configurations.
 
 2. ***filepaths***
   * Type: `Object` or `Array of Objects`
-  * Description: Object must have two `String` type property `local` and `remote`. `local` is the filepath which will be uploaded to `remote`, and `remote` is the filepath where `local` will be uploaded to. 
+  * Description: Object must have two `String` type properties `local` and `remote`. `local` is the filepath which will be uploaded to `remote`, and `remote` is the filepath where `local` will be uploaded to. 
 
 3. ***cb***
   * Type: `Function`
@@ -247,10 +247,10 @@ IC.Notify.alert("Hello World!", info, "black");
 var cb = function (err) {
 	if (err) {
 		if (err.fin) {
-			console.log("END: " + err.toString());
+			event.done(err.toString(), "demo");
 		}
 		else {
-			console.log(err.toString());
+			LOG.warn(err.toString(), "demo");
 		}
 	}
 	else {
@@ -274,10 +274,20 @@ var filepath = [
 	{
 		local: "lobby/handler.js",
 		remote: "tmp/TEST_FTP4.tmp"
+	},
+	{
+		local: "settings.js",
+		remote: "TEST_FTP5.tmp"
 	}
 ];
 
-IC.Notify.ftpUpload("src.imoncloud.com", filepath, cb);
+var config = {
+	host: "src.imoncloud.com",
+	user: IC.Settings.ftp.username,
+	password: IC.Settings.ftp.password
+};
+	
+IC.Notify.ftpUpload(config, filepath, cb);
 ```
 
 ***---------------------------------------------------***
