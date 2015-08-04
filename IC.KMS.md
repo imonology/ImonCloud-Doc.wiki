@@ -40,6 +40,10 @@ IC.KMS
 + [setAllRecorderFilePath(i_path,callback)](#ickmssetallrecorderfilepathi_pathcallback)
     + 設定 錄影存檔位置
 
++ [getRecorderDL(i_vid,i_startTime,i_endTime,callback)](#ickmsgetrecorderdli_vidi_starttimei_endtimecallback)
+    + 獲得 裁切後的錄影檔案
+
+
 
 ***---------------------------------------------------------------***
 
@@ -544,3 +548,71 @@ IC.KMS.setOneRecorderFilePath(i_vid,i_path,function(err){ } ) ;
 ---------------------------------------------------------------
 
 IC.KMS.setAllRecorderFilePath(i_path,function(err){ } ) ;
+
+
+***---------------------------------------------------------------***
+
+###IC.KMS.getRecorderDL(i_vid,i_startTime,i_endTime,callback)
+
+功能說明
+---------------------------------------------------------------
+
+獲得 裁切後的錄影檔案 資訊
+
+變數說明
+---------------------------------------------------------------
+
++ 傳入(input)
+
+    + i_vid
+
+    變數類型: 字串 (必填)
+
+    變數說明: 影片 ID 
+
+    + i_startTime
+
+    變數類型: 數字(必填)
+
+    變數說明: 開始時間 Date. time 格式
+
+    + i_endTime
+
+    變數類型: 數字(必填)
+
+    變數說明: 結束時間 Date. time 格式
+
++ 傳出(output)
+
+    + callback(err, { filePath  });
+
+    變數類型: err 錯誤回傳，成功不回傳。 { filePath  }
+
+    變數說明: filePath  檔案位置
+
+
++ 回傳(return)
+
+
+範例
+---------------------------------------------------------------
+
+`i_vid = 1 ;`
+
+`var startDate = new Data();`
+
+`var startTime = startDate.getTime();`
+
+`var endDate = new Data(startTime + 360000);`
+
+`var endTime = endDate.getTime();`
+
+`IC.KMS.getRecorderDL(i_vid,startTime ,endTime,callback)`
+
+`function callback(err,obj){ `
+
+`if (err) return console.log( err) ;`
+
+`var filePath = obj.filePath ;`
+
+`}`
