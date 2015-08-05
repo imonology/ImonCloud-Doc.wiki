@@ -43,6 +43,8 @@ IC.KMS
 + [getRecorderDL(i_vid,i_startTime,i_endTime,callback)](#ickmsgetrecorderdli_vidi_starttimei_endtimecallback)
     + 獲得 裁切後的錄影檔案
 
++ [dvrStdin(i_obj)](#ickmsdvrstdini_obj)
+    + 寫入DVR 資料 工具   { vid , data , encode } 
 
 
 ***---------------------------------------------------------------***
@@ -616,3 +618,34 @@ IC.KMS.setAllRecorderFilePath(i_path,function(err){ } ) ;
 `var filePath = obj.filePath ;`
 
 `}`
+
+
+***---------------------------------------------------------------***
+
+###IC.KMS.dvrStdin(i_obj)
+
+功能說明
+---------------------------------------------------------------
+
+DVR 傳入資料工具
+
+變數說明
+---------------------------------------------------------------
+
++ 傳入(input)
+
+    + i_obj
+
+    變數類型: 物件 { vid , data , encode } 
+
+    變數說明: 傳入 DVR 寫入資訊。  影片ID ， DVR 資料， DVR 格式
+
++ 傳出(output)
+
++ 回傳(return)
+
+
+範例
+---------------------------------------------------------------
+
+IC.KMS.dvrStdin(i_obj)
