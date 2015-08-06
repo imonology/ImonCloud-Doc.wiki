@@ -3,7 +3,7 @@ RecordPlayback
 
 [searchDate(i_data, o_onDone, o_onFail)](#searchdatei_data-o_ondone-o_onfail) -- 錄影日搜尋
 
-[searchDevice(i_data, o_onDone, o_onFail)](#searchdevicei_data-o_ondone-o_onfail) -- 條件尋找有錄影攝影機	
+[searchRecordDevice(i_data, o_onDone, o_onFail)](#searchrecorddevicei_data-o_ondone-o_onfail) -- 條件尋找有錄影攝影機	
 
 [getRecordLog(i_data, o_onDone, o_onFail)](#getrecordlogi_data-o_ondone-o_onfail) -- 取得攝影機錄影LOG			
 
@@ -65,7 +65,7 @@ RecordPlayback
 
 ***---------------------------------------------------------------***
 
-###searchDevice(i_data, o_onDone, o_onFail);
+###searchRecordDevice(i_data, o_onDone, o_onFail);
 
 功能說明：條件尋找有錄影攝影機
 
