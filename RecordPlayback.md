@@ -161,6 +161,16 @@ RecordPlayback
     string	iTimeEnd	結束時間	年月日時分秒
     string[]	strFileNameAr	影像名稱(EX: "/event/IC_VIDEO?action=retrieve&path=/tmp/6DB17030-2F79-4D15-929D-E65FE05C240B_20150721-173659_20150721-173731.webm")	
     }
+//-----------------------------------------
+    "P": {
+        "strEvent": "事件名稱",
+        "iTimeBin": "開始時間",
+        "iTimeEnd": "結束時間",
+        "strFileNameAr": [
+            "/event/IC_VIDEO?action=retrieve&path=/tmp/6DB17030-2F79-4D15-929D-E65FE05C240B_20150721-173659_20150721-173731.webm",
+            "/event/IC_VIDEO?action=retrieve&path=/tmp/6DB17030-2F79-4D15-929D-E65FE05C240B_20150721-173659_20150721-173731.webm"
+        ]
+    }
 ---
 
  + 回傳(return)
