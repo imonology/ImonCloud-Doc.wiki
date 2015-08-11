@@ -96,14 +96,14 @@ RecordPlayback
 
   變數說明: 攝影機ID陣列 strDeviceAr[]
 
-  ---
+---
     "P": {
         "objReturn": [
             "IPCAM01",
             "IPCAM02"
         ]
     }
-  ---
+---
 
  + 回傳(return)
 
