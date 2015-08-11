@@ -163,13 +163,15 @@ RecordPlayback
     }
 
     "P": {
-        "strEvent": "事件名稱",
-        "iTimeBin": "開始時間",
-        "iTimeEnd": "結束時間",
-        "strFileNameAr": [
-            "/event/IC_VIDEO?action=retrieve&path=/tmp/6DB17030-2F79-4D15-929D-E65FE05C240B_20150721-173659_20150721-173731.webm",
-            "/event/IC_VIDEO?action=retrieve&path=/tmp/6DB17030-2F79-4D15-929D-E65FE05C240B_20150721-173659_20150721-173731.webm"
-        ]
+        "objReturn": {
+            "strEvent": "事件名稱",
+            "iTimeBin": "開始時間",
+            "iTimeEnd": "結束時間",
+            "strFileNameAr": [
+                "/event/IC_VIDEO?action=retrieve&path=/tmp/6DB17030-2F79-4D15-929D-E65FE05C240B_20150721-173659_20150721-173731.webm",
+                "/event/IC_VIDEO?action=retrieve&path=/tmp/6DB17030-2F79-4D15-929D-E65FE05C240B_20150721-173659_20150721-173731.webm"
+            ]
+        }
     }
 ---
 
