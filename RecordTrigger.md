@@ -270,7 +270,7 @@ RecordTrigger
   變數說明: 
 
 ---
-    ii_data = 
+    i_data = 
     {
         int    'iGroupId' : //群組名稱
         int    'iScheduleAr2' :  //二維陣列[7,48]
