@@ -11,7 +11,9 @@ RecordTrigger
 
 [setVoiceRecord(i_data, o_onDone, o_onFail)](#setvoicerecordi_data-o_ondone-o_onfail) -- 設定錄音
 
-[getEditInfo(i_data, o_onDone, o_onFail)](#geteditinfoi_data-o_ondone-o_onfail) -- 取得錄影設定資料
+[setGroupRecordSetting(i_data, o_onDone, o_onFail)](#setgrouprecordsettingi_data-o_ondone-o_onfail) -- 設定錄影資料
+
+[getGroupRecordSetting(i_data, o_onDone, o_onFail)](#getgrouprecordsettingi_data-o_ondone-o_onfail) -- 取得錄影設定資料
 
 
 
@@ -253,7 +255,57 @@ RecordTrigger
 
 ***---------------------------------------------------------------***
 
-###getEditInfo(i_data, o_onDone, o_onFail);
+###setGroupRecordSetting(i_data, o_onDone, o_onFail);
+
+功能說明：取得錄影設定資料
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: i_data
+
+  變數類型: Object
+
+  變數說明: 
+
+---
+    ii_data = 
+    {
+        int    'iGroupId' : //群組名稱
+        int    'iScheduleAr2' :  //二維陣列[7,48]
+        int    'iPreRecordSec' : //預錄影秒數(單位:秒)
+        string 'strFilePath' :   //儲存路徑
+        bool   'bRewrite': 停止錄影 xor 複寫覆蓋	(true:複寫覆蓋  false:停止錄影)
+        bool   'bVoiceRecord' :  //錄音
+    }
+---
+
+ + 傳出(output)
+
+  變數名稱: ii_data
+
+  變數類型: int
+
+  變數說明: 0(成功)，1(失敗)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    RecordTrigger.setGroupRecordSetting(i_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+###getGroupRecordSetting(i_data, o_onDone, o_onFail);
 
 功能說明：取得錄影設定資料
 
@@ -285,11 +337,11 @@ RecordTrigger
 ---
     ii_data = 
     {
-        string 'strGroupsName' : //群組名稱
+        int    'iGroupId' : //群組名稱
         int    'iScheduleAr2' :  //二維陣列[7,48]
         int    'iPreRecordSec' : //預錄影秒數(單位:秒)
         string 'strFilePath' :   //儲存路徑
-        bool   'bHardDiskFull' : //停止錄影 xor 複寫覆蓋(true:停止錄影  false:複寫覆蓋)
+        bool   'bRewrite': 停止錄影 xor 複寫覆蓋	(true:複寫覆蓋  false:停止錄影)
         bool   'bVoiceRecord' :  //錄音
     }
 ---
@@ -300,7 +352,7 @@ RecordTrigger
 
  + 範例:
 ---
-    RecordTrigger.getEditInfo(i_data,
+    RecordTrigger.getGroupRecordSetting(i_data,
         function (ii_data)
         {
         },
