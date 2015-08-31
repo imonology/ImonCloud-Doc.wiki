@@ -284,7 +284,7 @@ Event
     bool	bScreenBounce	畫面彈跳
     bool	bPlaybackJump	回播跳出
     bool	bScreenFlash	螢幕閃框
-    string	strFTP		FTP上傳位址
+    bool	bFTP		FTP上傳
     string	strMp3		可設定一首MP3上傳檔案(每個事件獨立音檔)
     int		iMp3PlayBin	可讓使用者設定播放秒數(開始)
     int		iMp3PlayEnd	可讓使用者設定播放秒數(結束)
@@ -304,7 +304,7 @@ Event
     bool	bScreenBounce	畫面彈跳
     bool	bPlaybackJump	回播跳出
     bool	bScreenFlash	螢幕閃框
-    string	strFTP		FTP上傳位址
+    bool	bFTP		FTP上傳
     string	strMp3		音檔名稱
     int		iMp3PlayBin	可讓使用者設定播放秒數(開始)
     int		iMp3PlayEnd	可讓使用者設定播放秒數(結束)
@@ -384,7 +384,7 @@ Event
     bool	bScreenBounce	畫面彈跳
     bool	bPlaybackJump	回播跳出
     bool	bScreenFlash	螢幕閃框
-    string	strFTP		FTP上傳位址
+    bool	bFTP		FTP上傳
     string	strMp3		可設定一首MP3上傳檔案(每個事件獨立音檔)
     int		iMp3PlayBin	可讓使用者設定播放秒數(開始)
     int		iMp3PlayEnd	可讓使用者設定播放秒數(結束)
