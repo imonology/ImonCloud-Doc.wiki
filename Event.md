@@ -884,8 +884,11 @@ Event
   變數說明: 
 
   'strHost':網址
+
   'strUser':使用者
+
   'strPassword':密碼
+
   'strPath':路徑
 
  + 回傳(return)
