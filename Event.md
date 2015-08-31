@@ -25,6 +25,10 @@ Event
 
 [onEventEnd(i_data, o_onDone, o_onFail)](#oneventendi_data-o_ondone-o_onfail) -- 觸發事件結束
 
+[setFTPSetting(i_data, o_onDone, o_onFail)](#setftpsettingi_data-o_ondone-o_onfail) -- 設定FTP
+
+[getFTPSetting(o_onDone, o_onFail)](#getftpsettingo_ondone-o_onfail) -- 取得設定FTP
+
 
 ---
     系統事件列表:
@@ -785,6 +789,113 @@ Event
 ---
     Event.onEventEnd(l_data,
         function (ii_dataAr)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+###setFTPSetting(i_data, o_onDone, o_onFail);
+
+功能說明：設定FTP的資料
+
+變數說明：
+
+ + 傳入(input)
+
+  變數名稱: 
+
+---
+    i_data = 
+    {
+        'strHost': "dev.imoncloud.com",
+        'strUser': "user",
+        'strPassword': "password",
+        'strPath': ""
+    }
+---
+
+  變數類型: Object
+
+  變數說明: 
+
+  'strHost':網址
+
+  'strUser':使用者
+
+  'strPassword':密碼
+
+  'strPath':路徑
+
+ + 傳出(output)
+
+  變數名稱: ii_data
+
+  變數類型: int
+
+  變數說明: 0(成功)，1(失敗)
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Event.setFTPSetting(i_data,
+        function (ii_data)
+        {
+        },
+        function ()
+        {
+        });
+---
+
+***---------------------------------------------------------------***
+
+###getFTPSetting(o_onDone, o_onFail);
+
+功能說明：取得設定FTP的資料
+
+變數說明：
+
+ + 傳入(input)
+
+  無
+
+ + 傳出(output)
+
+  變數名稱: 
+
+---
+    ii_data = 
+    {
+        'strHost': "dev.imoncloud.com",
+        'strUser': "user",
+        'strPassword': "password",
+        'strPath': ""
+    }
+---
+
+  變數類型: object
+
+  變數說明: 
+
+  'strHost':網址
+  'strUser':使用者
+  'strPassword':密碼
+  'strPath':路徑
+
+ + 回傳(return)
+
+  無
+
+ + 範例:
+---
+    Event.setFTPSetting(i_data,
+        function (ii_data)
         {
         },
         function ()
