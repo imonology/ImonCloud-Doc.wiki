@@ -897,7 +897,7 @@ Event
 
  + 範例:
 ---
-    Event.setFTPSetting(i_data,
+    Event.getFTPSetting(i_data,
         function (ii_data)
         {
         },
