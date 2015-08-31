@@ -156,30 +156,62 @@ RecordPlayback
 ---
     data = 
     {
-    string	strEvent	事件名稱	
+    int		iGroupId	群組編號
+    bool	bFTP		是否上傳
+    bool	bFileEnd	是否收齊檔案
+    string	strEventName	事件名稱	
+    string	strDevice	設備ID
     string	iTimeBin	發生時間	年月日時分秒
     string	iTimeEnd	結束時間	年月日時分秒
-    string[]	strFileNameAr	影像名稱(EX: "/event/IC_VIDEO?action=retrieve&path=/tmp/6DB17030-2F79-4D15-929D-E65FE05C240B_20150721-173659_20150721-173731.webm")	
+    string[]	strFileNameAr	影像資料
     }
 
     "P": {
         "objReturn": [
             {
-                "strEvent": "事件名稱",
+                "iGroupId": NumberInt(1),
+                "bFTP": true,
+                "bFileEnd": false,
+                "strEventName": "事件名稱",
+                "strDevice": "DVR02",
                 "iTimeBin": "開始時間",
                 "iTimeEnd": "結束時間",
                 "strFileNameAr": [
-                    "/event/IC_VIDEO?action=retrieve&path=/tmp/6DB17030-2F79-4D15-929D-E65FE05C240B_20150721-173659_20150721-173731.webm",
-                    "/event/IC_VIDEO?action=retrieve&path=/tmp/6DB17030-2F79-4D15-929D-E65FE05C240B_20150721-173659_20150721-173731.webm"
+                    {
+                        "vid": "A56EC453-7150-4546-9A62-576545057167",
+                        "path": "/tmp/A56EC453-7150-4546-9A62-576545057167_20150831-145959_20150831-153001.webm",
+                        "startTime": 1441004399648,
+                        "stopTime": 1441006201266 
+                    },
+                    {
+                        "vid": "A56EC453-7150-4546-9A62-576545057167",
+                        "path": "/tmp/A56EC453-7150-4546-9A62-576545057167_20150831-152959_20150831-160001.webm",
+                        "startTime": 1441006199295,
+                        "stopTime": 1441008001883 
+                    }
                 ]
             },
             {
-                "strEvent": "事件名稱",
+                "iGroupId": NumberInt(1),
+                "bFTP": true,
+                "bFileEnd": false,
+                "strEventName": "事件名稱",
+                "strDevice": "DVR02",
                 "iTimeBin": "開始時間",
                 "iTimeEnd": "結束時間",
                 "strFileNameAr": [
-                    "/event/IC_VIDEO?action=retrieve&path=/tmp/6DB17030-2F79-4D15-929D-E65FE05C240B_20150721-173659_20150721-173731.webm",
-                    "/event/IC_VIDEO?action=retrieve&path=/tmp/6DB17030-2F79-4D15-929D-E65FE05C240B_20150721-173659_20150721-173731.webm"
+                    {
+                        "vid": "F7E08170-BE19-4ED5-908A-5D3E99A3DA2C",
+                        "path": "/tmp/F7E08170-BE19-4ED5-908A-5D3E99A3DA2C_20150831-145959_20150831-153001.webm",
+                        "startTime": 1441004399657,
+                        "stopTime": 1441006201261 
+                    },
+                    {
+                        "vid": "F7E08170-BE19-4ED5-908A-5D3E99A3DA2C",
+                        "path": "/tmp/F7E08170-BE19-4ED5-908A-5D3E99A3DA2C_20150831-152959_20150831-160001.webm",
+                        "startTime": 1441006199304,
+                        "stopTime": 1441008001855 
+                    }
                 ]
             },
             {
