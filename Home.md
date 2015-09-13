@@ -2,41 +2,20 @@
 + [IC.Utility](IC.Utility)
     + 通用工具
 
-+ [IC.kit](IC.kit)
-    + 
-
-+ [IC.uuid](IC.uuid)
-    + 
-
 + [IC.State](IC.State)
-    + 
+    + 全域狀態 (變數) 使用
 
 + [IC.Callback](IC.Callback)
-    + 
-
-+ [IC.Log](IC.Log)
-    + 
-
-+ [IC.AppConn](IC.AppConn)
-    + 
-
-+ [IC.AppConnector](IC.AppConnector)
-    + 
-
-+ [IC.AppManager](IC.AppManager)
-    + 
+    + 特定系統事件處理 (server start/stop, user connect/disconnect 等等)
 
 + [IC.Component](IC.Component)
-    + 
+    + 系統模組啟用
 
 + [IC.Module](IC.Module)
-    + 
+    + 可客製化模組
 
 + [IC.Comm](IC.Comm)
-    + 
-
-+ [IC.Conn](IC.Conn)
-    + 
+    + 通訊層 (publish/subscribe 機制)
 
 + [IC.Console](IC.Console)
     + 
