@@ -107,7 +107,7 @@ Stream
 
  + 傳出(output)
 
-  變數名稱: callback( type, res )
+  變數名稱: callback( type, res ) (沒有用的)
 
   變數類型: 
 
@@ -125,7 +125,7 @@ Stream
 
 ***---------------------------------------------------------------***
 
-###stop();
+###stop(i_vid, i_callback);
 
 功能說明：釋放 WEBRTC 資源 
 
@@ -133,15 +133,15 @@ Stream
 
  + 傳入(input)
 
-  變數名稱: 
+  變數名稱: i_vid
 
-  變數類型: 
+  變數類型: string
 
-  變數說明: 
+  變數說明: 影像ID
 
  + 傳出(output)
 
-  無
+  變數說明: callback(err); (沒有用的)
 
  + 回傳(return)
 
