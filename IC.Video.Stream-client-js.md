@@ -1,4 +1,4 @@
-**TOC**
+**TOC**  
 新增移除 Stream 來源  
 - [new ( args, cb )](#new)	-- 新增影音串流來源 (目前前端不使用)  
 - [del ( streamID, cb )](#del)	-- 刪除影音串流來源 (目前前端不使用)  
@@ -9,7 +9,7 @@
 - [start ( streamID, player, cb )](#start)	-- 開始播放串流  
 - [stop ( streamID, cb )](#stop)	-- 停止播放串流 (並釋放針對此 client 的 WebRTC 資源)  
 其他功能  
-[info ( streamIDs )](#info)	-- 取得串流資訊
+- [info ( streamIDs )](#info)	-- 取得串流資訊
 
 ---------------------------------------------------------------
 
@@ -54,11 +54,13 @@ None.
 
 
 ### new
-新增影音串流來源(目前前端不使用)
+新增影音串流來源 (目前前端不使用)
 
 *new( args, cb )*
 
-	var originSource = document.getElementById('address').value; // 'rtsp://10.20.30.40:554/video1.sdp';
+	var originSource = document.getElementById('address').value;
+	// 'rtsp://10.20.30.40:554/video1.sdp';
+	
 	IC.Video.Stream.new(
 		{ type: 'rtsp', source: originSource},
 		function ( err, ret ) {
@@ -66,36 +68,14 @@ None.
 		}
 	);
 
-變數說明：
+- input
+args should contain at least **type** and **source**.  
+type currently supports **rtsp** and **custom**.  
+If **type: 'custom'**, you must add **format: {}** in args.
+- callback
+- return
+None.
 
- + 傳入(input)
-
-  變數名稱: i_obj
-
-  變數類型: object
-
-  變數說明: { type  ,  url  }
-
-  type =   DVR   ,IPCAM 
-
- + 傳出(output)
-
-  變數名稱: callback( type, res )
-
-  變數類型: 
-
-  變數說明: type : (封包名稱)，res : (串流資料)
-
- + 回傳(return)
-
-  無
-
- + 範例:
----
-	IC.Video.Stream.new( document.getElementById('address').value,
-	procees_REST );
----
-***---------------------------------------------------------------***
 
 ### del
 移除影音串流來源(目前前端不使用)
