@@ -68,58 +68,44 @@ None.
 		}
 	);
 
-- input
+- input  
 args should contain at least **type** and **source**.  
 type currently supports **rtsp** and **custom**.  
 If **type: 'custom'**, you must add **format: {}** in args.
-- callback
-- return
+- callback  
+- return  
 None.
 
 
 ### del
-移除影音串流來源(目前前端不使用)
+移除影音串流來源 (目前前端不使用)
 
 *del( streamID, cb )*
 
-變數說明：
+	var streamID = document.getElementById('vid').value;	// string
+	IC.Video.Stream.del(
+		streamID,
+		function ( err, ret ) {
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx' }
+		}
+	);
 
- + 傳入(input)
+- input  
+- callback  
+- return  
+None.
 
-  變數名稱: i_vid
 
-  變數類型: string
+### enable
+啟用影音串流 (目前前端不使用)
 
-  變數說明: 影片ID
+*enable( streamID, cb )*
 
- + 傳出(output)
 
-  變數名稱: callback( type, res )
+### disable
+停用影音串流 (目前前端不使用)
 
-  變數類型: 
-
-  變數說明: type : (封包名稱)，res : (串流資料)
-
- + 回傳(return)
-
-  無
-
- + 範例:
----
-	IC.Video.Stream.del( document.getElementById('vid').value,
-	procees_REST );
----
-
-***---------------------------------------------------------------***
-
-[enable( streamID, cb )](#enable)	-- 啟用影音串流(目前前端不使用)
-
-***---------------------------------------------------------------***
-
-[disable( streamID, cb )](#disable)	-- 停用影音串流(目前前端不使用)
-
-***---------------------------------------------------------------***
-
+disable( streamID, cb )
 
 
 ### start
@@ -127,98 +113,66 @@ None.
 
 *start( streamID, player, cb )*
 
-變數說明：
+	var streamID = document.getElementById('vid').value;	// string
+	var player = document.getElementById('video');	// video tag object
+	IC.Video.Stream.start(
+		streamID,
+		player,
+		function ( err, ret ) {
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx' }
+		}
+	);
 
- + 傳入(input)
+You must have a video object.
+- input  
+- callback  
+- return  
+None.
 
-  變數名稱: i_vid
-
-  變數類型: string
-
-  變數說明: 影像ID
-
-  變數名稱: i_objVideo
-
-  變數類型: 網頁上須先有空的VIDEO物件
-
-  變數說明: 
-
- + 傳出(output)
-
-  變數名稱: callback( type, res ) (沒有用的)
-
-  變數類型: 
-
-  變數說明: type : (封包名稱)，res : (串流資料)
-
- + 回傳(return)
-
-  無
-
- + 範例:
----
-	IC.Video.Stream.start( document.getElementById('vid').value,
- 	document.getElementById('video'), procees_REST );
----
-
-***---------------------------------------------------------------***
 
 ### stop
-停止播放串流（並釋放針對此 client 的 WebRTC 資源）
+停止播放串流 (並釋放針對此 client 的 WebRTC 資源)
 
-**stop( streamID, cb )**
+*stop( streamID, cb )*
 
-變數說明：
+	var streamID = document.getElementById('vid').value;	// string
+	var player = document.getElementById('video');	// video tag object
+	IC.Video.Stream.stop(
+		streamID,
+		player,
+		function ( err, ret ) {
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx' }
+		}
+	);
 
- + 傳入(input)
+You must have a video object currently streaming.
+- input  
+- callback  
+- return  
+None.
 
-  變數名稱: i_vid
-
-  變數類型: string
-
-  變數說明: 影像ID
-
- + 傳出(output)
-
-  變數說明: callback(err); (沒有用的)
-
- + 回傳(return)
-
-  無
-
- + 範例:
----
-	IC.Video.Stream.stop();
----
-
-***---------------------------------------------------------------***
 
 ### info
 取得串流列表
 
-**info(streamIDs, cb);**
+*info(streamIDs, cb);*
 
-功能說明：取得串流列表
+	var streamID_1 = [document.getElementById('vid').value];
+	var streamIDs = ['streamID_1', 'streamID_2', 'streamID_3'];
+	
+	IC.Video.Stream.getInfo( [], function () {} );	// return all streams
+	IC.Video.Stream.getInfo(
+		streamIDs,
+		function ( err, ret ) {
+			// ret === [
+			//	{ type: 'xxx', originSource: 'xxx', streamID: 'xxx' },
+			//]
+		}
+	);
 
-變數說明：
-
- + 傳入(input)  
-  (未傳值:撈全部, 傳i_vid:指定資料)
-
- + 傳出(output)  
-  變數名稱: callback( type, res )  
-  變數類型: 陣列  
-  變數說明: type : (封包名稱)，res : (串流資料陣列)  
-  res : Object : { 'id':影像ID, 'url':串流網址}
-
- + 回傳(return)  
-  無
-
- + 範例:
----
-	IC.Video.Stream.getInfo( [], procees_REST );
-	IC.Video.Stream.getInfo( [document.getElementById('vid').value],
-	procees_REST );
----
-
-***---------------------------------------------------------------***
+- input  
+If **streamIDs** is an empty array, return all streams info.
+Otherwise return specified streams.
+- callback  
+- return  
+None.
