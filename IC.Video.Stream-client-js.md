@@ -7,7 +7,7 @@ Stream
 
 [start(i_vid, i_objVideo, i_callback)](#starti_vid-i_objvideo-i_callback) -- 播放串流
 		
-[stop()](#clear) -- 釋放 WEBRTC 資源 
+[stop(i_vid, i_callback)](#clear) -- 釋放 WEBRTC 資源 
 
 [getList()](#getlist)  -- 取得串流列表(未傳值:撈全部, 傳i_vid:指定資料)
 
