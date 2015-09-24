@@ -29,7 +29,7 @@ Client side (Viewer / Web) 使用的 Stream 函式庫
 		streamID,
 		videoTagPlayer,
 		function ( err, ret ) {
-			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx' }
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx', status: 'streaming'}
 		}
 	);
 	
@@ -37,10 +37,12 @@ Client side (Viewer / Web) 使用的 Stream 函式庫
 		streamID,
 		videoTagPlayer,
 		function ( err, ret ) {
-			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx' }
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx', status: 'enabled'}
 		}
 	);
 	
+
+The returned **status** is Not a Must Have.
 
 ---------------------------------------------------------------
 
@@ -64,7 +66,7 @@ None.
 	IC.Video.Stream.new(
 		{ type: 'rtsp', source: originSource},
 		function ( err, ret ) {
-			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx' }
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx', status: 'disabled' }
 		}
 	);
 
@@ -73,6 +75,8 @@ args should contain at least **type** and **source**.
 type currently supports **rtsp** and **custom**.  
 If **type: 'custom'**, you must add **format: {}** in args.
 - callback  
+If the stream already exists (identified by originSource), return the existing data.
+Newly added stream will have the **status: 'disabled'** by default.
 - return  
 None.
 
@@ -86,12 +90,14 @@ None.
 	IC.Video.Stream.del(
 		streamID,
 		function ( err, ret ) {
-			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx' }
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx', status: 'enabled'}
 		}
 	);
 
 - input  
 - callback  
+status will be the last status before it's been deleted.
+If some clients are still streaming from this stream before the operation, they should be stopped and stream should be disabled by server.
 - return  
 None.
 
@@ -101,11 +107,36 @@ None.
 
 *enable( streamID, cb )*
 
+	var streamID = 'an ID of an stream';
+	IC.Video.Stream.enable(
+		streamID,
+		function ( err, ret ) {
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx', status: 'enabled' }
+		}
+	);
+
+- input  
+- callback  
+- return  
+None.
 
 ### disable
 停用影音串流 (目前前端不使用)
 
 *disable( streamID, cb )*
+
+	var streamID = 'an ID of an stream';
+	IC.Video.Stream.disable(
+		streamID,
+		function ( err, ret ) {
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx', status: 'disabled' }
+		}
+	);
+
+- input  
+- callback  
+- return  
+None.
 
 
 ### start
@@ -119,7 +150,7 @@ None.
 		streamID,
 		player,
 		function ( err, ret ) {
-			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx' }
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx', status: 'streaming' }
 		}
 	);
 
@@ -141,13 +172,14 @@ None.
 		streamID,
 		player,
 		function ( err, ret ) {
-			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx' }
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx', status: 'enabled' }
 		}
 	);
 
 You must have a video object currently streaming.
 - input  
 - callback  
+If there's anyone using the stream after this operation, **status** shows 'streaming', otherwise 'enabled'.
 - return  
 None.
 
@@ -165,7 +197,9 @@ None.
 		streamIDs,
 		function ( err, ret ) {
 			// ret === [
-			//	{ type: 'xxx', originSource: 'xxx', streamID: 'xxx' },
+			//	{ type: 'xxx', originSource: 'xxx', streamID: 'xxx', status: 'streaming' },
+			//	{ type: 'yyy', originSource: 'yyy', streamID: 'yyy', status: 'enabled' },
+			//	{ type: 'zzz', originSource: 'zzz', streamID: 'zzz', status: 'disabled' },
 			//]
 		}
 	);
