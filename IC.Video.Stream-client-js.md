@@ -1,36 +1,70 @@
-# Stream
----------------------------------------------------------------
-
-## Function List
-
-### 新增移除 Stream 來源
-
-[new ( args, cb )](#new)	-- 新增影音串流來源 (目前前端不使用)  
-[del ( streamID, cb )](#del)	-- 刪除影音串流來源 (目前前端不使用)
-
-### 啟用、停用串流
-
-[enable ( streamID, cb )](#enable)	-- 啟用影音串流 (目前前端不使用)  
-[disable ( streamID, cb )](#disable)	-- 停用影音串流 (目前前端不使用)
-
-### 開始播放、停止播放串流
-
-[start ( streamID, player, cb )](#start)	-- 開始播放串流  
-[stop ( streamID, cb )](#stop)	-- 停止播放串流 (並釋放針對此 client 的 WebRTC 資源)
-
-### 其他功能
-
+**TOC**
+新增移除 Stream 來源  
+- [new ( args, cb )](#new)	-- 新增影音串流來源 (目前前端不使用)  
+- [del ( streamID, cb )](#del)	-- 刪除影音串流來源 (目前前端不使用)  
+啟用、停用串流  
+- [enable ( streamID, cb )](#enable)	-- 啟用影音串流 (目前前端不使用)  
+- [disable ( streamID, cb )](#disable)	-- 停用影音串流 (目前前端不使用)  
+開始播放、停止播放串流  
+- [start ( streamID, player, cb )](#start)	-- 開始播放串流  
+- [stop ( streamID, cb )](#stop)	-- 停止播放串流 (並釋放針對此 client 的 WebRTC 資源)  
+其他功能  
 [info ( streamIDs )](#info)	-- 取得串流資訊
 
+---------------------------------------------------------------
+
+# IC.Video.Stream (Client side library)
+Client side (Viewer / Web) 使用的 Stream 函式庫
 
 ---------------------------------------------------------------
 
-## Function List
+## SYNOPSIS
+
+	var streamID = document.getElementById('vid').value;
+	var videoTagPlayer = document.getElementById('video');
+	
+	// Stream should already been added and enabled by server.
+	
+	IC.Video.Stream.start(
+		streamID,
+		videoTagPlayer,
+		function ( err, ret ) {
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx' }
+		}
+	);
+	
+	IC.Video.Stream.stop(
+		streamID,
+		videoTagPlayer,
+		function ( err, ret ) {
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx' }
+		}
+	);
+	
+
+---------------------------------------------------------------
+
+## ATTRIBUTES
+
+None.
+
+---------------------------------------------------------------
+
+## METHODS
+
 
 ### new
 新增影音串流來源(目前前端不使用)
 
-**new( args, cb )**
+*new( args, cb )*
+
+	var originSource = document.getElementById('address').value; // 'rtsp://10.20.30.40:554/video1.sdp';
+	IC.Video.Stream.new(
+		{ type: 'rtsp', source: originSource},
+		function ( err, ret ) {
+			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx' }
+		}
+	);
 
 變數說明：
 
@@ -66,7 +100,7 @@
 ### del
 移除影音串流來源(目前前端不使用)
 
-**del( streamID, cb )**
+*del( streamID, cb )*
 
 變數說明：
 
@@ -111,7 +145,7 @@
 ### start
 開始播放串流
 
-**start( streamID, player, cb )**
+*start( streamID, player, cb )*
 
 變數說明：
 
