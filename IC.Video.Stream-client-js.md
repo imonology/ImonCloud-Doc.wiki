@@ -105,7 +105,7 @@ None.
 ### disable
 停用影音串流 (目前前端不使用)
 
-disable( streamID, cb )
+*disable( streamID, cb )*
 
 
 ### start
@@ -160,8 +160,8 @@ None.
 	var streamID_1 = [document.getElementById('vid').value];
 	var streamIDs = ['streamID_1', 'streamID_2', 'streamID_3'];
 	
-	IC.Video.Stream.getInfo( [], function () {} );	// return all streams
-	IC.Video.Stream.getInfo(
+	IC.Video.Stream.info( [], function () {} );	// return all streams
+	IC.Video.Stream.info(
 		streamIDs,
 		function ( err, ret ) {
 			// ret === [
