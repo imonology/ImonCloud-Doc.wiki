@@ -1,27 +1,34 @@
-Stream
+# Stream
 ---------------------------------------------------------------
 
-[new( i_obj, cb )](#newi_obji_callback) -- 新增影音串流來源(目前前端不使用)
+## 新增移除 Stream 來源
 
-[del( streamID, cb )](#deli_vid-i_callback) -- 刪除影音串流來源(目前前端不使用)
+[new( args, cb )](#new)	-- 新增影音串流來源(目前前端不使用)  
+[del( streamID, cb )](#del)	-- 刪除影音串流來源(目前前端不使用)
 
-[enable( streamID, cb )]	-- 啟用影音串流(目前前端不使用)
-[disable( streamID, cb )]	-- 停用影音串流(目前前端不使用)
+## 啟用、停用串流
 
-[start( streamID, player, cb )](#starti_vid-i_objvideo-i_callback ) -- 播放串流
+[enable( streamID, cb )](#enable)	-- 啟用影音串流(目前前端不使用)  
+[disable( streamID, cb )](#disable)	-- 停用影音串流(目前前端不使用)
 
-[stop( streamID, cb )](#clear) -- 釋放 WEBRTC 資源 
+## 開始播放、停止播放串流
 
-[getList()](#getlist)  -- 取得串流列表(未傳值:撈全部, 傳i_vid:指定資料)
+[start( streamID, player, cb )](#start)	-- 開始播放串流  
+[stop( streamID, cb )](#stop)	-- 停止播放串流（並釋放針對此 client 的 WebRTC 資源）
+
+## 其他功能
+
+[getInfo(streamIDs)](#getInfo)	-- 取得串流資訊
 
 
 
 
 ***---------------------------------------------------------------***
 
-###new(i_obj, i_callback);
+### new
+新增影音串流來源(目前前端不使用)
 
-功能說明：新增串流
+**new( args, cb )**
 
 變數說明：
 
@@ -54,9 +61,10 @@ Stream
 ---
 ***---------------------------------------------------------------***
 
-###del(i_vid, i_callback);
+### del
+移除影音串流來源(目前前端不使用)
 
-功能說明：刪除串流
+**del( streamID, cb )**
 
 變數說明：
 
@@ -88,9 +96,20 @@ Stream
 
 ***---------------------------------------------------------------***
 
-###start(i_vid, i_objVideo, i_callback);
+[enable( streamID, cb )](#enable)	-- 啟用影音串流(目前前端不使用)
 
-功能說明：播放串流
+***---------------------------------------------------------------***
+
+[disable( streamID, cb )](#disable)	-- 停用影音串流(目前前端不使用)
+
+***---------------------------------------------------------------***
+
+
+
+### start
+開始播放串流
+
+**start( streamID, player, cb )**
 
 變數說明：
 
@@ -128,9 +147,10 @@ Stream
 
 ***---------------------------------------------------------------***
 
-###stop(i_vid, i_callback);
+### stop
+停止播放串流（並釋放針對此 client 的 WebRTC 資源）
 
-功能說明：釋放 WEBRTC 資源 
+**stop( streamID, cb )**
 
 變數說明：
 
@@ -157,66 +177,31 @@ Stream
 
 ***---------------------------------------------------------------***
 
-###getList();
+### getInfo
+取得串流列表
+
+**getList(streamIDs, cb);**
 
 功能說明：取得串流列表
 
 變數說明：
 
- + 傳入(input)
-
+ + 傳入(input)  
   (未傳值:撈全部, 傳i_vid:指定資料)
 
- + 傳出(output)
-
-  變數名稱: callback( type, res )
-
-  變數類型: 陣列
-
-  變數說明: type : (封包名稱)，res : (串流資料陣列)
-
+ + 傳出(output)  
+  變數名稱: callback( type, res )  
+  變數類型: 陣列  
+  變數說明: type : (封包名稱)，res : (串流資料陣列)  
   res : Object : { 'id':影像ID, 'url':串流網址}
 
- + 回傳(return)
-
+ + 回傳(return)  
   無
 
  + 範例:
 ---
-	IC.Video.Stream.getList( procees_REST );
----
-
-***---------------------------------------------------------------***
-
-###getById(i_vid);
-
-功能說明：取得指定串流資料
-
-變數說明：
-
- + 傳入(input)
-
-  變數名稱: i_vid
-
-  變數類型: string
-
-  變數說明: 影像ID
-
- + 傳出(output)
-
-  變數名稱: callback( type, res )
-
-  變數類型: 
-
-  變數說明: type : (封包名稱)，res : (串流資料)
-
- + 回傳(return)
-
-  無
-
- + 範例:
----
-	IC.Video.Stream.getById( document.getElementById('vid').value,
+	IC.Video.Stream.getInfo( [], procees_REST );
+	IC.Video.Stream.getInfo( [document.getElementById('vid').value],
 	procees_REST );
 ---
 
