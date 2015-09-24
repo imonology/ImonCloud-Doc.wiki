@@ -1,13 +1,16 @@
 Stream
 ---------------------------------------------------------------
 
-[new(i_obj,i_callback)](#newi_obji_callback) -- 新增串流(前端不使用)
+[new( i_obj, cb )](#newi_obji_callback) -- 新增影音串流來源(目前前端不使用)
 
-[del(i_vid, i_callback)](#deli_vid-i_callback) -- 刪除串流(前端不使用)	
+[del( streamID, cb )](#deli_vid-i_callback) -- 刪除影音串流來源(目前前端不使用)
 
-[start(i_vid, i_objVideo, i_callback)](#starti_vid-i_objvideo-i_callback) -- 播放串流
-		
-[stop(i_vid, i_callback)](#clear) -- 釋放 WEBRTC 資源 
+[enable( streamID, cb )]	-- 啟用影音串流(目前前端不使用)
+[disable( streamID, cb )]	-- 停用影音串流(目前前端不使用)
+
+[start( streamID, player, cb )](#starti_vid-i_objvideo-i_callback ) -- 播放串流
+
+[stop( streamID, cb )](#clear) -- 釋放 WEBRTC 資源 
 
 [getList()](#getlist)  -- 取得串流列表(未傳值:撈全部, 傳i_vid:指定資料)
 
