@@ -1,13 +1,13 @@
 **TOC**  
 新增移除 Stream 來源  
-- [new ( args, cb )](#new)	-- 新增影音串流來源 (目前前端不使用)  
-- [del ( streamID, cb )](#del)	-- 刪除影音串流來源 (目前前端不使用)  
+- [new ( args, onDone )](#new)	-- 新增影音串流來源 (目前前端不使用)  
+- [del ( streamID, onDone )](#del)	-- 刪除影音串流來源 (目前前端不使用)  
 啟用、停用串流  
-- [enable ( streamID, cb )](#enable)	-- 啟用影音串流 (目前前端不使用)  
-- [disable ( streamID, cb )](#disable)	-- 停用影音串流 (目前前端不使用)  
+- [enable ( streamID, onDone )](#enable)	-- 啟用影音串流 (目前前端不使用)  
+- [disable ( streamID, onDone )](#disable)	-- 停用影音串流 (目前前端不使用)  
 開始播放、停止播放串流  
-- [start ( streamID, player, cb )](#start)	-- 開始播放串流  
-- [stop ( streamID, cb )](#stop)	-- 停止播放串流 (並釋放針對此 client 的 WebRTC 資源)  
+- [start ( streamID, player, onDone )](#start)	-- 開始播放串流  
+- [stop ( streamID, onDone )](#stop)	-- 停止播放串流 (並釋放針對此 client 的 WebRTC 資源)  
 其他功能  
 - [info ( streamIDs )](#info)	-- 取得串流資訊
 
@@ -58,7 +58,7 @@ None.
 ### new
 新增影音串流來源 (目前前端不使用)
 
-*new( args, cb )*
+*new( args, onDone )*
 
 	var originSource = document.getElementById('address').value;
 	// 'rtsp://10.20.30.40:554/video1.sdp';
@@ -84,7 +84,7 @@ None.
 ### del
 移除影音串流來源 (目前前端不使用)
 
-*del( streamID, cb )*
+*del( streamID, onDone )*
 
 	var streamID = document.getElementById('vid').value;	// string
 	IC.Video.Stream.del(
@@ -105,7 +105,7 @@ None.
 ### enable
 啟用影音串流 (目前前端不使用)
 
-*enable( streamID, cb )*
+*enable( streamID, onDone )*
 
 	var streamID = 'an ID of an stream';
 	IC.Video.Stream.enable(
@@ -123,7 +123,7 @@ None.
 ### disable
 停用影音串流 (目前前端不使用)
 
-*disable( streamID, cb )*
+*disable( streamID, onDone )*
 
 	var streamID = 'an ID of an stream';
 	IC.Video.Stream.disable(
@@ -142,7 +142,7 @@ None.
 ### start
 開始播放串流
 
-*start( streamID, player, cb )*
+*start( streamID, player, onDone )*
 
 	var streamID = document.getElementById('vid').value;	// string
 	var player = document.getElementById('video');	// video tag object
@@ -164,7 +164,7 @@ None.
 ### stop
 停止播放串流 (並釋放針對此 client 的 WebRTC 資源)
 
-*stop( streamID, cb )*
+*stop( streamID, onDone )*
 
 	var streamID = document.getElementById('vid').value;	// string
 	var player = document.getElementById('video');	// video tag object
@@ -187,7 +187,7 @@ None.
 ### info
 取得串流列表
 
-*info(streamIDs, cb);*
+*info(streamIDs, onDone);*
 
 	var streamID_1 = [document.getElementById('vid').value];
 	var streamIDs = ['streamID_1', 'streamID_2', 'streamID_3'];
