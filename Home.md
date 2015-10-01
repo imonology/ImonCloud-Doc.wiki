@@ -149,3 +149,7 @@ HTML 必須掛載  `<script src="/lib/kurento_tools/require_Tool.js"></script>`
 
 + [IC.Video.Record](IC.Video.Record-client-js)
     + Client-side javascript
+
+車牌辨識
+
+https://github.com/imonology/ImonCloud-Doc/wiki/openalpr
