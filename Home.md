@@ -45,9 +45,6 @@
 + [IC.Standalone](IC.Standalone)
     + 
 
-+ [IC.storage](IC.storage)
-    + 
-
 + [IC.DB](IC.DB)
     + 使用DB功能
 
@@ -58,9 +55,6 @@
     + 
 
 + [IC.EventManager](IC.EventManager)
-    + 
-
-+ [IC.Location](IC.Location)
     + 
 
 + [IC.REST](IC.REST)
@@ -82,9 +76,6 @@
     + 
 
 + [IC.Stat](IC.Stat)
-    + 
-
-+ [IC.StreamManager](IC.StreamManager)
     + 
 
 + [IC.Sync](IC.Sync)
