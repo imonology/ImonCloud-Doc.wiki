@@ -1,7 +1,7 @@
 **TOC**  
 新增移除 Stream 來源  
 - [new ( args, onDone )](#new)	-- 新增影音串流來源 (目前前端不使用)  
-- [del ( streamID, onDone )](#del)	-- 刪除影音串流來源 (目前前端不使用)  
+- [delete ( streamID, onDone )](#delete)	-- 刪除影音串流來源 (目前前端不使用)  
 啟用、停用串流  
 - [enable ( streamID, onDone )](#enable)	-- 啟用影音串流 (目前前端不使用)  
 - [disable ( streamID, onDone )](#disable)	-- 停用影音串流 (目前前端不使用)  
@@ -81,13 +81,13 @@ Newly added stream will have the **status: 'disabled'** by default.
 None.
 
 
-### del
+### delete
 移除影音串流來源 (目前前端不使用)
 
-*del( streamID, onDone )*
+*delete( streamID, onDone )*
 
 	var streamID = document.getElementById('vid').value;	// string
-	IC.Video.Stream.del(
+	IC.Video.Stream.delete(
 		streamID,
 		function ( err, ret ) {
 			// ret === { type: 'xxx', originSource: 'xxx', streamID: 'xxx', status: 'enabled'}
