@@ -38,8 +38,7 @@ RecordTrigger
     i_data = 
     {
         int    'iGroupId': 群組ID,
-        int    'iScheduleAr2':	時間排程	二維陣列
-        int[7,48] (1:不錄影 2:持續錄影 3:事件錄影)( 7天 , 24小時 *2 )
+        int    'iScheduleAr2':	時間排程	二維陣列 int[7,48] (1:不錄影 2:持續錄影 3:事件錄影)( 7天 , 24小時 *2 )
     }
 ---
 
